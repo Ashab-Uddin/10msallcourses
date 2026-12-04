@@ -163,6 +163,35 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      ...[
+        '/favicon.ico',
+        '/favicon.png',
+        '/icon-48.png',
+        '/icon-96.png',
+        '/icon-192.png',
+        '/icon-512.png',
+        '/apple-touch-icon.png',
+      ].map((iconSource) => ({
+        source: iconSource,
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=604800',
+          },
+          {
+            key: 'Access-Control-Allow-Origin',
+            value: '*',
+          },
+          {
+            key: 'X-Robots-Tag',
+            value: 'all',
+          },
+          {
+            key: 'X-Content-Type-Options',
+            value: 'nosniff',
+          },
+        ],
+      })),
       {
         source: '/og-image.png',
         headers: [

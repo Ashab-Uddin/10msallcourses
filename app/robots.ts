@@ -9,7 +9,17 @@ const SEARCH_BOTS = ['Googlebot', 'Googlebot-Image', 'OAI-SearchBot', 'ChatGPT-U
 
 export default function robots(): MetadataRoute.Robots {
   const baseUrl = getSiteBaseUrl();
-  const allow = ['/', '/og/', '/api/og/'];
+  const allow = [
+    '/',
+    '/favicon.ico',
+    '/icon-48.png',
+    '/icon-96.png',
+    '/icon-192.png',
+    '/icon-512.png',
+    '/apple-touch-icon.png',
+    '/og/',
+    '/api/og/',
+  ];
   const disallow = ['/admin', '/admin/', '/api/', '/go/'];
 
   return {
