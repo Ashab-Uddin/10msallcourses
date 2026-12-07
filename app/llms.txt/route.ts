@@ -4,18 +4,22 @@ export const dynamic = 'force-static';
 
 export function GET() {
   const base = getSiteBaseUrl();
-  const body = `# 10msallcourses (10ms All Courses)
+  const body = `# 10 Minute School All Courses (10msallcourses.com)
 
-> A directory of all 10 Minute School (টেন মিনিট স্কুল) online courses in Bangladesh: HSC, SSC, class 5-9, university admission, skills, language learning and free courses, with prices and discounts.
+> Official directory & discount portal for 10 Minute School (টেন মিনিট স্কুল) online courses in Bangladesh: HSC 26/27/28, SSC 27/28/29, Class 5–10 online batches, University/Medical/Engineering admission, Spoken English, IELTS, skills, free courses, and masterbooks.
 
 ## Main pages
-- [Home](${base}/): all courses
+- [Home](${base}/): 10 Minute School All Courses
 - [Online Batch](${base}/online-batch)
 - [HSC 27](${base}/hsc/hsc-27)
 - [HSC 26](${base}/hsc/hsc-26)
 - [SSC 27](${base}/ssc/ssc-27)
 - [SSC 28](${base}/ssc/ssc-28)
 - [SSC 29 / Class 9](${base}/class-9)
+- [Class 8](${base}/class-8)
+- [Class 7](${base}/class-7)
+- [Class 6](${base}/class-6)
+- [Class 5](${base}/class-5)
 - [Skills](${base}/skills)
 - [Admission](${base}/programs/admission)
 - [Language Learning](${base}/language-learning)

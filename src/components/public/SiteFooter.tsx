@@ -80,11 +80,11 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
   const modalContents: Record<string, { title: string; subtitle: string; content: React.ReactNode }> = {
     about: {
       title: 'আমাদের সম্পর্কে',
-      subtitle: '১০ মিনিট স্কুল কোর্স মার্কেটপ্লেস ও অনুমোদিত অ্যাফিলিয়েট হাব',
+      subtitle: '10 Minute School All Courses — ১০ মিনিট স্কুল অনুমোদিত কোর্স মার্কেটপ্লেস',
       content: (
         <div className="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
           <p>
-            <strong>10msallcourses.com</strong> হলো ১০ মিনিট স্কুলের সকল একাডেমিক, এডমিশন ও প্রফেশনাল স্কিল কোর্সের একটি ডেডিকেটেড ডিসকাউন্ট ও ইনফরমেশন প্ল্যাটফর্ম।
+            <strong>10 Minute School All Courses</strong> (<strong>10msallcourses.com</strong>) হলো ১০ মিনিট স্কুলের সকল একাডেমিক, এডমিশন ও প্রফেশনাল স্কিল কোর্সের একটি ডেডিকেটেড ডিসকাউন্ট ও ইনফরমেশন প্ল্যাটফর্ম।
           </p>
           <p>
             শিক্ষার্থীরা যেন প্রতিটি কোর্সের সঠিক সিলেবাস, ক্লাস রুটিন, অভিজ্ঞ শিক্ষক মণ্ডলী এবং সর্বোচ্চ অনুমোদিত প্রোমো/কুপন কোড ব্যবহার করে সাশ্রয়ী মূল্যে সরাসরি ১০ মিনিট স্কুলে ভর্তি হতে পারে—সেটি নিশ্চিত করাই আমাদের প্রধান লক্ষ্য।
@@ -242,25 +242,25 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
               {/* --------------------------------------------------- */}
               <div className="space-y-4">
                 {/* Brand Logo & Title */}
-                <div
-                  onClick={() => onNavigate('/')}
-                  className="cursor-pointer inline-block group"
-                  title="হোমপেজে ফিরে যান"
-                >
-                  <div className="bg-white px-3.5 py-1.5 rounded-xl shadow-md inline-flex items-center transition-transform group-hover:scale-105">
-                    <Image
-                      src="/logo.png"
-                      alt="১০ মিনিট স্কুল কোর্স মার্কেটপ্লেস লোগো"
-                      width={638}
-                      height={296}
-                      style={{ width: 'auto' }}
-                      className="h-8 sm:h-9 w-auto object-contain block"
-                    />
+                  <div
+                    onClick={() => onNavigate('/')}
+                    className="cursor-pointer inline-block group"
+                    title="10 Minute School All Courses — হোমপেজে ফিরে যান"
+                  >
+                    <div className="bg-white px-3.5 py-1.5 rounded-xl shadow-md inline-flex items-center transition-transform group-hover:scale-105">
+                      <Image
+                        src="/logo.png"
+                        alt="10 Minute School All Courses লোগো"
+                        width={638}
+                        height={296}
+                        style={{ width: 'auto' }}
+                        className="h-8 sm:h-9 w-auto object-contain block"
+                      />
+                    </div>
+                    <div className="text-[10px] text-rose-200/90 font-semibold tracking-wider mt-1.5 pl-0.5">
+                      10 Minute School All Courses · অ্যাফিলিয়েট হাব
+                    </div>
                   </div>
-                  <div className="text-[10px] text-rose-200/90 font-semibold tracking-wider uppercase mt-1.5 pl-0.5">
-                    কোর্স মার্কেটপ্লেস ও অ্যাফিলিয়েট হাব
-                  </div>
-                </div>
 
                 {/* Tagline */}
                 <p className="text-xs text-rose-100/85 leading-relaxed">
@@ -545,7 +545,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             {/* BOTTOM SUB-FOOTER: COPYRIGHT                          */}
             {/* ===================================================== */}
             <div className="pt-6 border-t border-rose-800/40 text-center md:text-left text-xs text-rose-200/80">
-              © ২০২৬ | <strong className="text-white">10msallcourses.com</strong> (১০ মিনিট স্কুল কোর্স মার্কেটপ্লেস)। সর্বস্বত্ব সংরক্ষিত।
+              © ২০২৬ | <strong className="text-white">10 Minute School All Courses</strong> (10msallcourses.com)। সর্বস্বত্ব সংরক্ষিত।
             </div>
           </div>
         </div>

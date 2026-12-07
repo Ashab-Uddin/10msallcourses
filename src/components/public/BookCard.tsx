@@ -233,45 +233,63 @@ export const BookCard: React.FC<BookCardProps> = ({
         </div>
 
         <div>
-          {/* Price Row (Exact CourseCard divider, green price, strikethrough & savings badge) */}
-          <div
-            className={`flex items-center justify-between border-t border-white/75 tabular-nums ${
-              compactMobile
-                ? 'flex-wrap gap-x-1.5 gap-y-1 pt-2 sm:pt-2.5 pb-2 sm:pb-3'
-                : 'pt-2.5 pb-3'
-            }`}
-          >
-            <div className="flex items-baseline gap-1.5 sm:gap-2 min-w-0">
-              <span
-                className={`font-black text-[#007a3d] tracking-tight ${
-                  compactMobile ? 'text-base sm:text-2xl' : 'text-xl sm:text-2xl'
-                }`}
-              >
-                ৳{toBengaliNumber(book.price)}
-              </span>
-              {book.originalPrice > book.price && (
-                <span
-                  className={`text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px] font-bold whitespace-nowrap ${
-                    compactMobile ? 'text-xs sm:text-base' : 'text-[15px] sm:text-base'
-                  }`}
-                >
-                  ৳{toBengaliNumber(book.originalPrice)}
-                </span>
-              )}
-            </div>
-
-            {savingsAmount > 0 && (
-              <span
-                className={`border border-emerald-500/80 text-[#007a3d] bg-emerald-50/90 font-bold rounded-full whitespace-nowrap shadow-2xs shrink-0 ${
+          {(() => {
+            const hasFiveDigitPrice =
+              book.originalPrice >= 10000 || book.price >= 10000;
+            return (
+              /* Price Row (Exact CourseCard divider, green price, strikethrough & savings badge) */
+              <div
+                className={`flex items-center justify-between flex-wrap border-t border-white/75 tabular-nums ${
                   compactMobile
-                    ? 'text-[9.5px] sm:text-xs px-1.5 sm:px-2.5 py-0.5'
-                    : 'text-[11px] sm:text-xs px-2.5 py-0.5'
+                    ? 'gap-x-1.5 gap-y-1 pt-2 sm:pt-2.5 pb-2 sm:pb-3'
+                    : 'gap-x-1.5 gap-y-1 pt-2.5 pb-3'
                 }`}
               >
-                ৳{toBengaliNumber(savingsAmount)} ছাড়
-              </span>
-            )}
-          </div>
+                <div className="flex items-baseline flex-wrap gap-x-1.5 gap-y-0.5 min-w-0">
+                  <span
+                    className={`font-black text-[#007a3d] tracking-tight whitespace-nowrap ${
+                      compactMobile
+                        ? hasFiveDigitPrice
+                          ? 'text-[15px] sm:text-[17px] xl:text-[18px]'
+                          : 'text-base sm:text-[19px] xl:text-[20px]'
+                        : hasFiveDigitPrice
+                          ? 'text-[17px] sm:text-[17px] xl:text-[18px]'
+                          : 'text-lg sm:text-[19px] xl:text-[20px]'
+                    }`}
+                  >
+                    ৳{toBengaliNumber(book.price)}
+                  </span>
+                  {book.originalPrice > book.price && (
+                    <span
+                      className={`text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px] font-bold whitespace-nowrap ${
+                        compactMobile
+                          ? hasFiveDigitPrice
+                            ? 'text-xs sm:text-[13px] xl:text-[13.5px]'
+                            : 'text-xs sm:text-sm'
+                          : hasFiveDigitPrice
+                            ? 'text-[13px] sm:text-[13.5px] xl:text-sm'
+                            : 'text-sm'
+                      }`}
+                    >
+                      ৳{toBengaliNumber(book.originalPrice)}
+                    </span>
+                  )}
+                </div>
+
+                {savingsAmount > 0 && (
+                  <span
+                    className={`ml-auto border border-emerald-500/80 text-[#007a3d] bg-emerald-50/90 font-bold rounded-full whitespace-nowrap shadow-2xs shrink-0 ${
+                      compactMobile
+                        ? 'text-[9.5px] sm:text-[11px] px-1.5 sm:px-2 py-0.5'
+                        : 'text-[10.5px] sm:text-[11px] px-2 py-0.5'
+                    }`}
+                  >
+                    ৳{toBengaliNumber(savingsAmount)} ছাড়
+                  </span>
+                )}
+              </div>
+            );
+          })()}
 
           {/* Full-Width Primary CTA Button: বইটি কিনুন (with safe Affiliate URL fallback) */}
           {isInactive ? (

@@ -29,12 +29,75 @@ import {
 } from '@/src/lib/navbarCategories';
 
 export const DEFAULT_PUBLIC_SITE_URL = 'https://10msallcourses.com';
-export const DEFAULT_SITE_NAME = '10ms All Courses';
-export const COURSE_BRAND_NAME = '10msallcourses';
-export const DEFAULT_SITE_TITLE = '10ms All Courses';
+export const DEFAULT_SITE_NAME = '10 Minute School All Courses';
+export const COURSE_BRAND_NAME = '10 Minute School All Courses';
+export const SHORT_BRAND_HANDLE = '10msallcourses';
+export const DEFAULT_SITE_TITLE =
+  '10 Minute School All Courses — HSC, SSC, Class 6–10, Admission ও Skills কোর্স';
 export const DEFAULT_SITE_DESCRIPTION =
-  'Explore and discover courses from 10 Minute School. Find your preferred courses, compare prices, and access them easily.';
+  '10 Minute School All Courses-এ HSC 27/28, SSC, Class 6–10 অনলাইন ব্যাচ, বিশ্ববিদ্যালয় এডমিশন, Spoken English, IELTS ও স্কিলস কোর্সে সর্বোচ্চ ডিসকাউন্টে সরাসরি ভর্তি হোন।';
 export const DEFAULT_OG_IMAGE_PATH = '/og-image.png';
+
+export interface SeoFaqItem {
+  question: string;
+  answer: string;
+}
+
+export const HOMEPAGE_FAQ_ITEMS: readonly SeoFaqItem[] = [
+  {
+    question: '10 Minute School All Courses (10msallcourses.com) কী?',
+    answer:
+      '10 Minute School All Courses হলো ১০ মিনিট স্কুলের সকল একাডেমিক অনলাইন ব্যাচ (Class 6–10, SSC, HSC 27/28), বিশ্ববিদ্যালয় ও মেডিকেল এডমিশন, Spoken English, IELTS, স্কিলস ও ফ্রি কোর্স এবং 10MS বুক স্টোরের একটি নির্ভরযোগ্য ডিসকাউন্ট ও অ্যাফিলিয়েট মার্কেটপ্লেস।',
+  },
+  {
+    question: 'এখান থেকে কোর্সে ভর্তি হলে কি বাড়তি ডিসকাউন্ট পাওয়া যায়?',
+    answer:
+      'হ্যাঁ, কোনো আলাদা প্রোমো কোড টাইপ করার ঝামেলা ছাড়াই আমাদের সরাসরি অনুমোদিত পার্টনার লিংকের মাধ্যমে ১০ মিনিট স্কুলের অফিশিয়াল পেমেন্ট গেটওয়েতে সর্বোচ্চ ডিসকাউন্টে ভর্তি হওয়া যায়।',
+  },
+  {
+    question: 'কোন কোন শ্রেণি ও অনলাইন ব্যাচের কোর্স এখানে পাওয়া যায়?',
+    answer:
+      '৬ষ্ঠ, ৭ম, ৮ম, ৯ম (SSC 29), ১০ম শ্রেণি (SSC 27/28) থেকে শুরু করে HSC 26, HSC 27 ও HSC 28-এর বিজ্ঞান, মানবিক, ব্যবসায় শিক্ষা ও BEI বিভাগের পূর্ণাঙ্গ অনলাইন ব্যাচ পাওয়া যায়।',
+  },
+  {
+    question: 'এডমিশন, Spoken English, IELTS ও স্কিলস কোর্স কীভাবে খুঁজে পাবো?',
+    answer:
+      'হোমপেজের সার্চ বার, ৩ডি ক্লাস সিলেক্টর অথবা উপরের নেভিগেশন মেনু থেকে সরাসরি ভর্তি পরীক্ষা (মেডিকেল, ভার্সিটি, ইঞ্জিনিয়ারিং), ভাষা শিক্ষা (Spoken English, IELTS), স্কিলস ও আইটি, ফ্রি কোর্স এবং 10MS বুক স্টোরে যেতে পারবেন।',
+  },
+  {
+    question: 'ভর্তির পর ক্লাস ও বই কোথা থেকে পাবো?',
+    answer:
+      'পেমেন্ট সম্পন্ন হওয়ার সাথে সাথেই আপনার রেজিস্টার্ড নম্বর দিয়ে ১০ মিনিট স্কুল অ্যাপ ও ওয়েবসাইটে ক্লাস শুরু করতে পারবেন এবং মাস্টারবুক বা প্রিন্টেড বই সরাসরি ঠিকানায় ডেলিভারি পাবেন।',
+  },
+] as const;
+
+const COMMON_SEO_KEYWORDS: readonly string[] = [
+  '10 Minute School All Courses',
+  '10 Minute School courses',
+  '10ms All Courses',
+  '10msallcourses',
+  '10msallcourses.com',
+  '10 Minute School online batch',
+  '10 Minute School discount',
+  '10ms promo code',
+  'টেন মিনিট স্কুল কোর্স',
+  '১০ মিনিট স্কুল সকল কোর্স',
+  '১০ মিনিট স্কুল অনলাইন ব্যাচ',
+];
+
+function dedupeKeywords(extra: string[] = []): string[] {
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const item of [...extra, ...COMMON_SEO_KEYWORDS]) {
+    const clean = item.trim();
+    if (!clean) continue;
+    const key = clean.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    result.push(clean);
+  }
+  return result;
+}
 
 function normalizePublicOrigin(raw?: string | null): string | null {
   if (!raw || !raw.trim()) return null;
@@ -229,6 +292,7 @@ interface ResolvedRouteSeo {
   description: string;
   canonicalPath: string;
   filterCourses: (allCourses: Course[]) => Course[];
+  keywords?: string[];
   isAdmin?: boolean;
   noIndex?: boolean;
   siteName?: string;
@@ -236,6 +300,18 @@ interface ResolvedRouteSeo {
   ogImageAlt?: string;
   ogImageType?: 'image/png' | 'image/jpeg';
   ogExtraMeta?: Record<string, string>;
+}
+
+function normalizeSeoTitleWithBrand(rawTitle: string): string {
+  const cleaned = sanitizeOgText(rawTitle)
+    .replace(/\s*[—|-]\s*১০ মিনিট স্কুল\s*$/i, '')
+    .replace(/\s*[—|-]\s*10msallcourses(?:\.com)?\s*$/i, '')
+    .trim();
+  if (!cleaned) return DEFAULT_SITE_TITLE;
+  if (cleaned.toLowerCase().includes(DEFAULT_SITE_NAME.toLowerCase())) {
+    return cleaned;
+  }
+  return `${cleaned} | ${DEFAULT_SITE_NAME}`;
 }
 
 function isPublicVisibleCourse(course: Course): boolean {
@@ -254,11 +330,24 @@ function resolveRouteSeo(
   const clean = pathname.replace(/\/+$/, '') || '/';
   const effectiveBaseUrl = normalizePublicOrigin(baseUrlOverride) || getSiteBaseUrl();
   const withCourseOgFallback = (base: ResolvedRouteSeo): ResolvedRouteSeo => {
-    if (base.isAdmin || base.noIndex || base.ogImageUrl) return base;
+    const normalizedTitle =
+      base.canonicalPath === '/' || base.isAdmin
+        ? base.title
+        : normalizeSeoTitleWithBrand(base.title);
+    if (base.isAdmin || base.noIndex || base.ogImageUrl) {
+      return {
+        ...base,
+        title: normalizedTitle,
+        siteName: base.siteName || DEFAULT_SITE_NAME,
+        keywords: base.keywords ? dedupeKeywords(base.keywords) : dedupeKeywords(),
+      };
+    }
     const featured = pickFeaturedCategoryOgImage(base.filterCourses(courses), effectiveBaseUrl);
     return {
       ...base,
-      siteName: base.siteName || COURSE_BRAND_NAME,
+      title: normalizedTitle,
+      siteName: base.siteName || DEFAULT_SITE_NAME,
+      keywords: base.keywords ? dedupeKeywords(base.keywords) : dedupeKeywords(),
       ...(featured.ogImageUrl ? featured : {}),
     };
   };
@@ -581,14 +670,21 @@ function resolveRouteSeo(
 
     return {
       title: matchedBookCat
-        ? `${matchedBookCat.sectionTitle || matchedBookCat.name} — 10MS বুক স্টোর`
-        : '10MS বুক স্টোর — সেরা শিক্ষার্থীদের প্রয়োজনীয় বই ও উপকরণ — 10msallcourses.com',
+        ? `${matchedBookCat.sectionTitle || matchedBookCat.name} — 10MS বুক স্টোর | ${DEFAULT_SITE_NAME}`
+        : `10MS বুক স্টোর — মাস্টারবুক ও প্রয়োজনীয় বই | ${DEFAULT_SITE_NAME}`,
       description:
         matchedBookCat?.subtitle ||
-        'এইচএসসি, এসএসসি, অষ্টম, ৭ম ও ৬ষ্ঠ শ্রেণির সেরা প্রিন্টেড মাস্টারবুক, লেকচার গাইড ও প্রয়োজনীয় শিক্ষাউপকরণ সংগ্রহ।',
+        'এইচএসসি, এসএসসি, অষ্টম, ৭ম ও ৬ষ্ঠ শ্রেণির সেরা প্রিন্টেড মাস্টারবুক, লেকচার গাইড ও শিক্ষাউপকরণ সরাসরি 10 Minute School All Courses বুক স্টোর থেকে অর্ডার করুন।',
       canonicalPath: matchedBookCat ? `/books/${matchedBookCat.slug}` : '/books',
       filterCourses: () => [],
-      siteName: COURSE_BRAND_NAME,
+      siteName: DEFAULT_SITE_NAME,
+      keywords: dedupeKeywords([
+        '10ms book store',
+        '10 Minute School books',
+        '১০ মিনিট স্কুল বই',
+        'মাস্টারবুক',
+        matchedBookCat?.name || '',
+      ]),
     };
   }
 
@@ -670,9 +766,14 @@ function resolveRouteSeo(
         description,
         canonicalPath: `/courses/${encodeURIComponent(matchedCourse.slug)}`,
         filterCourses: () => [matchedCourse],
-        siteName: COURSE_BRAND_NAME,
+        keywords: dedupeKeywords([
+          matchedCourse.title,
+          matchedCourse.categorySlug,
+          '10 Minute School course discount',
+        ]),
+        siteName: DEFAULT_SITE_NAME,
         ogImageUrl,
-        ogImageAlt: `${matchedCourse.title} — ${COURSE_BRAND_NAME}`,
+        ogImageAlt: `${matchedCourse.title} — ${DEFAULT_SITE_NAME}`,
         ogImageType: 'image/jpeg',
         ogExtraMeta: {
           'product:price:amount': String(matchedCourse.discountPrice),
@@ -684,12 +785,12 @@ function resolveRouteSeo(
     }
 
     return {
-      title: `কোর্স পাওয়া যায়নি — ${COURSE_BRAND_NAME}`,
+      title: `কোর্স পাওয়া যায়নি | ${DEFAULT_SITE_NAME}`,
       description: DEFAULT_SITE_DESCRIPTION,
       canonicalPath: clean,
       filterCourses: () => [],
       noIndex: true,
-      siteName: COURSE_BRAND_NAME,
+      siteName: DEFAULT_SITE_NAME,
     };
   }
 
@@ -714,16 +815,30 @@ function resolveRouteSeo(
   }
 
   void settings;
-  const homeTitle = `${COURSE_BRAND_NAME} — ১০ মিনিট স্কুলের সকল অনলাইন কোর্স ও ব্যাচ (HSC, SSC, এডমিশন, স্কিলস)`;
-  const homeDescription =
-    'HSC, SSC, ৫ম–৯ম শ্রেণি, বিশ্ববিদ্যালয় এডমিশন, স্কিলস ও ফ্রি কোর্সসহ ১০ মিনিট স্কুলের সকল জনপ্রিয় অনলাইন কোর্সের মূল্য, ছাড় ও ভর্তির লিংক এক জায়গায় দেখুন।';
-
   return {
-    title: homeTitle,
-    description: homeDescription,
+    title: DEFAULT_SITE_TITLE,
+    description: DEFAULT_SITE_DESCRIPTION,
     canonicalPath: '/',
     filterCourses: (all) => all.filter(isPublicVisibleCourse),
-    siteName: COURSE_BRAND_NAME,
+    keywords: dedupeKeywords([
+      'HSC 27 online batch',
+      'HSC 28 online batch',
+      'SSC 27 online batch',
+      'SSC 28 online batch',
+      'SSC 29 class 9',
+      'Class 6 online batch 10 Minute School',
+      'Class 7 online batch 10 Minute School',
+      'Class 8 online batch 10 Minute School',
+      '10 Minute School admission course',
+      'Spoken English 10 Minute School',
+      'IELTS Complete 10 Minute School',
+      '10 Minute School skills course',
+      '10ms free course',
+      '10ms book store',
+      'টেন মিনিট স্কুল কোর্স ডিসকাউন্ট',
+      '১০ মিনিট স্কুল এডমিশন কোর্স',
+    ]),
+    siteName: DEFAULT_SITE_NAME,
   };
 }
 
@@ -792,14 +907,23 @@ export function buildSeoMetadata(
       : `${resolved.title} — ${siteName}`);
 
   return {
+    applicationName: siteName,
     title: resolved.title,
     description: resolved.description,
+    keywords: resolved.keywords || dedupeKeywords(),
     alternates: {
       canonical: canonicalUrl,
     },
     robots: {
       index: !resolved.noIndex,
       follow: !resolved.noIndex,
+      googleBot: {
+        index: !resolved.noIndex,
+        follow: !resolved.noIndex,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+        'max-video-preview': -1,
+      },
     },
     openGraph: {
       title: resolved.title,
@@ -855,12 +979,19 @@ export function buildStructuredData(
   const matched = resolved
     .filterCourses(courses)
     .sort((a, b) => (a.status === 'active' ? 0 : 1) - (b.status === 'active' ? 0 : 1))
-    .slice(0, 12);
-  const pageUrl = `${baseUrl}${resolved.canonicalPath}`;
+    .slice(0, 20);
+  const pageUrl =
+    resolved.canonicalPath === '/' ? baseUrl : `${baseUrl}${resolved.canonicalPath}`;
   const isCoursePage = resolved.canonicalPath.startsWith('/courses/') && matched.length === 1;
   const crumbName = isCoursePage
     ? matched[0].title
     : resolved.title.split(' — ')[0].split(' | ')[0];
+
+  const socialLinks = [
+    settings?.facebookLink,
+    settings?.youtubeLink,
+    settings?.instagramLink,
+  ].filter((link): link is string => Boolean(link && /^https?:\/\//i.test(link)));
 
   return {
     '@context': 'https://schema.org',
@@ -868,9 +999,16 @@ export function buildStructuredData(
       {
         '@type': 'Organization',
         '@id': `${baseUrl}/#organization`,
-        name: COURSE_BRAND_NAME,
-        alternateName: ['10ms All Courses', '10msallcourses.com'],
+        name: DEFAULT_SITE_NAME,
+        alternateName: [
+          '10ms All Courses',
+          SHORT_BRAND_HANDLE,
+          '10msallcourses.com',
+          '১০ মিনিট স্কুল সকল কোর্স',
+          'টেন মিনিট স্কুল কোর্স',
+        ],
         url: baseUrl,
+        ...(socialLinks.length > 0 ? { sameAs: socialLinks } : {}),
         logo: {
           '@type': 'ImageObject',
           url: `${baseUrl}/icon-512.png`,
@@ -882,10 +1020,24 @@ export function buildStructuredData(
         '@type': 'WebSite',
         '@id': `${baseUrl}/#website`,
         url: baseUrl,
-        name: COURSE_BRAND_NAME,
-        alternateName: ['10ms All Courses', '১০ মিনিট স্কুল কোর্স মার্কেটপ্লেস'],
+        name: DEFAULT_SITE_NAME,
+        alternateName: [
+          '10ms All Courses',
+          SHORT_BRAND_HANDLE,
+          '10msallcourses.com',
+          '১০ মিনিট স্কুল কোর্স',
+          'টেন মিনিট স্কুল অল কোর্স',
+        ],
         inLanguage: 'bn-BD',
         publisher: { '@id': `${baseUrl}/#organization` },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: {
+            '@type': 'EntryPoint',
+            urlTemplate: `${baseUrl}/?q={search_term_string}`,
+          },
+          'query-input': 'required name=search_term_string',
+        },
       },
       {
         '@type': isCoursePage ? 'WebPage' : 'CollectionPage',
@@ -904,7 +1056,7 @@ export function buildStructuredData(
                 {
                   '@type': 'ListItem',
                   position: 1,
-                  name: 'হোম',
+                  name: DEFAULT_SITE_NAME,
                   item: baseUrl,
                 },
                 {
@@ -917,6 +1069,22 @@ export function buildStructuredData(
             },
           ]
         : []),
+      ...(resolved.canonicalPath === '/'
+        ? [
+            {
+              '@type': 'FAQPage',
+              '@id': `${baseUrl}/#faq`,
+              mainEntity: HOMEPAGE_FAQ_ITEMS.map((faq) => ({
+                '@type': 'Question',
+                name: faq.question,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: faq.answer,
+                },
+              })),
+            },
+          ]
+        : []),
       ...(isCoursePage
         ? [
             {
@@ -924,7 +1092,10 @@ export function buildStructuredData(
               '@id': `${pageUrl}#course`,
               name: matched[0].title,
               url: pageUrl,
-              description: matched[0].description || matched[0].title,
+              description: truncateAtWordBoundary(
+                sanitizeOgText(matched[0].description) || sanitizeOgText(matched[0].title),
+                220
+              ),
               inLanguage: 'bn-BD',
               image:
                 matched[0].imageUrl && matched[0].imageUrl.startsWith('https://')
@@ -957,11 +1128,14 @@ export function buildStructuredData(
                   '@type': 'Course',
                   name: course.title,
                   url: `${baseUrl}/courses/${encodeURIComponent(course.slug)}`,
-                  description: course.description || course.title,
+                  description: truncateAtWordBoundary(
+                    sanitizeOgText(course.description) || sanitizeOgText(course.title),
+                    180
+                  ),
                   image:
                     course.imageUrl && course.imageUrl.startsWith('https://')
                       ? course.imageUrl
-                      : `${baseUrl}/images/logo.png`,
+                      : `${baseUrl}/icon-512.png`,
                   provider: {
                     '@type': 'Organization',
                     name: '10 Minute School',

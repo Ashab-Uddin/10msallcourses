@@ -355,11 +355,11 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             onNavigateHome();
           }}
           className="flex items-center cursor-pointer group shrink-0 select-none py-0.5 transition-transform hover:scale-105 active:scale-95"
-          title="১০ মিনিট স্কুল কোর্স মার্কেটপ্লেস"
+          title="10 Minute School All Courses"
         >
           <Image
             src="/images/logo-transparent.png"
-            alt="১০ মিনিট স্কুল কোর্স মার্কেটপ্লেস লোগো"
+            alt="10 Minute School All Courses লোগো"
             width={638}
             height={296}
             priority

@@ -2,9 +2,10 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: '10ms All Courses',
-    short_name: '10msallcourses',
-    description: 'Explore all 10 Minute School courses in one place.',
+    name: '10 Minute School All Courses',
+    short_name: '10ms All Courses',
+    description:
+      '10 Minute School All Courses — HSC, SSC, Class 6–10 online batches, university admission, Spoken English, IELTS and skills courses with instant discount.',
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',

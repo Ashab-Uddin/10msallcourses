@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { getPublicPortalData } from '@/src/db/repository';
+import { getPublicBookStoreData } from '@/src/db/bookRepository';
 import { getRouteCourses, getSiteBaseUrl } from '@/src/lib/seo';
 import { isReservedCategorySlug } from '@/src/lib/courseSlug';
 import { NAVBAR_GROUP_PATHS } from '@/src/lib/navbarCategories';
@@ -9,7 +10,7 @@ export const dynamic = 'force-dynamic';
 type Freq = MetadataRoute.Sitemap[number]['changeFrequency'];
 
 // Canonical, indexable (HTTP 200, self-canonical) paths only. Aliases such as
-// /ssc/ssc-29, /hsc, /ssc, /class-10 and /academic/* redirect (301) and are excluded.
+// /ssc/ssc-29, /hsc, /ssc, /class-10, /admission and /academic/* redirect (301) and are excluded.
 const STATIC_PATHS: Array<{ path: string; freq: Freq; priority: number }> = [
   { path: '/', freq: 'daily', priority: 1.0 },
   { path: '/online-batch', freq: 'weekly', priority: 0.9 },
@@ -19,13 +20,13 @@ const STATIC_PATHS: Array<{ path: string; freq: Freq; priority: number }> = [
   { path: '/ssc/ssc-28', freq: 'weekly', priority: 0.9 },
   { path: '/class-9', freq: 'weekly', priority: 0.9 },
   { path: '/class-5', freq: 'monthly', priority: 0.8 },
-  { path: '/class-6', freq: 'monthly', priority: 0.8 },
-  { path: '/class-7', freq: 'monthly', priority: 0.8 },
-  { path: '/class-8', freq: 'monthly', priority: 0.8 },
+  { path: '/class-6', freq: 'monthly', priority: 0.85 },
+  { path: '/class-7', freq: 'monthly', priority: 0.85 },
+  { path: '/class-8', freq: 'monthly', priority: 0.85 },
   { path: '/skills', freq: 'weekly', priority: 0.85 },
   { path: '/free-course', freq: 'weekly', priority: 0.85 },
   { path: '/language-learning', freq: 'weekly', priority: 0.85 },
-  { path: '/books', freq: 'weekly', priority: 0.7 },
+  { path: '/books', freq: 'weekly', priority: 0.75 },
   ...Object.values(NAVBAR_GROUP_PATHS).map((path) => ({
     path,
     freq: 'weekly' as Freq,
@@ -33,7 +34,18 @@ const STATIC_PATHS: Array<{ path: string; freq: Freq; priority: number }> = [
   })),
 ];
 
-const ALIAS_SLUGS = new Set(['ssc-29', 'free', 'free-courses', 'school', 'hsc', 'ssc', 'class-10']);
+const ALIAS_SLUGS = new Set([
+  'ssc-29',
+  'free',
+  'free-courses',
+  'school',
+  'hsc',
+  'ssc',
+  'class-10',
+  'admission',
+  'book-store',
+  'academic',
+]);
 
 function toDate(raw?: string | null): Date | undefined {
   if (!raw) return undefined;
@@ -52,10 +64,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   let categories: Awaited<ReturnType<typeof getPublicPortalData>>['categories'] = [];
   let courses: Awaited<ReturnType<typeof getPublicPortalData>>['courses'] = [];
+  let bookCategories: Awaited<ReturnType<typeof getPublicBookStoreData>>['bookCategories'] = [];
   try {
-    const data = await getPublicPortalData();
+    const [data, bookData] = await Promise.all([
+      getPublicPortalData(),
+      getPublicBookStoreData().catch(() => ({ bookCategories: [], books: [] })),
+    ]);
     categories = data.categories || [];
     courses = (data.courses || []).filter((c) => c.status === 'active' || c.status === 'closed');
+    bookCategories = bookData.bookCategories || [];
   } catch {
     // Fall back to static entries without lastmod
   }
@@ -90,8 +107,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     add(path, 'weekly', 0.75, latest(pageCourses.map(courseDate)));
   }
 
+  for (const bookCat of bookCategories) {
+    if (!bookCat.slug || (bookCat.status || 'active') !== 'active') continue;
+    add(`/books/${encodeURIComponent(bookCat.slug)}`, 'weekly', 0.7, toDate(bookCat.updatedAt || bookCat.createdAt));
+  }
+
   for (const course of courses) {
-    add(`/courses/${encodeURIComponent(course.slug)}`, 'weekly', 0.6, courseDate(course));
+    add(`/courses/${encodeURIComponent(course.slug)}`, 'weekly', 0.65, courseDate(course));
   }
 
   return entries;

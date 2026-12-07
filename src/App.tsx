@@ -54,7 +54,9 @@ import { ClassSelectorStrip } from './components/public/ClassSelectorStrip.tsx';
 import { GlassAmbientBackdrop } from './components/public/GlassAmbientBackdrop.tsx';
 import { FloatingContactWidget } from './components/public/FloatingContactWidget.tsx';
 import { SiteFooter } from './components/public/SiteFooter.tsx';
+import { HomeSeoOverviewSection } from './components/public/HomeSeoOverviewSection.tsx';
 import { SiteContactProvider } from './components/public/SiteContactContext.tsx';
+import { DEFAULT_SITE_NAME, DEFAULT_SITE_TITLE } from './lib/seo.ts';
 import { toBengaliNumber } from './utils/format.ts';
 import { parseCurrentRoute, type RouteState } from './lib/publicRoutes.ts';
 import {
@@ -176,6 +178,7 @@ export default function App({
   const ssrPathname = usePathname() || '/';
   const navLocation = useNavigationLocation(ssrPathname);
   const currentPath = navLocation.pathname;
+  const currentSearch = navLocation.search;
   const currentHash = navLocation.hash;
 
   // Public categories initialized up front so root-level /{slug} routing resolves immediately
@@ -361,6 +364,38 @@ export default function App({
     }
   }, []);
 
+  // Support Google SearchAction (/?q={search_term_string}) on homepage
+  const lastSyncedQueryParamRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (route.view !== 'home') {
+      lastSyncedQueryParamRef.current = null;
+      return;
+    }
+    const params = new URLSearchParams(currentSearch || '');
+    const urlQuery = (params.get('q') || '').trim();
+    if (!urlQuery || lastSyncedQueryParamRef.current === urlQuery) {
+      return;
+    }
+    lastSyncedQueryParamRef.current = urlQuery;
+    const timer = window.setTimeout(() => {
+      setSearchQuery(urlQuery);
+      setSelectedCategory('all');
+      setPriceFilter('all');
+      setOnlyPopular(false);
+      window.setTimeout(() => {
+        document.getElementById('courses')?.scrollIntoView({ behavior: 'smooth' });
+      }, 120);
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, [
+    route.view,
+    currentSearch,
+    setSearchQuery,
+    setSelectedCategory,
+    setPriceFilter,
+    setOnlyPopular,
+  ]);
+
   const fetchPublicData = useCallback(async () => {
     setFetchError(null);
     try {
@@ -408,9 +443,6 @@ export default function App({
       }
       if (data.settings) {
         setSettings(data.settings);
-        if (data.settings.siteTitle && typeof document !== 'undefined') {
-          document.title = data.settings.siteTitle;
-        }
       }
       portalDataLoadedRef.current = true;
     } catch (err) {
@@ -546,71 +578,71 @@ export default function App({
     }
   }, [route.view, matchedSharedCourse]);
 
-  // Sync browser document.title for all dynamic academic routes and catalog views
+  // Sync browser document.title consistently with SSR SEO metadata
   useEffect(() => {
     if (route.view === 'course') {
       document.title = matchedSharedCourse
-        ? `${matchedSharedCourse.title} — ১০ মিনিট স্কুল`
-        : 'কোর্স বিস্তারিত — ১০ মিনিট স্কুল';
+        ? `${matchedSharedCourse.title} | ${DEFAULT_SITE_NAME}`
+        : `কোর্স বিস্তারিত | ${DEFAULT_SITE_NAME}`;
     } else if (route.view === 'bookstore') {
       const matchedBookCat = route.categorySlug
         ? bookCategories.find((cat) => cat.slug === route.categorySlug)
         : undefined;
       document.title = matchedBookCat
-        ? `${matchedBookCat.sectionTitle || matchedBookCat.name} — 10MS বুক স্টোর`
-        : '10MS স্টোর — বুক স্টোর ও প্রিন্টেড বই — 10msallcourses.com';
+        ? `${matchedBookCat.sectionTitle || matchedBookCat.name} — 10MS বুক স্টোর | ${DEFAULT_SITE_NAME}`
+        : `10MS বুক স্টোর — মাস্টারবুক ও প্রয়োজনীয় বই | ${DEFAULT_SITE_NAME}`;
     } else if (route.view === 'academic') {
       if (route.level === 'ssc') {
         document.title =
           route.batchOrClass === 'ssc-27'
-            ? 'SSC 27 অনলাইন ব্যাচ — ১০ মিনিট স্কুল'
-            : 'SSC 28 অনলাইন ব্যাচ — ১০ মিনিট স্কুল';
+            ? `SSC 27 অনলাইন ব্যাচ | ${DEFAULT_SITE_NAME}`
+            : `SSC 28 অনলাইন ব্যাচ | ${DEFAULT_SITE_NAME}`;
       } else if (route.level === 'hsc') {
         if (route.batchOrClass === 'hsc-26') {
-          document.title = 'HSC 26 অনলাইন ব্যাচ ও এডমিশন — ১০ মিনিট স্কুল';
+          document.title = `HSC 26 অনলাইন ব্যাচ ও এডমিশন | ${DEFAULT_SITE_NAME}`;
         } else if (route.batchOrClass === 'hsc-27') {
-          document.title = 'HSC 27 অনলাইন ব্যাচ — ১০ মিনিট স্কুল';
+          document.title = `HSC 27 অনলাইন ব্যাচ | ${DEFAULT_SITE_NAME}`;
         } else {
-          document.title = 'HSC 28 অনলাইন ব্যাচ — ১০ মিনিট স্কুল';
+          document.title = `HSC 28 অনলাইন ব্যাচ | ${DEFAULT_SITE_NAME}`;
         }
       } else if (route.level === 'class') {
         const cNum = parseInt(route.batchOrClass.replace('class', ''), 10) || 6;
         const bnOrdinal = CLASS_BENGALI_ORDINALS[cNum] || `${toBengaliNumber(cNum)}ম`;
-        document.title = `${bnOrdinal} শ্রেণি অনলাইন ব্যাচ — ১০ মিনিট স্কুল`;
+        document.title = `${bnOrdinal} শ্রেণি অনলাইন ব্যাচ | ${DEFAULT_SITE_NAME}`;
       }
     } else if (route.view === 'academic_overview') {
-      document.title = `${onlineBatchPageConfig.header.title || 'একাডেমিক অনলাইন ব্যাচ 2027'} — ১০ মিনিট স্কুল`;
+      document.title = `${onlineBatchPageConfig.header.title || 'একাডেমিক অনলাইন ব্যাচ 2027'} | ${DEFAULT_SITE_NAME}`;
     } else if (route.view === 'navgroup') {
       const groupMeta = NAVBAR_GROUP_PAGE_META[route.groupKey];
       const selectedCat = route.categorySlug
         ? categories.find((c) => categorySlugsMatch(c.slug, route.categorySlug!))
         : undefined;
-      document.title = selectedCat
-        ? `${selectedCat.name} — ${groupMeta.breadcrumbLabel} | ১০ মিনিট স্কুল`
-        : groupMeta.seoTitle;
+      const baseGroupTitle = selectedCat
+        ? `${selectedCat.name} — ${groupMeta.breadcrumbLabel}`
+        : groupMeta.seoTitle.replace(/\s*[—|-]\s*১০ মিনিট স্কুল\s*$/i, '').trim();
+      document.title = `${baseGroupTitle} | ${DEFAULT_SITE_NAME}`;
     } else if (route.view === 'category') {
       const cat = categories.find((c) => categorySlugsMatch(c.slug, route.slug));
-      document.title = cat
-        ? `${cat.name} — ১০ মিনিট স্কুল`
+      const baseCatTitle = cat
+        ? cat.name
         : route.slug === 'free-course'
-          ? 'ফ্রি কোর্স — ১০ মিনিট স্কুল'
+          ? 'ফ্রি কোর্স'
           : route.slug === 'class-9' || route.slug === 'ssc-29'
-            ? '৯ম শ্রেণি (SSC 29) অনলাইন ব্যাচ — ১০ মিনিট স্কুল'
+            ? '৯ম শ্রেণি (SSC 29) অনলাইন ব্যাচ'
           : route.slug === 'hsc-28'
-            ? 'HSC 28 অনলাইন ব্যাচ ও বিভাগসমূহ — ১০ মিনিট স্কুল'
+            ? 'HSC 28 অনলাইন ব্যাচ ও বিভাগসমূহ'
             : route.slug === 'hsc-27'
-              ? 'HSC 27 অনলাইন ব্যাচ — ১০ মিনিট স্কুল'
-              : 'কোর্স ক্যাটালগ — ১০ মিনিট স্কুল';
+              ? 'HSC 27 অনলাইন ব্যাচ'
+              : 'কোর্স ক্যাটালগ';
+      document.title = `${baseCatTitle} | ${DEFAULT_SITE_NAME}`;
     } else if (route.view === 'home') {
-      document.title =
-        settings?.siteTitle || '১০ মিনিট স্কুল কোর্স — ৩D ক্লাস সিলেক্টর ও মডার্ন কোর্স পোর্টাল';
+      document.title = DEFAULT_SITE_TITLE;
     }
   }, [
     route,
     matchedSharedCourse,
     categories,
     bookCategories,
-    settings?.siteTitle,
     onlineBatchPageConfig.header.title,
   ]);
 
@@ -1826,6 +1858,9 @@ export default function App({
               </div>
             </div>
           </section>
+
+          {/* SEO COURSE DIRECTORY & FAQ OVERVIEW */}
+          <HomeSeoOverviewSection onNavigate={navigate} />
         </main>
 
       {appToast && (
