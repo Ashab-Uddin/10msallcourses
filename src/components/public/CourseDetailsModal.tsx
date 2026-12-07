@@ -179,7 +179,7 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
                         : `৳${toBengaliNumber(course.discountPrice)}`}
                     </span>
                     {course.originalPrice > course.discountPrice && (
-                      <span className="text-xs text-[#7A5A5D] line-through">
+                      <span className="text-sm sm:text-base font-bold text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px]">
                         ৳{toBengaliNumber(course.originalPrice)}
                       </span>
                     )}

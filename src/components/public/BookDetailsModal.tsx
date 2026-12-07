@@ -164,7 +164,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
                   </span>
                   {book.originalPrice > book.price && (
                     <>
-                      <span className="text-sm font-medium text-[#7A5A5D] line-through">
+                      <span className="text-base sm:text-lg font-bold text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px]">
                         ৳{toBengaliNumber(book.originalPrice)}
                       </span>
                       <span className="text-xs font-bold text-[#007a3d] bg-emerald-50/90 border border-emerald-500/70 px-2.5 py-0.5 rounded-full">

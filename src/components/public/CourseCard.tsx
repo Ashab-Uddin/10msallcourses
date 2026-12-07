@@ -553,21 +553,21 @@ export const CourseCard: React.FC<CourseCardProps> = ({
 
             {/* Price Row: Discounted Price + Strikethrough Original + Green Outlined Badge */}
             <div
-              className={`flex items-center justify-between flex-nowrap border-t border-white/75 tabular-nums ${
+              className={`flex items-center justify-between border-t border-white/75 tabular-nums ${
                 compactMobile
-                  ? 'gap-1 sm:gap-2 mt-1 pt-1.5 pb-1.5 sm:pt-1.5 sm:pb-2'
-                  : 'gap-2 mt-1 pt-1.5 pb-2'
+                  ? 'flex-wrap sm:flex-nowrap gap-x-1 gap-y-1 sm:gap-2 mt-1 pt-1.5 pb-1.5 sm:pt-1.5 sm:pb-2'
+                  : 'flex-nowrap gap-2 mt-1 pt-1.5 pb-2'
               }`}
             >
               <div
                 className={`flex items-baseline min-w-0 ${
-                  compactMobile ? 'gap-0.5 min-[390px]:gap-1 sm:gap-2' : 'gap-2'
+                  compactMobile ? 'gap-1 min-[390px]:gap-1.5 sm:gap-2' : 'gap-2 sm:gap-2.5'
                 }`}
               >
                 <span
                   className={`font-black text-[#007a3d] whitespace-nowrap leading-none sm:leading-normal shrink-0 ${
                     compactMobile
-                      ? 'text-[11.5px] min-[390px]:text-[12.5px] sm:text-2xl tracking-tighter sm:tracking-tight'
+                      ? 'text-[12px] min-[390px]:text-[13px] sm:text-2xl tracking-tighter sm:tracking-tight'
                       : 'text-xl sm:text-2xl tracking-tight'
                   }`}
                 >
@@ -575,10 +575,10 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 </span>
                 {course.originalPrice > course.discountPrice && (
                   <span
-                    className={`text-[#7A5A5D] line-through font-normal whitespace-nowrap leading-none sm:leading-normal ${
+                    className={`text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px] font-bold whitespace-nowrap leading-none sm:leading-normal ${
                       compactMobile
-                        ? 'text-[8.5px] min-[390px]:text-[9px] sm:text-xs tracking-tighter sm:tracking-normal'
-                        : 'text-xs'
+                        ? 'text-[11px] min-[390px]:text-[12px] sm:text-base tracking-tight sm:tracking-normal'
+                        : 'text-[15px] sm:text-base'
                     }`}
                   >
                     ৳{toBengaliNumber(course.originalPrice)}

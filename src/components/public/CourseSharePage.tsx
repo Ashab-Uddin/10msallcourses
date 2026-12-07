@@ -390,7 +390,7 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
                       : `৳${toBengaliNumber(course.discountPrice)}`}
                   </span>
                   {course.originalPrice > course.discountPrice && (
-                    <span className="text-sm text-[#7A5A5D] line-through font-medium">
+                    <span className="text-base sm:text-lg text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px] font-bold">
                       ৳{toBengaliNumber(course.originalPrice)}
                     </span>
                   )}

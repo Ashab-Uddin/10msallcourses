@@ -251,8 +251,8 @@ export const BookCard: React.FC<BookCardProps> = ({
               </span>
               {book.originalPrice > book.price && (
                 <span
-                  className={`text-[#7A5A5D] line-through font-normal ${
-                    compactMobile ? 'text-[10px] sm:text-xs' : 'text-xs'
+                  className={`text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px] font-bold whitespace-nowrap ${
+                    compactMobile ? 'text-xs sm:text-base' : 'text-[15px] sm:text-base'
                   }`}
                 >
                   ৳{toBengaliNumber(book.originalPrice)}
