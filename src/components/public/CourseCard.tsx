@@ -300,8 +300,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 <span
                   className={`inline-block bg-black/90 border border-white/20 text-white font-black rounded-full uppercase tracking-wider shadow-sm ${
                     compactMobile
-                      ? 'text-[8px] sm:text-[10.5px] px-1.5 sm:px-2.5 py-[1px] sm:py-0.5'
-                      : 'text-[10px] sm:text-[10.5px] px-2.5 py-0.5'
+                      ? 'text-[9px] sm:text-[11.5px] px-1.5 sm:px-2.5 py-[1px] sm:py-0.5'
+                      : 'text-[11px] sm:text-[11.5px] px-2.5 py-0.5'
                   }`}
                 >
                   {topBadge}
@@ -311,8 +311,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 <div
                   className={`inline-block bg-white ${banner.textColor} font-black rounded-md shadow-sm leading-tight line-clamp-1 ${
                     compactMobile
-                      ? 'text-[9.5px] sm:text-[13px] px-2 sm:px-3.5 py-0.5 sm:py-1 mt-1 sm:mt-1.5'
-                      : 'text-xs sm:text-[13px] px-3.5 py-1 mt-1.5'
+                      ? 'text-[10.5px] sm:text-[14px] px-2 sm:px-3.5 py-0.5 sm:py-1 mt-1 sm:mt-1.5'
+                      : 'text-xs sm:text-[14px] px-3.5 py-1 mt-1.5'
                   }`}
                 >
                   {middleBadge}
@@ -322,8 +322,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 <div
                   className={`text-white font-bold drop-shadow-xs truncate opacity-95 ${
                     compactMobile
-                      ? 'text-[8.5px] sm:text-xs mt-0.5 sm:mt-1 max-w-[130px] sm:max-w-[240px]'
-                      : 'text-[11px] sm:text-xs mt-1 max-w-[240px]'
+                      ? 'text-[9.5px] sm:text-xs mt-0.5 sm:mt-1 max-w-[130px] sm:max-w-[240px]'
+                      : 'text-[12px] sm:text-xs mt-1 max-w-[240px]'
                   }`}
                 >
                   {subTitle}
@@ -345,8 +345,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 <span
                   className={`inline-flex items-center rounded-full bg-amber-600/95 text-white font-black tracking-tight shadow-md border border-amber-300/60 shrink-0 whitespace-nowrap ${
                     compactMobile
-                      ? 'px-1.5 sm:px-2.5 py-[1px] sm:py-0.5 text-[8px] sm:text-[11px]'
-                      : 'px-2.5 py-0.5 text-[10px] sm:text-[11px]'
+                      ? 'px-1.5 sm:px-2.5 py-[1px] sm:py-0.5 text-[9px] sm:text-[12px]'
+                      : 'px-2.5 py-0.5 text-[11px] sm:text-[12px]'
                   }`}
                 >
                   ভর্তি বন্ধ
@@ -357,8 +357,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 <span
                   className={`inline-flex items-center rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white font-black tracking-tight shadow-[0_4px_12px_-2px_rgba(249,115,22,0.55)] border border-orange-300/40 tabular-nums shrink-0 whitespace-nowrap ${
                     compactMobile
-                      ? 'px-1.5 sm:px-2.5 py-[1px] sm:py-0.5 text-[8px] sm:text-[11px]'
-                      : 'px-2.5 py-0.5 text-[10px] sm:text-[11px]'
+                      ? 'px-1.5 sm:px-2.5 py-[1px] sm:py-0.5 text-[9px] sm:text-[12px]'
+                      : 'px-2.5 py-0.5 text-[11px] sm:text-[12px]'
                   }`}
                 >
                   {toBengaliNumber(computedDiscountPercent)}% ছাড়
@@ -381,11 +381,11 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 <div
                   className={`inline-flex items-center bg-black/85 backdrop-blur-md text-white font-bold rounded-full border border-white/20 shadow-sm truncate ${
                     compactMobile
-                      ? 'gap-0.5 sm:gap-1 text-[8px] sm:text-[11px] px-1.5 sm:px-2.5 py-[1px] sm:py-0.5 max-w-[56%] sm:max-w-[60%]'
-                      : 'gap-1 text-[10px] sm:text-[11px] px-2.5 py-0.5 max-w-[60%]'
+                      ? 'gap-0.5 sm:gap-1 text-[9px] sm:text-[12px] px-1.5 sm:px-2.5 py-[1px] sm:py-0.5 max-w-[56%] sm:max-w-[60%]'
+                      : 'gap-1 text-[11px] sm:text-[12px] px-2.5 py-0.5 max-w-[60%]'
                   }`}
                 >
-                  <span className={`text-amber-400 shrink-0 ${compactMobile ? 'text-[9px] sm:text-xs' : 'text-xs'}`}>
+                  <span className={`text-amber-400 shrink-0 ${compactMobile ? 'text-[10px] sm:text-xs' : 'text-xs'}`}>
                     ⚡
                   </span>
                   <span className="truncate">{bottomLeftBadge}</span>
@@ -399,8 +399,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 <div
                   className={`bg-[#008744] text-white font-black rounded-full shadow-sm tracking-tight shrink-0 border border-emerald-400/30 ${
                     compactMobile
-                      ? 'text-[8px] sm:text-[11px] px-1.5 sm:px-2.5 py-[1px] sm:py-0.5'
-                      : 'text-[10px] sm:text-[11px] px-2.5 py-0.5'
+                      ? 'text-[9px] sm:text-[12px] px-1.5 sm:px-2.5 py-[1px] sm:py-0.5'
+                      : 'text-[11px] sm:text-[12px] px-2.5 py-0.5'
                   }`}
                 >
                   {discountBadge}
@@ -425,8 +425,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 onClick={() => handleCardClick('card_title')}
                 className={`font-bold text-[#2A0F12] line-clamp-2 hover:text-[#E22B2B] transition-colors cursor-pointer ${
                   compactMobile
-                    ? 'text-[11.5px] sm:text-[15px] leading-[1.35] sm:leading-snug min-h-[2rem] sm:min-h-[2.45rem]'
-                    : 'text-sm sm:text-[15px] leading-snug min-h-[2.45rem]'
+                    ? 'text-[12.5px] sm:text-[16px] leading-[1.35] sm:leading-snug min-h-[2rem] sm:min-h-[2.45rem]'
+                    : 'text-sm sm:text-[16px] leading-snug min-h-[2.45rem]'
                 }`}
                 title={course.title}
               >
@@ -437,8 +437,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 onClick={() => handleCardClick('card_title')}
                 className={`font-bold text-[#2A0F12] line-clamp-2 hover:text-[#E22B2B] transition-colors cursor-pointer ${
                   compactMobile
-                    ? 'text-[11.5px] sm:text-[15px] leading-[1.35] sm:leading-snug min-h-[2rem] sm:min-h-[2.45rem]'
-                    : 'text-sm sm:text-[15px] leading-snug min-h-[2.45rem]'
+                    ? 'text-[12.5px] sm:text-[16px] leading-[1.35] sm:leading-snug min-h-[2rem] sm:min-h-[2.45rem]'
+                    : 'text-sm sm:text-[16px] leading-snug min-h-[2.45rem]'
                 }`}
                 title={course.title}
               >
@@ -455,8 +455,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                       <span
                         className={`inline-flex items-center rounded-full bg-gradient-to-r from-[#e22b2b] to-[#b91c1c] text-white font-bold tracking-tight leading-[1.2] shadow-[0_2px_8px_-2px_rgba(185,28,28,0.45)] max-w-full truncate ${
                           compactMobile
-                            ? 'text-[9px] sm:text-[11px] px-2 sm:px-2.5 py-[2.5px] sm:py-[3.5px]'
-                            : 'text-[10.5px] sm:text-[11px] px-2.5 py-[3.5px]'
+                            ? 'text-[10px] sm:text-[12px] px-2 sm:px-2.5 py-[2.5px] sm:py-[3.5px]'
+                            : 'text-[11.5px] sm:text-[12px] px-2.5 py-[3.5px]'
                         }`}
                       >
                         এই কোর্সে যা যা থাকছে
@@ -493,8 +493,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                               <span
                                 className={`bn-digits-fix font-medium line-clamp-1 ${
                                   compactMobile
-                                    ? 'text-[10px] sm:text-[11.5px] leading-snug'
-                                    : 'text-[11.5px] leading-snug'
+                                    ? 'text-[11px] sm:text-[12.5px] leading-snug'
+                                    : 'text-[12.5px] leading-snug'
                                 }`}
                               >
                                 {feat.title}
@@ -525,7 +525,7 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                     aria-expanded={isDetailsOpen}
                     className={`relative z-10 group/see inline-flex items-center justify-center gap-1 rounded-full bg-transparent hover:bg-white/60 font-bold text-[#b91c1c] hover:text-[#eb1c24] transition-all duration-200 cursor-pointer whitespace-nowrap leading-none ${
                       compactMobile
-                        ? 'text-[10px] sm:text-xs py-0.5 px-2'
+                        ? 'text-[11px] sm:text-xs py-0.5 px-2'
                         : 'text-xs py-0.5 px-2.5'
                     }`}
                   >
@@ -573,11 +573,11 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                       className={`font-black text-[#007a3d] whitespace-nowrap leading-none sm:leading-normal shrink-0 ${
                         compactMobile
                           ? hasFiveDigitPrice
-                            ? 'text-[12px] min-[390px]:text-[13px] sm:text-[17px] xl:text-[18px] tracking-tighter sm:tracking-tight'
-                            : 'text-[12px] min-[390px]:text-[13px] sm:text-[19px] xl:text-[20px] tracking-tighter sm:tracking-tight'
+                            ? 'text-[13px] min-[390px]:text-[14px] sm:text-[18px] xl:text-[19px] tracking-tighter sm:tracking-tight'
+                            : 'text-[13px] min-[390px]:text-[14px] sm:text-[20px] xl:text-[21px] tracking-tighter sm:tracking-tight'
                           : hasFiveDigitPrice
-                            ? 'text-[17px] sm:text-[17px] xl:text-[18px] tracking-tight'
-                            : 'text-lg sm:text-[19px] xl:text-[20px] tracking-tight'
+                            ? 'text-[18px] sm:text-[18px] xl:text-[19px] tracking-tight'
+                            : 'text-lg sm:text-[20px] xl:text-[21px] tracking-tight'
                       }`}
                     >
                       {course.discountPrice === 0
@@ -589,10 +589,10 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                         className={`text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px] font-bold whitespace-nowrap leading-none sm:leading-normal ${
                           compactMobile
                             ? hasFiveDigitPrice
-                              ? 'text-[11px] min-[390px]:text-[12px] sm:text-[13px] xl:text-[13.5px] tracking-tight'
-                              : 'text-[11px] min-[390px]:text-[12px] sm:text-sm tracking-tight sm:tracking-normal'
+                              ? 'text-[12px] min-[390px]:text-[13px] sm:text-[14px] xl:text-[14.5px] tracking-tight'
+                              : 'text-[12px] min-[390px]:text-[13px] sm:text-sm tracking-tight sm:tracking-normal'
                             : hasFiveDigitPrice
-                              ? 'text-[13px] sm:text-[13.5px] xl:text-sm tracking-tight'
+                              ? 'text-[14px] sm:text-[14.5px] xl:text-sm tracking-tight'
                               : 'text-sm tracking-normal'
                         }`}
                       >
@@ -605,8 +605,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                     <span
                       className={`ml-auto shrink-0 border border-emerald-500/80 text-[#007a3d] bg-emerald-50/90 font-bold rounded-full whitespace-nowrap shadow-2xs ${
                         compactMobile
-                          ? 'text-[7.5px] min-[390px]:text-[8px] sm:text-[11px] leading-tight sm:leading-normal px-1 min-[390px]:px-1.5 sm:px-2 py-[1px] sm:py-0.5'
-                          : 'text-[10.5px] sm:text-[11px] px-2 py-0.5'
+                          ? 'text-[8.5px] min-[390px]:text-[9px] sm:text-[12px] leading-tight sm:leading-normal px-1 min-[390px]:px-1.5 sm:px-2 py-[1px] sm:py-0.5'
+                          : 'text-[11.5px] sm:text-[12px] px-2 py-0.5'
                       }`}
                     >
                       ৳{toBengaliNumber(savingsAmount)} ছাড়
@@ -623,7 +623,7 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 disabled
                 className={`w-full bg-slate-100 text-slate-500 border border-slate-200/90 font-bold flex items-center justify-center cursor-not-allowed select-none shadow-2xs ${
                   compactMobile
-                    ? 'text-[10.5px] sm:text-sm py-1.5 sm:py-2.5 px-2 sm:px-4 rounded-lg sm:rounded-xl gap-1 sm:gap-1.5 whitespace-nowrap'
+                    ? 'text-[11.5px] sm:text-sm py-1.5 sm:py-2.5 px-2 sm:px-4 rounded-lg sm:rounded-xl gap-1 sm:gap-1.5 whitespace-nowrap'
                     : 'text-xs sm:text-sm py-2.5 px-4 rounded-xl gap-1.5'
                 }`}
               >
@@ -636,7 +636,7 @@ export const CourseCard: React.FC<CourseCardProps> = ({
                 onClick={() => handleCardClick('card_button')}
                 className={`group/btn relative overflow-hidden w-full bg-gradient-to-r from-[#ff5252] via-[#e22b2b] to-[#b91c1c] hover:from-[#eb2026] hover:to-[#991b1b] text-white font-bold flex items-center justify-center shadow-[0_8px_20px_-8px_rgba(226,43,43,0.65),inset_0_1px_0_rgba(255,255,255,0.35)] hover:shadow-[0_12px_24px_-8px_rgba(185,28,28,0.75)] active:scale-[0.98] transition-all duration-300 cursor-pointer ${
                   compactMobile
-                    ? 'text-[10.5px] sm:text-sm py-1.5 sm:py-2.5 px-2 sm:px-4 rounded-lg sm:rounded-xl gap-1 sm:gap-2 whitespace-nowrap'
+                    ? 'text-[11.5px] sm:text-sm py-1.5 sm:py-2.5 px-2 sm:px-4 rounded-lg sm:rounded-xl gap-1 sm:gap-2 whitespace-nowrap'
                     : 'text-xs sm:text-sm py-2.5 px-4 rounded-xl gap-2'
                 }`}
               >

@@ -118,7 +118,7 @@ export const JuniorClassSection: React.FC<JuniorClassSectionProps> = ({
               className="w-24 sm:w-32 h-[3px] mx-auto rounded-full bg-gradient-to-r from-[#ff5252] via-[#E22B2B] to-[#b91c1c] mt-2.5 mb-3.5"
             />
 
-            <p className="text-xs sm:text-[13px] xl:text-[14px] text-[#6B4C4F] font-normal leading-relaxed max-w-2xl lg:max-w-none lg:whitespace-nowrap mx-auto">
+            <p className="text-xs sm:text-[14px] xl:text-[15px] text-[#6B4C4F] font-normal leading-relaxed max-w-2xl lg:max-w-none lg:whitespace-nowrap mx-auto">
               {meta.description}
             </p>
           </div>

@@ -774,7 +774,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
           </span>
         </div>
 
-        <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-extrabold tabular-nums">
+        <div className="flex flex-wrap items-center gap-1.5 text-[11.5px] font-extrabold tabular-nums">
           <span
             className={`px-2.5 py-0.5 rounded-full border ${
               activeItems.length > 0
@@ -790,7 +790,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
         </div>
       </div>
 
-      <p className="text-[11px] text-[#6B4C4F] leading-relaxed">
+      <p className="text-[12px] text-[#6B4C4F] leading-relaxed">
         সক্রিয় (Published) তালিকার প্রথম{' '}
         <strong>{toBengaliNumber(CARD_VISIBLE_COURSE_FEATURES)}টি</strong> ফিচার মেইন
         কোর্স কার্ডে প্রদর্শিত হবে এবং <strong>Show More</strong> বাটনে ক্লিক করলে সকল
@@ -798,7 +798,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
       </p>
 
       {localError && (
-        <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-[11px] font-bold flex items-center justify-between gap-2">
+        <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-[12px] font-bold flex items-center justify-between gap-2">
           <span className="flex items-center gap-1.5 min-w-0">
             <AlertCircle className="w-4 h-4 text-rose-600 shrink-0" />
             <span className="break-words">{localError}</span>
@@ -815,7 +815,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
       )}
 
       {localSuccess && (
-        <div className="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold flex items-center justify-between gap-2">
+        <div className="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-[12px] font-bold flex items-center justify-between gap-2">
           <span className="flex items-center gap-1.5 min-w-0">
             <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
             <span className="break-words">{localSuccess}</span>
@@ -834,11 +834,11 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
       {/* Existing Course Feature Import / Reuse Box */}
       <div className="rounded-2xl border border-sky-200/85 bg-gradient-to-br from-sky-50/65 via-white to-rose-50/35 p-3 space-y-2.5 min-w-0 overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-2 min-w-0">
-          <div className="text-[11.5px] font-extrabold text-[#2A0F12] flex items-center gap-1.5 min-w-0">
+          <div className="text-[12.5px] font-extrabold text-[#2A0F12] flex items-center gap-1.5 min-w-0">
             <CopyPlus className="w-3.5 h-3.5 text-[#b91c1c] shrink-0" />
             <span className="leading-snug">অন্য কোর্স থেকে ফিচার কপি / ইম্পোর্ট করুন (Reuse Existing Features)</span>
           </div>
-          <span className="text-[10px] font-bold text-[#6B4C4F] bg-white/90 border border-sky-200/70 px-2 py-0.5 rounded-full shrink-0 whitespace-nowrap">
+          <span className="text-[11px] font-bold text-[#6B4C4F] bg-white/90 border border-sky-200/70 px-2 py-0.5 rounded-full shrink-0 whitespace-nowrap">
             সোর্স কোর্স অপরিবর্তিত থাকবে
           </span>
         </div>
@@ -878,7 +878,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
             <button
               type="button"
               onClick={() => void handleSelectSourceCourse('')}
-              className="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-[11px] font-bold text-slate-600 cursor-pointer shrink-0 whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-100 text-[12px] font-bold text-slate-600 cursor-pointer shrink-0 whitespace-nowrap"
             >
               <X className="w-3.5 h-3.5" />
               <span>রিসেট</span>
@@ -895,12 +895,12 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                 <span>কোর্সের সংরক্ষিত ফিচারসমূহ লোড হচ্ছে...</span>
               </div>
             ) : sourceLoadError ? (
-              <div className="p-2.5 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-[11px] font-bold flex items-center gap-1.5">
+              <div className="p-2.5 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-[12px] font-bold flex items-center gap-1.5">
                 <AlertCircle className="w-4 h-4 shrink-0" />
                 <span>{sourceLoadError}</span>
               </div>
             ) : sourceFeatures.length === 0 ? (
-              <div className="py-4 text-center text-[11px] font-bold text-[#6B4C4F]">
+              <div className="py-4 text-center text-[12px] font-bold text-[#6B4C4F]">
                 “{selectedSourceCourse?.title || 'নির্বাচিত কোর্স'}”-এ এখনো কোনো ফিচার সংরক্ষিত নেই।
               </div>
             ) : (
@@ -911,7 +911,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                     type="button"
                     onClick={handleToggleSelectAllImport}
                     disabled={selectableSourceFeatures.length === 0 || busyId === 'import'}
-                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 bg-slate-50 hover:bg-rose-50 hover:border-rose-200 text-[11px] font-extrabold text-[#2A0F12] transition cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 bg-slate-50 hover:bg-rose-50 hover:border-rose-200 text-[12px] font-extrabold text-[#2A0F12] transition cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {isAllSelectableChecked ? (
                       <CheckSquare className="w-3.5 h-3.5 text-[#eb1c24]" />
@@ -923,7 +923,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                     </span>
                   </button>
 
-                  <div className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-bold tabular-nums">
+                  <div className="flex flex-wrap items-center gap-1.5 text-[11.5px] font-bold tabular-nums">
                     <span className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-700">
                       মোট: {toBengaliNumber(sourceFeatures.length)}টি
                     </span>
@@ -979,15 +979,15 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
 
                         <div className="flex items-center gap-1 shrink-0">
                           {isAlreadyInTarget ? (
-                            <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[9.5px] font-extrabold whitespace-nowrap">
+                            <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[10.5px] font-extrabold whitespace-nowrap">
                               ইতিমধ্যে যুক্ত
                             </span>
                           ) : !srcItem.isActive ? (
-                            <span className="px-2 py-0.5 rounded-full bg-slate-200 text-slate-600 text-[9.5px] font-extrabold whitespace-nowrap">
+                            <span className="px-2 py-0.5 rounded-full bg-slate-200 text-slate-600 text-[10.5px] font-extrabold whitespace-nowrap">
                               লুকানো
                             </span>
                           ) : (
-                            <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[9.5px] font-extrabold whitespace-nowrap">
+                            <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10.5px] font-extrabold whitespace-nowrap">
                               সক্রিয়
                             </span>
                           )}
@@ -999,7 +999,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
 
                 {/* Import Action Footer */}
                 <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-[11px] font-bold text-[#6B4C4F] tabular-nums">
+                  <span className="text-[12px] font-bold text-[#6B4C4F] tabular-nums">
                     নির্বাচিত:{' '}
                     <strong className="text-[#2A0F12]">
                       {toBengaliNumber(effectiveSelectedImportIds.length)}টি
@@ -1033,7 +1033,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
 
       {/* Add New Feature Input Row */}
       <div className="rounded-2xl border border-rose-200/80 bg-rose-50/35 p-3 space-y-2.5 min-w-0 overflow-hidden">
-        <div className="text-[11px] font-extrabold text-[#2A0F12] flex items-center gap-1.5">
+        <div className="text-[12px] font-extrabold text-[#2A0F12] flex items-center gap-1.5">
           <Sparkles className="w-3.5 h-3.5 text-[#eb1c24] shrink-0" />
           <span>নতুন ফিচার যুক্ত করুন</span>
         </div>
@@ -1096,7 +1096,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
       ) : items.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-rose-200 bg-white/70 p-6 text-center space-y-2">
           <p className="text-xs font-bold text-[#2A0F12]">কোনো ফিচার এখনো যুক্ত করা হয়নি</p>
-          <p className="text-[11px] text-[#6B4C4F]">
+          <p className="text-[12px] text-[#6B4C4F]">
             উপরের ফর্ম থেকে একটি করে ফিচার যোগ করুন অথবা অন্য কোর্স থেকে ইম্পোর্ট করুন।
           </p>
         </div>
@@ -1194,7 +1194,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                         type="button"
                         onClick={() => void handleSaveEdit(item)}
                         disabled={isBusy}
-                        className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold cursor-pointer disabled:opacity-60 whitespace-nowrap"
+                        className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[12px] font-bold cursor-pointer disabled:opacity-60 whitespace-nowrap"
                       >
                         <Check className="w-3.5 h-3.5" />
                         <span>সেভ</span>
@@ -1203,7 +1203,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                         type="button"
                         onClick={() => setEditingId(null)}
                         disabled={isBusy}
-                        className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 text-[11px] font-bold cursor-pointer whitespace-nowrap"
+                        className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 text-[12px] font-bold cursor-pointer whitespace-nowrap"
                       >
                         <X className="w-3.5 h-3.5" />
                         <span>বাতিল</span>
@@ -1222,7 +1222,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                           <GripVertical className="w-4 h-4" />
                         </span>
 
-                        <span className="px-2 py-0.5 rounded-lg bg-rose-50 border border-rose-200 text-[#b91c1c] text-[10.5px] font-black tabular-nums shrink-0 whitespace-nowrap">
+                        <span className="px-2 py-0.5 rounded-lg bg-rose-50 border border-rose-200 text-[#b91c1c] text-[11.5px] font-black tabular-nums shrink-0 whitespace-nowrap">
                           #{toBengaliNumber(idx + 1)}
                         </span>
 
@@ -1243,7 +1243,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                           }
                           disabled={isBusy}
                           aria-label={`${item.title} আইকন পরিবর্তন`}
-                          className="px-1.5 py-1 rounded-lg border border-slate-200 text-[10.5px] font-bold text-[#4A2C2F] bg-white cursor-pointer outline-none max-w-[112px] min-w-0 truncate"
+                          className="px-1.5 py-1 rounded-lg border border-slate-200 text-[11.5px] font-bold text-[#4A2C2F] bg-white cursor-pointer outline-none max-w-[112px] min-w-0 truncate"
                         >
                           {COURSE_FEATURE_ICON_OPTIONS.map((opt) => (
                             <option key={opt.key} value={opt.key}>
@@ -1285,7 +1285,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                               ? 'ওয়েবসাইট থেকে লুকান'
                               : 'ওয়েবসাইটে চালু করুন'
                           }
-                          className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[10.5px] font-extrabold transition cursor-pointer disabled:opacity-50 whitespace-nowrap ${
+                          className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg border text-[11.5px] font-extrabold transition cursor-pointer disabled:opacity-50 whitespace-nowrap ${
                             item.isActive
                               ? 'border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100'
                               : 'border-slate-300 bg-white text-slate-600 hover:bg-slate-100'
@@ -1331,7 +1331,7 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
                     {/* Bottom Content Area: Full-Width Readable Title & Single-Line Visibility Badge */}
                     <div className="flex flex-wrap sm:flex-nowrap items-start sm:items-center justify-between gap-2 min-w-0 pt-0.5">
                       <p
-                        className={`text-xs sm:text-[13px] font-bold leading-snug break-words min-w-0 flex-1 ${
+                        className={`text-xs sm:text-[14px] font-bold leading-snug break-words min-w-0 flex-1 ${
                           item.isActive
                             ? 'text-[#2A0F12]'
                             : 'text-slate-500 line-through'
@@ -1342,15 +1342,15 @@ export const CourseFeaturesManager: React.FC<CourseFeaturesManagerProps> = (prop
 
                       <div className="shrink-0">
                         {!item.isActive ? (
-                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-600 text-[10px] font-extrabold whitespace-nowrap">
+                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-600 text-[11px] font-extrabold whitespace-nowrap">
                             লুকানো (Hidden)
                           </span>
                         ) : activeRank && activeRank <= CARD_VISIBLE_COURSE_FEATURES ? (
-                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[10px] font-extrabold whitespace-nowrap">
+                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-extrabold whitespace-nowrap">
                             কার্ডে দৃশ্যমান (#{toBengaliNumber(activeRank)})
                           </span>
                         ) : (
-                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-[10px] font-extrabold whitespace-nowrap">
+                          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-[11px] font-extrabold whitespace-nowrap">
                             Show More-এ দৃশ্যমান
                           </span>
                         )}

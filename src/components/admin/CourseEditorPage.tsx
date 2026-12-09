@@ -935,7 +935,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                 />
               </div>
               {conflictingSlugCourse && (
-                <div className="mt-2 p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-[11px] font-bold flex flex-wrap items-center justify-between gap-2">
+                <div className="mt-2 p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-[12px] font-bold flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-start gap-1.5 min-w-0 flex-1">
                     <AlertCircle className="w-3.5 h-3.5 text-rose-600 shrink-0 mt-0.5" />
                     <span className="leading-snug">
@@ -953,7 +953,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                     <button
                       type="button"
                       onClick={() => setSlug(suggestedUniqueSlug)}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-rose-300 text-[#b91c1c] hover:bg-rose-100 text-[10.5px] font-extrabold cursor-pointer shrink-0 transition"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-rose-300 text-[#b91c1c] hover:bg-rose-100 text-[11.5px] font-extrabold cursor-pointer shrink-0 transition"
                     >
                       <Sparkles className="w-3 h-3 shrink-0" />
                       <span>নতুন ইউনিক স্লাগ তৈরি করুন</span>
@@ -973,7 +973,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                     <span className="text-red-500">*</span>
                   </span>
                 </label>
-                <span className="px-2.5 py-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[10.5px] font-extrabold tabular-nums">
+                <span className="px-2.5 py-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[11.5px] font-extrabold tabular-nums">
                   {toBengaliNumber(selectedCategorySlugs.length)}টি নির্বাচিত
                 </span>
               </div>
@@ -987,7 +987,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   return (
                     <div
                       key={selSlug}
-                      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${
+                      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[12px] font-bold border transition ${
                         isPrimary
                           ? 'bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white border-[#b91c1c] shadow-xs'
                           : 'bg-rose-50/90 text-[#2A0F12] border-rose-200 hover:border-[#eb1c24]'
@@ -1005,7 +1005,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                       ) : (
                         <>
                           <span>{catName}</span>
-                          <span className="px-1.5 py-0.2 rounded bg-white/20 text-[9.5px] font-extrabold">
+                          <span className="px-1.5 py-0.2 rounded bg-white/20 text-[10.5px] font-extrabold">
                             মূল
                           </span>
                         </>
@@ -1056,7 +1056,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-56 overflow-y-auto pr-0.5">
                   {filteredCategoryOptions.length === 0 ? (
-                    <div className="col-span-full py-4 text-center text-[11px] font-semibold text-[#6B4C4F]">
+                    <div className="col-span-full py-4 text-center text-[12px] font-semibold text-[#6B4C4F]">
                       কোনো ক্যাটাগরি খুঁজে পাওয়া যায়নি।
                     </div>
                   ) : (
@@ -1095,12 +1095,12 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                                 {cat.name}
                               </span>
                               {isPrimary && (
-                                <span className="px-1.5 py-0.2 rounded bg-rose-100 text-[#b91c1c] text-[9px] font-extrabold shrink-0">
+                                <span className="px-1.5 py-0.2 rounded bg-rose-100 text-[#b91c1c] text-[10px] font-extrabold shrink-0">
                                   মূল
                                 </span>
                               )}
                             </span>
-                            <span className="block text-[10px] font-mono text-[#6B4C4F]/80 truncate">
+                            <span className="block text-[11px] font-mono text-[#6B4C4F]/80 truncate">
                               /{cat.slug}
                             </span>
                           </span>
@@ -1111,7 +1111,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                 </div>
               </div>
 
-              <p className="text-[11px] text-[#6B4C4F]">
+              <p className="text-[12px] text-[#6B4C4F]">
                 নির্বাচিত প্রতিটি ক্যাটাগরি সেকশন ও ক্যাটাগরি পেজে এই একই কোর্সটি স্বয়ংক্রিয়ভাবে প্রদর্শিত হবে। পরবর্তীতে কোর্সটি এডিট করলে সব ক্যাটাগরিতে একসাথে আপডেট হবে।
               </p>
             </div>
@@ -1158,7 +1158,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
 
               {/* Batch Validation Error Alert (when multiple batches are typed manually) */}
               {(batchError || !batchValidation.valid) && (
-                <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-[11px] font-bold flex flex-wrap items-center justify-between gap-2">
+                <div className="p-2.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-[12px] font-bold flex flex-wrap items-center justify-between gap-2">
                   <span className="flex items-center gap-1.5">
                     <AlertCircle className="w-3.5 h-3.5 text-rose-600 shrink-0" />
                     <span>{batchError || batchValidation.error}</span>
@@ -1168,7 +1168,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                     onClick={() =>
                       handleTargetStudentsChange(removeBatchKeywordsFromText(targetStudents))
                     }
-                    className="px-2.5 py-1 rounded-lg bg-white border border-rose-300 text-[#b91c1c] hover:bg-rose-100 text-[10.5px] font-bold cursor-pointer shrink-0"
+                    className="px-2.5 py-1 rounded-lg bg-white border border-rose-300 text-[#b91c1c] hover:bg-rose-100 text-[11.5px] font-bold cursor-pointer shrink-0"
                   >
                     বর্তমান ব্যাচ মুছুন
                   </button>
@@ -1183,7 +1183,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                 onKeyDown={handleTargetChipGroupKeyDown}
               >
                 <div>
-                  <div className="text-[11px] font-bold text-[#6B4C4F] mb-1.5">
+                  <div className="text-[12px] font-bold text-[#6B4C4F] mb-1.5">
                     ১. টার্গেট ব্যাচ / শ্রেণি (Target Batch — যেকোনো ১টি নির্বাচন করুন):
                   </div>
                   <div className="flex flex-wrap gap-1.5">
@@ -1211,7 +1211,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                           {isSelected && <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />}
                           <span>{opt.label}</span>
                           <span
-                            className={`text-[10px] font-medium ${
+                            className={`text-[11px] font-medium ${
                               isSelected ? 'text-rose-100' : 'text-[#6B4C4F]'
                             }`}
                           >
@@ -1224,7 +1224,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                 </div>
 
                 <div>
-                  <div className="text-[11px] font-bold text-[#6B4C4F] mb-1.5">
+                  <div className="text-[12px] font-bold text-[#6B4C4F] mb-1.5">
                     ২. বিভাগ ও ফোকাস ট্যাগ (Group / Department — শুধুমাত্র নির্বাচিত বিভাগেই দেখাবে):
                   </div>
                   <div className="flex flex-wrap gap-1.5">
@@ -1282,7 +1282,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                 {targetMetadataSync.valid &&
                   (targetMetadataSync.targetBatch ||
                     targetMetadataSync.targetGroups.length > 0) && (
-                    <div className="text-[11px] font-bold text-[#7A353B] bg-rose-50/75 border border-rose-200/80 rounded-xl px-3 py-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <div className="text-[12px] font-bold text-[#7A353B] bg-rose-50/75 border border-rose-200/80 rounded-xl px-3 py-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
                       <span>
                         সক্রিয় ফিল্টারিং:{' '}
                         {targetMetadataSync.targetBatch
@@ -1366,7 +1366,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                 <Clock className="w-4 h-4 text-[#eb1c24]" />
                 <span>কোর্স তথ্য ও পরিসংখ্যান (Course Meta Info)</span>
               </h3>
-              <span className="text-[10.5px] font-bold px-2.5 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#991b1b]">
+              <span className="text-[11.5px] font-bold px-2.5 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#991b1b]">
                 Show More ডিটেইলসে প্রদর্শিত হবে
               </span>
             </div>
@@ -1409,11 +1409,11 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   )}
                 </div>
                 {!durationValidation.valid ? (
-                  <p className="text-[11px] font-bold text-rose-600 mt-1">
+                  <p className="text-[12px] font-bold text-rose-600 mt-1">
                     {durationValidation.error}
                   </p>
                 ) : (
-                  <p className="text-[10.5px] text-[#6B4C4F] mt-1">
+                  <p className="text-[11.5px] text-[#6B4C4F] mt-1">
                     উদাহরণ: ৬ মাস, ১ বছর, ৩ মাস
                   </p>
                 )}
@@ -1449,15 +1449,15 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   />
                 </div>
                 {!studentCountValidation.valid ? (
-                  <p className="text-[11px] font-bold text-rose-600 mt-1">
+                  <p className="text-[12px] font-bold text-rose-600 mt-1">
                     {studentCountValidation.error}
                   </p>
                 ) : previewFormattedStudents ? (
-                  <p className="text-[10.5px] font-bold text-emerald-700 mt-1 tabular-nums">
+                  <p className="text-[11.5px] font-bold text-emerald-700 mt-1 tabular-nums">
                     দেখাবে: {previewFormattedStudents}
                   </p>
                 ) : (
-                  <p className="text-[10.5px] text-[#6B4C4F] mt-1">
+                  <p className="text-[11.5px] text-[#6B4C4F] mt-1">
                     শুধু সংখ্যা লিখুন (যেমন: 12500)
                   </p>
                 )}
@@ -1493,15 +1493,15 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   />
                 </div>
                 {!ratingValidation.valid ? (
-                  <p className="text-[11px] font-bold text-rose-600 mt-1">
+                  <p className="text-[12px] font-bold text-rose-600 mt-1">
                     {ratingValidation.error}
                   </p>
                 ) : previewFormattedRating ? (
-                  <p className="text-[10.5px] font-bold text-amber-800 mt-1 tabular-nums">
+                  <p className="text-[11.5px] font-bold text-amber-800 mt-1 tabular-nums">
                     দেখাবে: ★ {previewFormattedRating} রেটিং
                   </p>
                 ) : (
-                  <p className="text-[10.5px] text-[#6B4C4F] mt-1">
+                  <p className="text-[11.5px] text-[#6B4C4F] mt-1">
                     ০ থেকে ৫-এর মধ্যে (যেমন: 4.9)
                   </p>
                 )}
@@ -1510,11 +1510,11 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
 
             {/* Live Formatted Pill Preview matching Show More Modal */}
             <div className="rounded-2xl bg-rose-50/55 border border-rose-200/60 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[11px] font-bold text-[#6B4C4F]">
+              <span className="text-[12px] font-bold text-[#6B4C4F]">
                 ডিটেইলস সেকশন প্রিভিউ:
               </span>
               {previewFormattedDuration || previewFormattedStudents || previewFormattedRating ? (
-                <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-[#4A2C2F] tabular-nums">
+                <div className="flex flex-wrap items-center gap-1.5 text-[12px] font-bold text-[#4A2C2F] tabular-nums">
                   {previewFormattedDuration && (
                     <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white border border-rose-200/80">
                       <Clock className="w-3 h-3 text-[#b91c1c]" />
@@ -1535,7 +1535,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   )}
                 </div>
               ) : (
-                <span className="text-[11px] text-[#6B4C4F] italic">
+                <span className="text-[12px] text-[#6B4C4F] italic">
                   কোনো তথ্য দেওয়া হয়নি — খালি ফিল্ডগুলো ওয়েবসাইটে প্রদর্শিত হবে না।
                 </span>
               )}
@@ -1620,14 +1620,14 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                       মোট ছাড়: ৳{toBengaliNumber(computedFlatSavings)} (
                       {toBengaliNumber(computedDiscountPercent)}%)
                     </span>
-                    <span className="text-[11px] text-emerald-700 font-semibold">
+                    <span className="text-[12px] text-emerald-700 font-semibold">
                       কার্ডের উপরের ডান কোণে “{toBengaliNumber(computedDiscountPercent)}% ছাড়” ব্যাজ দেখাবে
                     </span>
                   </>
                 ) : (
                   <>
                     <span>কোনো ডিসকাউন্ট নির্ধারিত নেই (০%)</span>
-                    <span className="text-[11px] text-slate-500 font-semibold">
+                    <span className="text-[12px] text-slate-500 font-semibold">
                       ছাড় না থাকায় কার্ডে অপ্রয়োজনীয় ডিসকাউন্ট ব্যাজ দেখাবে না
                     </span>
                   </>
@@ -1654,7 +1654,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   className="w-full px-3.5 py-2.5 rounded-r-xl border border-slate-200/90 text-xs font-mono text-slate-800 bg-white focus:border-[#eb1c24] outline-none shadow-2xs"
                 />
               </div>
-              <p className="text-[11px] text-[#6B4C4F] mt-1">
+              <p className="text-[12px] text-[#6B4C4F] mt-1">
                 শিক্ষার্থী &lsquo;কোর্সে ভর্তি হোন&rsquo; বাটনে ক্লিক করলে সরাসরি এই লিংকে চলে যাবে।
               </p>
             </div>
@@ -1674,7 +1674,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   <label className="block text-xs font-bold text-slate-700">
                     ১. ইমেজ লিংক (CDN Image URL) অথবা ২. কম্পিউটার থেকে ছবি আপলোড (Upload Image):
                   </label>
-                  <span className="text-[11px] font-medium text-[#6B4C4F]">
+                  <span className="text-[12px] font-medium text-[#6B4C4F]">
                     Recommended: 1200 × 675 px (16:9)
                   </span>
                 </div>
@@ -1726,7 +1726,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                         <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                         <span>লাইভ CDN ইমেজ সংযুক্ত হয়েছে</span>
                       </div>
-                      <div className="text-[11px] text-slate-500 font-mono truncate max-w-xs sm:max-w-md">
+                      <div className="text-[12px] text-slate-500 font-mono truncate max-w-xs sm:max-w-md">
                         {imageUrl}
                       </div>
                     </div>
@@ -1884,7 +1884,7 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                       }`}
                     >
                       <div className="text-xs font-black">{opt.label}</div>
-                      <div className="text-[10.5px] opacity-80 mt-0.5">{opt.hint}</div>
+                      <div className="text-[11.5px] opacity-80 mt-0.5">{opt.hint}</div>
                     </button>
                   );
                 })}
@@ -1918,11 +1918,11 @@ export const CourseEditorPage: React.FC<CourseEditorPageProps> = ({
                   লাইভ পাবলিক কার্ড প্রিভিউ
                 </span>
               </div>
-              <span className="px-2.5 py-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[10px] font-bold">
+              <span className="px-2.5 py-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[11px] font-bold">
                 রিয়েল-টাইম
               </span>
             </div>
-            <p className="text-[11px] text-[#6B4C4F]">
+            <p className="text-[12px] text-[#6B4C4F]">
               মেইন ওয়েবসাইটের হুবহু অরিজিনাল সাইজ ও ডাইমেনশনে লাইভ প্রিভিউ:
             </p>
 

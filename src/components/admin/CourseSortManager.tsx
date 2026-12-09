@@ -211,7 +211,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
                 #{toBengaliNumber(position)}
               </span>
               {hasMoved && (
-                <span className="mt-1 text-[9.5px] font-extrabold text-amber-800 bg-amber-100/90 border border-amber-300/80 px-1.5 py-0.5 rounded-md tabular-nums whitespace-nowrap">
+                <span className="mt-1 text-[10.5px] font-extrabold text-amber-800 bg-amber-100/90 border border-amber-300/80 px-1.5 py-0.5 rounded-md tabular-nums whitespace-nowrap">
                   #{toBengaliNumber(savedPosition)} → #{toBengaliNumber(position)}
                 </span>
               )}
@@ -242,7 +242,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5 flex-wrap mb-1">
                 <span
-                  className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold border ${statusMeta.badgeClass}`}
+                  className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold border ${statusMeta.badgeClass}`}
                 >
                   {statusMeta.icon === 'active' ? (
                     <CheckCircle2 className="w-2.5 h-2.5" />
@@ -254,12 +254,12 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
                   <span>{statusMeta.label}</span>
                 </span>
                 {isHomeRowSlot && (
-                  <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-bold bg-rose-50 text-[#b91c1c] border border-rose-200/70">
+                  <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold bg-rose-50 text-[#b91c1c] border border-rose-200/70">
                     হোমপেজ প্রথম ৪টি
                   </span>
                 )}
                 {course.isPopular && (
-                  <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200/80">
+                  <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200/80">
                     <Flame className="w-2.5 h-2.5 text-amber-600" />
                     <span>জনপ্রিয়</span>
                   </span>
@@ -270,7 +270,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
                 {course.title}
               </h4>
 
-              <div className="flex items-center gap-2 mt-0.5 text-[11px] font-bold">
+              <div className="flex items-center gap-2 mt-0.5 text-[12px] font-bold">
                 <span className="text-[#15803d] tabular-nums">
                   {course.discountPrice === 0 ? 'ফ্রি' : formatPrice(course.discountPrice)}
                 </span>
@@ -300,7 +300,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
                   onMoveToPosition(course.id, nextPos);
                 }
               }}
-              className="h-8 px-2 rounded-lg border border-rose-200/80 bg-white text-[11px] font-extrabold text-[#2A0F12] focus:border-[#eb1c24] outline-none cursor-pointer tabular-nums"
+              className="h-8 px-2 rounded-lg border border-rose-200/80 bg-white text-[12px] font-extrabold text-[#2A0F12] focus:border-[#eb1c24] outline-none cursor-pointer tabular-nums"
             >
               {Array.from({ length: totalCount }, (_, i) => i + 1).map((pos) => (
                 <option key={pos} value={pos}>
@@ -374,14 +374,14 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
             disabled={disabled}
             aria-label={`${course.title} ড্র্যাগ করে পজিশন পরিবর্তন করুন`}
             title="ধরে টানুন (Drag & Drop)"
-            className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-rose-200/90 hover:bg-[#eb1c24] hover:border-[#eb1c24] hover:text-white text-[#b91c1c] text-[11px] font-extrabold cursor-grab active:cursor-grabbing touch-none shadow-2xs transition-colors disabled:opacity-40"
+            className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-rose-200/90 hover:bg-[#eb1c24] hover:border-[#eb1c24] hover:text-white text-[#b91c1c] text-[12px] font-extrabold cursor-grab active:cursor-grabbing touch-none shadow-2xs transition-colors disabled:opacity-40"
           >
             <GripVertical className="w-3.5 h-3.5" />
             <span>টানুন</span>
           </button>
 
           <span
-            className={`inline-flex items-center justify-center px-2 py-1 rounded-lg text-[11px] font-black tabular-nums ${
+            className={`inline-flex items-center justify-center px-2 py-1 rounded-lg text-[12px] font-black tabular-nums ${
               hasMoved
                 ? 'bg-gradient-to-r from-amber-500 to-orange-600 text-white'
                 : isHomeRowSlot
@@ -395,15 +395,15 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
 
         <div className="flex items-center gap-1 shrink-0">
           {hasMoved ? (
-            <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-md bg-amber-100 text-amber-900 border border-amber-300/90 tabular-nums">
+            <span className="text-[11px] font-extrabold px-2 py-0.5 rounded-md bg-amber-100 text-amber-900 border border-amber-300/90 tabular-nums">
               #{toBengaliNumber(savedPosition)} → #{toBengaliNumber(position)}
             </span>
           ) : isHomeRowSlot ? (
-            <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-white/90 text-[#b91c1c] border border-rose-200/70">
+            <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-white/90 text-[#b91c1c] border border-rose-200/70">
               হোমপেজ #{toBengaliNumber(position)}
             </span>
           ) : (
-            <span className="text-[10px] font-bold text-[#7A5A5D] tabular-nums">
+            <span className="text-[11px] font-bold text-[#7A5A5D] tabular-nums">
               স্লট {toBengaliNumber(position)}
             </span>
           )}
@@ -429,7 +429,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
             )} flex flex-col items-center justify-center text-white p-3 text-center`}
           >
             <BookOpen className="w-6 h-6 opacity-85 mb-1" />
-            <span className="text-[11px] font-bold line-clamp-2 opacity-95">
+            <span className="text-[12px] font-bold line-clamp-2 opacity-95">
               {course.headerTitle || course.title}
             </span>
           </div>
@@ -437,7 +437,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
 
         {/* Status Pill overlaid cleanly at top-right */}
         <span
-          className={`absolute top-2 right-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[10px] font-extrabold border backdrop-blur-md shadow-xs ${statusMeta.badgeClass}`}
+          className={`absolute top-2 right-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-extrabold border backdrop-blur-md shadow-xs ${statusMeta.badgeClass}`}
         >
           {statusMeta.icon === 'active' ? (
             <CheckCircle2 className="w-2.5 h-2.5" />
@@ -453,7 +453,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
       {/* Card Body */}
       <div className="p-3 flex-1 flex flex-col justify-between gap-2.5">
         <div>
-          <h4 className="text-xs sm:text-[13px] font-black text-[#2A0F12] leading-snug line-clamp-2 min-h-[2.4em]">
+          <h4 className="text-xs sm:text-[14px] font-black text-[#2A0F12] leading-snug line-clamp-2 min-h-[2.4em]">
             {course.title}
           </h4>
 
@@ -463,14 +463,14 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
                 {course.discountPrice === 0 ? 'ফ্রি' : formatPrice(course.discountPrice)}
               </span>
               {course.originalPrice > course.discountPrice && (
-                <span className="text-[11px] text-[#7A5A5D] line-through tabular-nums">
+                <span className="text-[12px] text-[#7A5A5D] line-through tabular-nums">
                   {formatPrice(course.originalPrice)}
                 </span>
               )}
             </div>
 
             {course.isPopular && (
-              <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200/80 shrink-0">
+              <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200/80 shrink-0">
                 <Flame className="w-2.5 h-2.5 text-amber-600" />
                 <span>জনপ্রিয়</span>
               </span>
@@ -490,7 +490,7 @@ const SortableCourseCard: React.FC<SortableCourseCardProps> = ({
                 onMoveToPosition(course.id, nextPos);
               }
             }}
-            className="flex-1 min-w-0 h-7 px-2 rounded-lg border border-rose-200/80 bg-rose-50/40 hover:bg-white text-[11px] font-bold text-[#2A0F12] focus:border-[#eb1c24] outline-none cursor-pointer tabular-nums"
+            className="flex-1 min-w-0 h-7 px-2 rounded-lg border border-rose-200/80 bg-rose-50/40 hover:bg-white text-[12px] font-bold text-[#2A0F12] focus:border-[#eb1c24] outline-none cursor-pointer tabular-nums"
           >
             {Array.from({ length: totalCount }, (_, i) => i + 1).map((pos) => (
               <option key={pos} value={pos}>
@@ -547,11 +547,11 @@ const DragOverlayPreview: React.FC<DragOverlayPreviewProps> = ({ course, positio
   return (
     <div className="w-[270px] sm:w-[290px] rounded-2xl bg-white border-2 border-[#eb1c24] shadow-[0_24px_56px_-10px_rgba(185,28,28,0.34)] ring-4 ring-rose-500/15 overflow-hidden scale-[1.03] cursor-grabbing select-none">
       <div className="px-3 py-2 bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white flex items-center justify-between gap-2">
-        <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold">
+        <span className="inline-flex items-center gap-1.5 text-[12px] font-extrabold">
           <GripVertical className="w-3.5 h-3.5" />
           <span>সরিয়ে নিচ্ছেন</span>
         </span>
-        <span className="px-2 py-0.5 rounded-md bg-black/20 text-[11px] font-black tabular-nums">
+        <span className="px-2 py-0.5 rounded-md bg-black/20 text-[12px] font-black tabular-nums">
           #{toBengaliNumber(position)}
         </span>
       </div>
@@ -579,7 +579,7 @@ const DragOverlayPreview: React.FC<DragOverlayPreviewProps> = ({ course, positio
           <div className="text-xs font-black text-[#2A0F12] line-clamp-2 leading-snug">
             {course.title}
           </div>
-          <div className="text-[11px] font-extrabold text-[#15803d] mt-1 tabular-nums">
+          <div className="text-[12px] font-extrabold text-[#15803d] mt-1 tabular-nums">
             {course.discountPrice === 0 ? 'ফ্রি' : formatPrice(course.discountPrice)}
           </div>
         </div>
@@ -937,7 +937,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
       <div className="glass-strong rounded-3xl p-5 sm:p-6 space-y-4">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="min-w-0">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200/80 text-[#b91c1c] text-[11px] font-extrabold mb-2">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200/80 text-[#b91c1c] text-[12px] font-extrabold mb-2">
               <Sparkles className="w-3.5 h-3.5 text-[#eb1c24]" />
               <span>Dynamic Drag &amp; Drop Course Sorting</span>
             </div>
@@ -988,7 +988,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
         </div>
 
         {/* Category Isolation Info Chip */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-rose-200/50 text-[11.5px]">
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-rose-200/50 text-[12.5px]">
           <div className="inline-flex items-center gap-1.5 text-[#6B4C4F] font-semibold">
             <Info className="w-3.5 h-3.5 text-[#eb1c24] shrink-0" />
             <span>
@@ -1000,7 +1000,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
             <button
               type="button"
               onClick={() => setViewMode('grid')}
-              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold transition cursor-pointer ${
+              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-bold transition cursor-pointer ${
                 viewMode === 'grid'
                   ? 'bg-white text-[#eb1c24] shadow-2xs border border-rose-200/70'
                   : 'text-[#6B4C4F] hover:text-[#2A0F12]'
@@ -1012,7 +1012,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
             <button
               type="button"
               onClick={() => setViewMode('list')}
-              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold transition cursor-pointer ${
+              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[12px] font-bold transition cursor-pointer ${
                 viewMode === 'list'
                   ? 'bg-white text-[#eb1c24] shadow-2xs border border-rose-200/70'
                   : 'text-[#6B4C4F] hover:text-[#2A0F12]'
@@ -1032,7 +1032,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
             ক্যাটাগরি নির্বাচন করুন ({toBengaliNumber(categoryOptions.length)}টি ক্যাটাগরি)
           </div>
           {activeCategory && (
-            <div className="text-[11px] font-bold text-[#6B4C4F]">
+            <div className="text-[12px] font-bold text-[#6B4C4F]">
               নির্বাচিত:{' '}
               <span className="text-[#b91c1c] font-extrabold">{activeCategory.name}</span> (
               {toBengaliNumber(workingCourses.length)}টি কোর্স)
@@ -1063,7 +1063,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
               >
                 <span>{cat.name}</span>
                 <span
-                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-md text-[10px] font-extrabold tabular-nums ${
+                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-md text-[11px] font-extrabold tabular-nums ${
                     isSelected
                       ? 'bg-black/20 text-white'
                       : 'bg-rose-50 text-[#b91c1c] border border-rose-200/70'
@@ -1099,7 +1099,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
                 onClick={() => {
                   void handleConfirmSwitchSave();
                 }}
-                className="px-3 py-1.5 rounded-lg bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white text-[11px] font-extrabold cursor-pointer disabled:opacity-50"
+                className="px-3 py-1.5 rounded-lg bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white text-[12px] font-extrabold cursor-pointer disabled:opacity-50"
               >
                 সংরক্ষণ করে যান
               </button>
@@ -1107,7 +1107,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
                 type="button"
                 disabled={saving}
                 onClick={handleConfirmSwitchDiscard}
-                className="px-3 py-1.5 rounded-lg bg-white border border-amber-300 text-amber-900 hover:bg-amber-100 text-[11px] font-bold cursor-pointer"
+                className="px-3 py-1.5 rounded-lg bg-white border border-amber-300 text-amber-900 hover:bg-amber-100 text-[12px] font-bold cursor-pointer"
               >
                 বাতিল করে যান
               </button>
@@ -1115,7 +1115,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
                 type="button"
                 disabled={saving}
                 onClick={() => setPendingSwitchSlug(null)}
-                className="px-2.5 py-1.5 rounded-lg text-amber-800 hover:bg-amber-100/80 text-[11px] font-bold cursor-pointer"
+                className="px-2.5 py-1.5 rounded-lg text-amber-800 hover:bg-amber-100/80 text-[12px] font-bold cursor-pointer"
               >
                 থাকুন
               </button>
@@ -1137,7 +1137,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
           <button
             type="button"
             onClick={() => setErrorMessage(null)}
-            className="text-rose-700 hover:text-rose-950 text-[11px] font-extrabold shrink-0 cursor-pointer"
+            className="text-rose-700 hover:text-rose-950 text-[12px] font-extrabold shrink-0 cursor-pointer"
           >
             বন্ধ করুন
           </button>
@@ -1156,7 +1156,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
           <button
             type="button"
             onClick={() => setSuccessMessage(null)}
-            className="text-emerald-700 hover:text-emerald-950 text-[11px] font-extrabold shrink-0 cursor-pointer"
+            className="text-emerald-700 hover:text-emerald-950 text-[12px] font-extrabold shrink-0 cursor-pointer"
           >
             ঠিক আছে
           </button>
@@ -1176,7 +1176,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
               type="button"
               onClick={handleResetChanges}
               disabled={saving}
-              className="px-3 py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-100 text-amber-900 text-[11px] font-bold cursor-pointer"
+              className="px-3 py-1.5 rounded-lg border border-amber-300 bg-white hover:bg-amber-100 text-amber-900 text-[12px] font-bold cursor-pointer"
             >
               বাতিল করুন
             </button>
@@ -1186,7 +1186,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
                 void saveCurrentCategoryOrder();
               }}
               disabled={saving}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white text-[11px] font-extrabold shadow-xs cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white text-[12px] font-extrabold shadow-xs cursor-pointer"
             >
               {saving ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Save className="w-3.5 h-3.5" />}
               <span>এখনই সংরক্ষণ করুন</span>
@@ -1198,7 +1198,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
       {/* 4. LIVE POSITION ORDER PREVIEW STRIP */}
       {workingCourses.length > 0 && (
         <div className="glass-surface rounded-2xl p-3.5 sm:p-4 space-y-2">
-          <div className="flex items-center justify-between gap-2 text-[11px]">
+          <div className="flex items-center justify-between gap-2 text-[12px]">
             <span className="font-extrabold text-[#2A0F12]">
               লাইভ অর্ডার প্রিভিউ ({activeCategory?.name}) — মেইন ওয়েবসাইটে যেভাবে দেখাবে:
             </span>
@@ -1214,7 +1214,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
               return (
                 <div
                   key={`preview-${course.id}`}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[11px] font-bold whitespace-nowrap shrink-0 max-w-[200px] ${
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[12px] font-bold whitespace-nowrap shrink-0 max-w-[200px] ${
                     moved
                       ? 'bg-amber-50 border-amber-300 text-amber-950'
                       : pos <= 4
@@ -1223,7 +1223,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
                   }`}
                 >
                   <span
-                    className={`inline-flex items-center justify-center w-5 h-5 rounded-md text-[10px] font-black tabular-nums shrink-0 ${
+                    className={`inline-flex items-center justify-center w-5 h-5 rounded-md text-[11px] font-black tabular-nums shrink-0 ${
                       moved
                         ? 'bg-amber-500 text-white'
                         : pos <= 4
@@ -1310,7 +1310,7 @@ export const CourseSortManager: React.FC<CourseSortManagerProps> = ({
         {/* Bottom Sticky-Feeling Save Footer when there are multiple courses */}
         {workingCourses.length > 1 && (
           <div className="mt-6 pt-4 border-t border-rose-200/50 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div className="text-[11.5px] font-semibold text-[#6B4C4F]">
+            <div className="text-[12.5px] font-semibold text-[#6B4C4F]">
               টিপস: প্রতিটি কার্ডের <strong className="text-[#2A0F12]">টানুন (Grip)</strong> হ্যান্ডেল ধরে ড্র্যাগ করে যেকোনো অবস্থানে ছাড়ুন, অথবা দ্রুত পজিশন ড্রপডাউন ব্যবহার করুন।
             </div>
 

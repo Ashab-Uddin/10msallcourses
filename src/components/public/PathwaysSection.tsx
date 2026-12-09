@@ -119,10 +119,10 @@ export const PathwaysSection: React.FC<PathwaysSectionProps> = ({ onNavigate }) 
             >
               <div className="min-h-[76px] sm:min-h-[96px] md:h-28 bg-gradient-to-br from-[#ff5252]/95 via-[#e22b2b]/95 to-[#991b1b]/95 p-3 sm:p-4 md:p-5 flex items-start md:items-center justify-between gap-1.5 sm:gap-2.5 text-white">
                 <div className="min-w-0">
-                  <span className="text-[9.5px] min-[390px]:text-[10px] sm:text-[11px] font-bold tracking-wide md:tracking-wider text-rose-100 block leading-tight truncate">
+                  <span className="text-[10.5px] min-[390px]:text-[11px] sm:text-[12px] font-bold tracking-wide md:tracking-wider text-rose-100 block leading-tight truncate">
                     স্কুল ও কলেজ
                   </span>
-                  <h3 className="text-[13px] min-[390px]:text-[13.5px] sm:text-base md:text-lg font-extrabold text-white mt-0.5 leading-[1.24] md:leading-snug">
+                  <h3 className="text-[14px] min-[390px]:text-[14.5px] sm:text-base md:text-lg font-extrabold text-white mt-0.5 leading-[1.24] md:leading-snug">
                     একাডেমিক পূর্ণাঙ্গ প্রস্তুতি
                   </h3>
                 </div>
@@ -133,10 +133,10 @@ export const PathwaysSection: React.FC<PathwaysSectionProps> = ({ onNavigate }) 
               </div>
               <div className="p-3 sm:p-4 md:p-5 flex-1 flex flex-col justify-between gap-2.5 md:gap-0">
                 <div>
-                  <p className="text-[10.5px] min-[390px]:text-[11px] sm:text-xs text-[#6B4C4F] leading-[1.45] md:leading-relaxed mb-2 sm:mb-3 md:mb-4 line-clamp-3 md:line-clamp-none">
+                  <p className="text-[11.5px] min-[390px]:text-[12px] sm:text-xs text-[#6B4C4F] leading-[1.45] md:leading-relaxed mb-2 sm:mb-3 md:mb-4 line-clamp-3 md:line-clamp-none">
                     এক্সপার্ট টিচারদের রেগুলার লাইভ ক্লাস, মাস্টারবুক, মডেল টেস্ট ও ডেইলি ডাউট সলভিং নিয়ে সারা বছর A+ অর্জনের পারফেক্ট প্ল্যান।
                   </p>
-                  <div className="text-[9.5px] min-[390px]:text-[10.5px] sm:text-xs text-[#5A3E41] font-semibold leading-[1.35] md:leading-normal mb-0.5 md:mb-4 line-clamp-2 md:line-clamp-none">
+                  <div className="text-[10.5px] min-[390px]:text-[11.5px] sm:text-xs text-[#5A3E41] font-semibold leading-[1.35] md:leading-normal mb-0.5 md:mb-4 line-clamp-2 md:line-clamp-none">
                     HSC ২০২৮ · HSC ২০২৭ · ১০ম শ্রেণি · ৬ষ্ঠ–৯ম শ্রেণি
                   </div>
                 </div>
@@ -146,7 +146,7 @@ export const PathwaysSection: React.FC<PathwaysSectionProps> = ({ onNavigate }) 
                     e.stopPropagation();
                     onNavigate('/online-batch');
                   }}
-                  className="w-full text-center py-2 sm:py-2.5 px-1.5 min-[380px]:px-2.5 md:px-4 rounded-full bg-gradient-to-r from-[#ff5252] to-[#b91c1c] hover:from-[#eb2026] hover:to-[#991b1b] text-white text-[9.5px] min-[380px]:text-[10.5px] sm:text-xs md:text-sm font-bold whitespace-nowrap truncate shadow-[0_8px_20px_-8px_rgba(226,43,43,0.65)] transition cursor-pointer"
+                  className="w-full text-center py-2 sm:py-2.5 px-1.5 min-[380px]:px-2.5 md:px-4 rounded-full bg-gradient-to-r from-[#ff5252] to-[#b91c1c] hover:from-[#eb2026] hover:to-[#991b1b] text-white text-[10.5px] min-[380px]:text-[11.5px] sm:text-xs md:text-sm font-bold whitespace-nowrap truncate shadow-[0_8px_20px_-8px_rgba(226,43,43,0.65)] transition cursor-pointer"
                 >
                   অনলাইন ব্যাচ সমূহ দেখুন →
                 </button>
@@ -169,10 +169,10 @@ export const PathwaysSection: React.FC<PathwaysSectionProps> = ({ onNavigate }) 
             >
               <div className="min-h-[76px] sm:min-h-[96px] md:h-28 bg-gradient-to-br from-rose-600/95 via-[#b91c1c]/95 to-[#4c0519]/95 p-3 sm:p-4 md:p-5 flex items-start md:items-center justify-between gap-1.5 sm:gap-2.5 text-white">
                 <div className="min-w-0">
-                  <span className="text-[9.5px] min-[390px]:text-[10px] sm:text-[11px] font-bold tracking-wide md:tracking-wider text-rose-100 block leading-tight truncate">
+                  <span className="text-[10.5px] min-[390px]:text-[11px] sm:text-[12px] font-bold tracking-wide md:tracking-wider text-rose-100 block leading-tight truncate">
                     ক্যারিয়ার ও ফ্রিল্যান্সিং
                   </span>
-                  <h3 className="text-[13px] min-[390px]:text-[13.5px] sm:text-base md:text-lg font-extrabold text-white mt-0.5 leading-[1.24] md:leading-snug">
+                  <h3 className="text-[14px] min-[390px]:text-[14.5px] sm:text-base md:text-lg font-extrabold text-white mt-0.5 leading-[1.24] md:leading-snug">
                     দেশসেরা স্কিল প্ল্যাটফর্ম
                   </h3>
                 </div>
@@ -183,15 +183,15 @@ export const PathwaysSection: React.FC<PathwaysSectionProps> = ({ onNavigate }) 
               </div>
               <div className="p-3 sm:p-4 md:p-5 flex-1 flex flex-col justify-between gap-2.5 md:gap-0">
                 <div>
-                  <p className="text-[10.5px] min-[390px]:text-[11px] sm:text-xs text-[#6B4C4F] leading-[1.45] md:leading-relaxed mb-2 sm:mb-3 md:mb-4 line-clamp-3 md:line-clamp-none">
+                  <p className="text-[11.5px] min-[390px]:text-[12px] sm:text-xs text-[#6B4C4F] leading-[1.45] md:leading-relaxed mb-2 sm:mb-3 md:mb-4 line-clamp-3 md:line-clamp-none">
                     দেশসেরা শিক্ষক, ৫ লাখ+ শিক্ষার্থী ও ৭০+ প্রফেশনাল অনলাইন কোর্স! স্পোকেন ইংলিশ, ফ্রিল্যান্সিং ও টেক স্কিলের পূর্ণাঙ্গ ভাণ্ডার।
                   </p>
-                  <div className="text-[9.5px] min-[390px]:text-[10.5px] sm:text-xs text-[#5A3E41] font-semibold leading-[1.35] md:leading-normal mb-0.5 md:mb-4 line-clamp-2 md:line-clamp-none">
+                  <div className="text-[10.5px] min-[390px]:text-[11.5px] sm:text-xs text-[#5A3E41] font-semibold leading-[1.35] md:leading-normal mb-0.5 md:mb-4 line-clamp-2 md:line-clamp-none">
                     Spoken English · IELTS Complete · Web Dev · মার্কেটিং
                   </div>
                 </div>
                 <Link
-                  className="w-full text-center py-2 sm:py-2.5 px-1.5 min-[380px]:px-2.5 md:px-4 rounded-full bg-gradient-to-r from-blue-600 to-indigo-700 hover:from-blue-500 hover:to-indigo-600 text-white text-[9.5px] min-[380px]:text-[10.5px] sm:text-xs md:text-sm font-bold whitespace-nowrap truncate shadow-[0_8px_20px_-8px_rgba(37,99,235,0.55)] transition block"
+                  className="w-full text-center py-2 sm:py-2.5 px-1.5 min-[380px]:px-2.5 md:px-4 rounded-full bg-gradient-to-r from-blue-600 to-indigo-700 hover:from-blue-500 hover:to-indigo-600 text-white text-[10.5px] min-[380px]:text-[11.5px] sm:text-xs md:text-sm font-bold whitespace-nowrap truncate shadow-[0_8px_20px_-8px_rgba(37,99,235,0.55)] transition block"
                   href="/skills"
                   onClick={(e) => handleLinkClick(e, '/skills')}
                 >
@@ -216,10 +216,10 @@ export const PathwaysSection: React.FC<PathwaysSectionProps> = ({ onNavigate }) 
             >
               <div className="min-h-[76px] sm:min-h-[96px] md:h-28 bg-gradient-to-br from-[#be123c]/95 via-[#9f1239]/95 to-[#7f1d1d]/95 p-3 sm:p-4 md:p-5 flex items-start md:items-center justify-between gap-1.5 sm:gap-2.5 text-white">
                 <div className="min-w-0">
-                  <span className="text-[9.5px] min-[390px]:text-[10px] sm:text-[11px] font-bold tracking-wide md:tracking-wider text-rose-200 block leading-tight truncate">
+                  <span className="text-[10.5px] min-[390px]:text-[11px] sm:text-[12px] font-bold tracking-wide md:tracking-wider text-rose-200 block leading-tight truncate">
                     স্বপ্নের বিশ্ববিদ্যালয়
                   </span>
-                  <h3 className="text-[13px] min-[390px]:text-[13.5px] sm:text-base md:text-lg font-extrabold text-white mt-0.5 leading-[1.24] md:leading-snug">
+                  <h3 className="text-[14px] min-[390px]:text-[14.5px] sm:text-base md:text-lg font-extrabold text-white mt-0.5 leading-[1.24] md:leading-snug">
                     ভার্সিটি + গুচ্ছ এডমিশন
                   </h3>
                 </div>
@@ -230,15 +230,15 @@ export const PathwaysSection: React.FC<PathwaysSectionProps> = ({ onNavigate }) 
               </div>
               <div className="p-3 sm:p-4 md:p-5 flex-1 flex flex-col justify-between gap-2.5 md:gap-0">
                 <div>
-                  <p className="text-[10.5px] min-[390px]:text-[11px] sm:text-xs text-[#6B4C4F] leading-[1.45] md:leading-relaxed mb-2 sm:mb-3 md:mb-4 line-clamp-3 md:line-clamp-none">
+                  <p className="text-[11.5px] min-[390px]:text-[12px] sm:text-xs text-[#6B4C4F] leading-[1.45] md:leading-relaxed mb-2 sm:mb-3 md:mb-4 line-clamp-3 md:line-clamp-none">
                     বুয়েট, মেডিকেল, ঢাবি ‘ক’, ‘খ’, ‘গ’ ইউনিট এবং গুচ্ছ ভর্তি পরীক্ষার সম্পূর্ণ প্রশ্নব্যাংক সমাধান ও দেশসেরা মক টেস্ট সিরিজ।
                   </p>
-                  <div className="text-[9.5px] min-[390px]:text-[10.5px] sm:text-xs text-[#5A3E41] font-semibold leading-[1.35] md:leading-normal mb-0.5 md:mb-4 line-clamp-2 md:line-clamp-none">
+                  <div className="text-[10.5px] min-[390px]:text-[11.5px] sm:text-xs text-[#5A3E41] font-semibold leading-[1.35] md:leading-normal mb-0.5 md:mb-4 line-clamp-2 md:line-clamp-none">
                     Unit A (Science) · Unit B (Arts) · Unit C (Commerce)
                   </div>
                 </div>
                 <Link
-                  className="w-full text-center py-2 sm:py-2.5 px-1.5 min-[380px]:px-2.5 md:px-4 rounded-full bg-gradient-to-r from-[#be123c] to-[#881337] hover:from-[#e11d48] hover:to-[#9f1239] text-white text-[9.5px] min-[380px]:text-[10.5px] sm:text-xs md:text-sm font-bold whitespace-nowrap truncate shadow-[0_8px_20px_-8px_rgba(190,18,60,0.6)] transition block"
+                  className="w-full text-center py-2 sm:py-2.5 px-1.5 min-[380px]:px-2.5 md:px-4 rounded-full bg-gradient-to-r from-[#be123c] to-[#881337] hover:from-[#e11d48] hover:to-[#9f1239] text-white text-[10.5px] min-[380px]:text-[11.5px] sm:text-xs md:text-sm font-bold whitespace-nowrap truncate shadow-[0_8px_20px_-8px_rgba(190,18,60,0.6)] transition block"
                   href={NAVBAR_GROUP_PATHS.admission}
                   onClick={(e) => handleLinkClick(e, NAVBAR_GROUP_PATHS.admission)}
                 >

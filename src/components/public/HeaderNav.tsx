@@ -369,7 +369,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
         </button>
 
         {/* MIDDLE: NAVBAR MENU LINKS (100% Dynamic Category-Based Dropdowns) */}
-        <nav className="hidden lg:flex lg:flex-1 lg:justify-center items-center gap-0.5 xl:gap-2 text-[12.5px] xl:text-[13.5px] text-slate-700 relative py-0.5 min-w-0">
+        <nav className="hidden lg:flex lg:flex-1 lg:justify-center items-center gap-0.5 xl:gap-2 text-[13.5px] xl:text-[14.5px] text-slate-700 relative py-0.5 min-w-0">
           {/* 1. হোম (Active ONLY when actually on Home Page) */}
           <button
             type="button"
@@ -421,7 +421,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 onMouseLeave={handleMouseLeave}
                 className="absolute left-0 top-full mt-2 w-[275px] bg-white rounded-2xl border border-rose-100 border-t-[3px] border-t-[#eb1c24] shadow-[0_16px_40px_rgba(0,0,0,0.12)] py-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150 overflow-hidden"
               >
-                <div className="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <div className="px-3.5 py-1 text-[12px] font-bold text-slate-400 uppercase tracking-wider">
                   ক্লাস ৬–১২ ক্যাটাগরি
                 </div>
                 {class6to12Items.map((item, idx) => {
@@ -433,7 +433,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                       key={item.urlPath}
                       type="button"
                       onClick={() => handleSubItemClick(item)}
-                      className={`w-full text-left px-3.5 py-2 text-[13px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
+                      className={`w-full text-left px-3.5 py-2 text-[14px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
                         isCurrent
                           ? 'text-[#eb1c24] bg-rose-50/80'
                           : 'text-slate-800 hover:text-[#eb1c24] hover:bg-rose-50/60'
@@ -491,7 +491,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 onMouseLeave={handleMouseLeave}
                 className="absolute left-0 top-full mt-2 w-[295px] bg-white rounded-2xl border border-rose-100 border-t-[3px] border-t-[#eb1c24] shadow-[0_16px_40px_rgba(0,0,0,0.12)] py-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150 overflow-hidden"
               >
-                <div className="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <div className="px-3.5 py-1 text-[12px] font-bold text-slate-400 uppercase tracking-wider">
                   HSC 2027 ক্যাটাগরি
                 </div>
                 {hsc27Items.map((item, idx) => {
@@ -503,7 +503,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                       key={item.urlPath}
                       type="button"
                       onClick={() => handleSubItemClick(item)}
-                      className={`w-full text-left px-3.5 py-2 text-[12.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
+                      className={`w-full text-left px-3.5 py-2 text-[13.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
                         isCurrent
                           ? 'text-[#eb1c24] bg-rose-50/80'
                           : 'text-slate-800 hover:text-[#eb1c24] hover:bg-rose-50/60'
@@ -561,7 +561,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 onMouseLeave={handleMouseLeave}
                 className="absolute left-0 top-full mt-2 w-[295px] bg-white rounded-2xl border border-rose-100 border-t-[3px] border-t-[#eb1c24] shadow-[0_16px_40px_rgba(0,0,0,0.12)] py-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150 overflow-hidden"
               >
-                <div className="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <div className="px-3.5 py-1 text-[12px] font-bold text-slate-400 uppercase tracking-wider">
                   HSC 2028 ক্যাটাগরি
                 </div>
                 {hsc28Items.map((item, idx) => {
@@ -573,7 +573,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                       key={item.urlPath}
                       type="button"
                       onClick={() => handleSubItemClick(item)}
-                      className={`w-full text-left px-3.5 py-2 text-[12.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
+                      className={`w-full text-left px-3.5 py-2 text-[13.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
                         isCurrent
                           ? 'text-[#eb1c24] bg-rose-50/80'
                           : 'text-slate-800 hover:text-[#eb1c24] hover:bg-rose-50/60'
@@ -627,7 +627,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 onMouseLeave={handleMouseLeave}
                 className="absolute left-0 top-full mt-2 w-[285px] bg-white rounded-2xl border border-rose-100 border-t-[3px] border-t-[#eb1c24] shadow-[0_16px_40px_rgba(0,0,0,0.12)] py-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150 overflow-hidden"
               >
-                <div className="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <div className="px-3.5 py-1 text-[12px] font-bold text-slate-400 uppercase tracking-wider">
                   ভর্তি পরীক্ষা ক্যাটাগরি
                 </div>
                 {admissionItems.map((item, idx) => {
@@ -639,7 +639,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                       key={item.urlPath}
                       type="button"
                       onClick={() => handleSubItemClick(item)}
-                      className={`w-full text-left px-3.5 py-2 text-[12.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
+                      className={`w-full text-left px-3.5 py-2 text-[13.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
                         isCurrent
                           ? 'text-[#eb1c24] bg-rose-50/80'
                           : 'text-slate-800 hover:text-[#eb1c24] hover:bg-rose-50/60'
@@ -693,7 +693,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 onMouseLeave={handleMouseLeave}
                 className="absolute right-0 top-full mt-2 w-[270px] bg-white rounded-2xl border border-rose-100 border-t-[3px] border-t-[#eb1c24] shadow-[0_16px_40px_rgba(0,0,0,0.12)] py-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150 overflow-hidden"
               >
-                <div className="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <div className="px-3.5 py-1 text-[12px] font-bold text-slate-400 uppercase tracking-wider">
                   বুক স্টোর ক্যাটাগরি
                 </div>
                 {bookStoreItems.map((item, idx) => {
@@ -703,7 +703,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                       key={item.urlPath + idx}
                       type="button"
                       onClick={() => handleSubItemClick(item)}
-                      className={`w-full text-left px-4 py-2 text-[12.5px] font-semibold transition-colors flex items-center justify-between cursor-pointer ${
+                      className={`w-full text-left px-4 py-2 text-[13.5px] font-semibold transition-colors flex items-center justify-between cursor-pointer ${
                         isCurrent
                           ? 'text-[#eb1c24] bg-rose-50/80'
                           : 'text-slate-800 hover:text-[#eb1c24] hover:bg-rose-50/60'
@@ -752,7 +752,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 onMouseLeave={handleMouseLeave}
                 className="absolute right-0 top-full mt-2 w-[285px] bg-white rounded-2xl border border-rose-100 border-t-[3px] border-t-[#eb1c24] shadow-[0_16px_40px_rgba(0,0,0,0.12)] py-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150 overflow-hidden"
               >
-                <div className="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <div className="px-3.5 py-1 text-[12px] font-bold text-slate-400 uppercase tracking-wider">
                   স্কিলস ক্যাটাগরি
                 </div>
                 {skillsItems.map((item, idx) => {
@@ -764,7 +764,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                       key={item.urlPath}
                       type="button"
                       onClick={() => handleSubItemClick(item)}
-                      className={`w-full text-left px-3.5 py-2 text-[12.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
+                      className={`w-full text-left px-3.5 py-2 text-[13.5px] font-semibold transition-colors flex items-center gap-2.5 cursor-pointer ${
                         isCurrent
                           ? 'text-[#eb1c24] bg-rose-50/80'
                           : 'text-slate-800 hover:text-[#eb1c24] hover:bg-rose-50/60'
@@ -798,7 +798,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder="কোর্স সার্চ করুন..."
-              className="w-full bg-transparent border-none outline-none text-xs sm:text-[13px] text-slate-800 placeholder-slate-400 font-medium pr-1"
+              className="w-full bg-transparent border-none outline-none text-xs sm:text-[14px] text-slate-800 placeholder-slate-400 font-medium pr-1"
             />
 
             {/* Circular Red Search Button */}

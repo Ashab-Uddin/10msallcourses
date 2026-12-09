@@ -359,7 +359,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                         }
                       }}
                       aria-pressed={isActive}
-                      className={`px-2 py-2 rounded-xl text-[11px] font-extrabold transition-all duration-200 cursor-pointer active:scale-[0.97] flex flex-col items-center justify-center gap-1 text-center border-[1.5px] ${
+                      className={`px-2 py-2 rounded-xl text-[12px] font-extrabold transition-all duration-200 cursor-pointer active:scale-[0.97] flex flex-col items-center justify-center gap-1 text-center border-[1.5px] ${
                         isActive
                           ? 'border-[#991b1b] bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-[0_6px_16px_-4px_rgba(185,28,28,0.45)] ring-2 ring-red-500/20'
                           : 'border-rose-200/90 bg-white/85 text-[#2A0F12] shadow-2xs hover:border-rose-400 hover:bg-rose-50/70 hover:text-[#B91C1C]'
@@ -368,7 +368,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                       <span className="leading-tight">{opt.label}</span>
                       {opt.subLabel && (
                         <span
-                          className={`text-[9px] font-semibold px-1.5 py-[1px] rounded leading-tight transition-colors ${
+                          className={`text-[10px] font-semibold px-1.5 py-[1px] rounded leading-tight transition-colors ${
                             isActive
                               ? 'bg-black/20 text-rose-50'
                               : 'bg-rose-500/10 text-[#6B4C4F]'
@@ -408,7 +408,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                     <span>{opt.label}</span>
                     {opt.subLabel && (
                       <span
-                        className={`text-[10px] sm:text-[11px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-md shrink-0 ${
+                        className={`text-[11px] sm:text-[12px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-md shrink-0 ${
                           isActive
                             ? 'bg-black/20 text-rose-50'
                             : 'bg-rose-500/10 text-[#6B4C4F]'
@@ -436,7 +436,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
               <button
                 type="button"
                 onClick={() => handleDepartmentJump('')}
-                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
+                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[12.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
                   selectedDept === 'all'
                     ? 'border-[#b91c1c] sm:border-red-600 bg-gradient-to-r from-[#ff4b4b] sm:from-[#eb1c24] to-[#b91c1c] text-white shadow-[0_6px_14px_-4px_rgba(185,28,28,0.45)] sm:shadow-md shadow-red-500/20'
                     : 'border-rose-200/80 sm:border-slate-200/90 bg-rose-50/40 sm:bg-white text-[#2A0F12] sm:text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/60 shadow-2xs'
@@ -452,7 +452,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                   <span className="hidden sm:inline">সকল বিভাগ (All)</span>
                 </span>
                 <span
-                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[10px] font-extrabold sm:font-bold shrink-0 ${
+                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-extrabold sm:font-bold shrink-0 ${
                     selectedDept === 'all'
                       ? 'bg-black/20 sm:bg-black/15 text-white'
                       : 'bg-white sm:bg-slate-200/80 text-[#9f1239] sm:text-slate-600 border border-rose-200/70 sm:border-0'
@@ -466,7 +466,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
               <button
                 type="button"
                 onClick={() => handleDepartmentJump('science')}
-                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
+                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[12.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
                   selectedDept === 'science'
                     ? 'border-[#b91c1c] sm:border-red-600 bg-gradient-to-r from-[#ff4b4b] sm:from-[#eb1c24] to-[#b91c1c] text-white shadow-[0_6px_14px_-4px_rgba(185,28,28,0.45)] sm:shadow-md shadow-red-500/20'
                     : 'border-rose-200/80 sm:border-slate-200/90 bg-rose-50/40 sm:bg-white text-[#2A0F12] sm:text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/60 shadow-2xs'
@@ -482,7 +482,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                   <span className="hidden sm:inline">Science (বিজ্ঞান)</span>
                 </span>
                 <span
-                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[10px] font-extrabold sm:font-bold shrink-0 ${
+                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-extrabold sm:font-bold shrink-0 ${
                     selectedDept === 'science'
                       ? 'bg-black/20 sm:bg-black/15 text-white'
                       : 'bg-white sm:bg-slate-200/80 text-[#9f1239] sm:text-slate-600 border border-rose-200/70 sm:border-0'
@@ -496,7 +496,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
               <button
                 type="button"
                 onClick={() => handleDepartmentJump('business-studies')}
-                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
+                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[12.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
                   selectedDept === 'business'
                     ? 'border-[#b91c1c] sm:border-red-600 bg-gradient-to-r from-[#ff4b4b] sm:from-[#eb1c24] to-[#b91c1c] text-white shadow-[0_6px_14px_-4px_rgba(185,28,28,0.45)] sm:shadow-md shadow-red-500/20'
                     : 'border-rose-200/80 sm:border-slate-200/90 bg-rose-50/40 sm:bg-white text-[#2A0F12] sm:text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/60 shadow-2xs'
@@ -512,7 +512,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                   <span className="hidden sm:inline">Business Studies (ব্যবসায় শিক্ষা)</span>
                 </span>
                 <span
-                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[10px] font-extrabold sm:font-bold shrink-0 ${
+                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-extrabold sm:font-bold shrink-0 ${
                     selectedDept === 'business'
                       ? 'bg-black/20 sm:bg-black/15 text-white'
                       : 'bg-white sm:bg-slate-200/80 text-[#9f1239] sm:text-slate-600 border border-rose-200/70 sm:border-0'
@@ -526,7 +526,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
               <button
                 type="button"
                 onClick={() => handleDepartmentJump('humanities')}
-                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
+                className={`w-auto px-3 sm:px-4 py-2 rounded-full text-[12.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center justify-center gap-1.5 border active:scale-[0.97] ${
                   selectedDept === 'humanities'
                     ? 'border-[#b91c1c] sm:border-red-600 bg-gradient-to-r from-[#ff4b4b] sm:from-[#eb1c24] to-[#b91c1c] text-white shadow-[0_6px_14px_-4px_rgba(185,28,28,0.45)] sm:shadow-md shadow-red-500/20'
                     : 'border-rose-200/80 sm:border-slate-200/90 bg-rose-50/40 sm:bg-white text-[#2A0F12] sm:text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/60 shadow-2xs'
@@ -542,7 +542,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                   <span className="hidden sm:inline">Humanities (মানবিক)</span>
                 </span>
                 <span
-                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[10px] font-extrabold sm:font-bold shrink-0 ${
+                  className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-extrabold sm:font-bold shrink-0 ${
                     selectedDept === 'humanities'
                       ? 'bg-black/20 sm:bg-black/15 text-white'
                       : 'bg-white sm:bg-slate-200/80 text-[#9f1239] sm:text-slate-600 border border-rose-200/70 sm:border-0'
@@ -558,7 +558,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
               <button
                 type="button"
                 onClick={() => setSelectedDept('all')}
-                className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[10.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
+                className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
                   selectedDept === 'all'
                     ? 'border-red-600 bg-gradient-to-r from-[#eb1c24] to-[#b91c1c] text-white shadow-sm sm:shadow-md shadow-red-500/20'
                     : 'border-rose-200/80 sm:border-slate-200/90 bg-white text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/40 shadow-2xs'
@@ -566,7 +566,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
               >
                 <span>সকল বিষয় ও কোর্স</span>
                 <span
-                  className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[9px] sm:text-[10px] font-bold ${
+                  className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[10px] sm:text-[11px] font-bold ${
                     selectedDept === 'all'
                       ? 'bg-black/15 text-white'
                       : 'bg-slate-200/80 text-slate-600'
@@ -580,7 +580,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                 <button
                   type="button"
                   onClick={() => setSelectedDept('science')}
-                  className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[10.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
+                  className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
                     selectedDept === 'science'
                       ? 'border-red-600 bg-gradient-to-r from-[#eb1c24] to-[#b91c1c] text-white shadow-sm sm:shadow-md shadow-red-500/20'
                       : 'border-rose-200/80 sm:border-slate-200/90 bg-white text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/40 shadow-2xs'
@@ -589,7 +589,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                   <Atom className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                   <span>বিজ্ঞান বিভাগ</span>
                   <span
-                    className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[9px] sm:text-[10px] font-bold ${
+                    className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[10px] sm:text-[11px] font-bold ${
                       selectedDept === 'science'
                         ? 'bg-black/15 text-white'
                         : 'bg-slate-200/80 text-slate-600'
@@ -604,7 +604,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                 <button
                   type="button"
                   onClick={() => setSelectedDept('business')}
-                  className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[10.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
+                  className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
                     selectedDept === 'business'
                       ? 'border-red-600 bg-gradient-to-r from-[#eb1c24] to-[#b91c1c] text-white shadow-sm sm:shadow-md shadow-red-500/20'
                       : 'border-rose-200/80 sm:border-slate-200/90 bg-white text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/40 shadow-2xs'
@@ -613,7 +613,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                   <Briefcase className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                   <span>ব্যবসায় শিক্ষা</span>
                   <span
-                    className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[9px] sm:text-[10px] font-bold ${
+                    className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[10px] sm:text-[11px] font-bold ${
                       selectedDept === 'business'
                         ? 'bg-black/15 text-white'
                         : 'bg-slate-200/80 text-slate-600'
@@ -628,7 +628,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                 <button
                   type="button"
                   onClick={() => setSelectedDept('humanities')}
-                  className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[10.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
+                  className={`px-2.5 sm:px-4 py-1 sm:py-2 rounded-full text-[11.5px] sm:text-sm font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1 sm:gap-1.5 border active:scale-[0.97] ${
                     selectedDept === 'humanities'
                       ? 'border-red-600 bg-gradient-to-r from-[#eb1c24] to-[#b91c1c] text-white shadow-sm sm:shadow-md shadow-red-500/20'
                       : 'border-rose-200/80 sm:border-slate-200/90 bg-white text-slate-700 hover:border-rose-300 hover:text-[#eb1c24] hover:bg-rose-50/40 shadow-2xs'
@@ -637,7 +637,7 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
                   <BookOpen className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                   <span>মানবিক বিভাগ</span>
                   <span
-                    className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[9px] sm:text-[10px] font-bold ${
+                    className={`inline-flex items-center justify-center min-w-[16px] sm:min-w-[20px] h-4 sm:h-5 px-1 sm:px-1.5 rounded-full text-[10px] sm:text-[11px] font-bold ${
                       selectedDept === 'humanities'
                         ? 'bg-black/15 text-white'
                         : 'bg-slate-200/80 text-slate-600'
@@ -651,10 +651,10 @@ export const AcademicPage: React.FC<AcademicPageProps> = ({
           ) : (
             /* CLASS 5 - CLEAN SUBJECT LABEL */
             <div className="flex items-center gap-2">
-              <div className="px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-rose-50 border border-rose-200 text-[#b91c1c] text-[11px] sm:text-sm font-bold flex items-center gap-1.5 sm:gap-2">
+              <div className="px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full bg-rose-50 border border-rose-200 text-[#b91c1c] text-[12px] sm:text-sm font-bold flex items-center gap-1.5 sm:gap-2">
                 <BookOpen className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#eb1c24]" />
                 <span>{pageDetails.activeName} সকল বিষয় ও কোর্স</span>
-                <span className="bg-[#b91c1c] text-white px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full text-[10px] sm:text-[11px] font-extrabold">
+                <span className="bg-[#b91c1c] text-white px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full text-[11px] sm:text-[12px] font-extrabold">
                   {toBengaliNumber(filteredBatchCourses.length)}টি
                 </span>
               </div>

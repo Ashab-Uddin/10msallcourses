@@ -44,7 +44,7 @@ export const ClassSelectorStrip: React.FC<ClassSelectorStripProps> = ({
             ইন্টারেক্টিভ ক্লাস সিলেক্টর ও লাইভ ব্যাচ
           </span>
         </div>
-        <span className="text-[11px] text-[#6B4C4F] hidden sm:inline-block">
+        <span className="text-[12px] text-[#6B4C4F] hidden sm:inline-block">
           সরাসরি কাঙ্ক্ষিত ব্যাচ নির্বাচনে ক্লিক করুন
         </span>
       </div>
@@ -89,7 +89,7 @@ export const ClassSelectorStrip: React.FC<ClassSelectorStripProps> = ({
                   />
 
                   {/* Compact Batch Code Tag at top-left */}
-                  <span className="absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 text-[7.5px] min-[390px]:text-[8px] sm:text-[10px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-12px)] sm:max-w-none truncate">
+                  <span className="absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 text-[8.5px] min-[390px]:text-[9px] sm:text-[11px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-12px)] sm:max-w-none truncate">
                     {item.tag}
                   </span>
 
@@ -120,7 +120,7 @@ export const ClassSelectorStrip: React.FC<ClassSelectorStripProps> = ({
                     className={`w-full rounded-full border-[1.5px] ${item.pillBorder} ${item.pillBg} px-1.5 py-[3px] sm:px-2.5 sm:py-1.5 text-center shadow-[inset_0_1px_2px_rgba(255,255,255,0.95),0_2px_6px_-2px_rgba(0,0,0,0.06)] group-hover:scale-[1.03] transition-transform duration-200`}
                   >
                     <span
-                      className={`block font-black text-[10px] min-[390px]:text-[10.5px] sm:text-[13.5px] tracking-tight leading-tight whitespace-nowrap truncate ${item.pillText}`}
+                      className={`block font-black text-[11px] min-[390px]:text-[11.5px] sm:text-[14.5px] tracking-tight leading-tight whitespace-nowrap truncate ${item.pillText}`}
                     >
                       {item.title}
                     </span>
@@ -130,7 +130,7 @@ export const ClassSelectorStrip: React.FC<ClassSelectorStripProps> = ({
 
               {/* Clean Live Batch Caption below card */}
               <span
-                className={`mt-1.5 sm:mt-2 text-[9px] min-[390px]:text-[9.5px] sm:text-[11px] font-bold text-center leading-tight sm:whitespace-nowrap max-w-full ${item.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
+                className={`mt-1.5 sm:mt-2 text-[10px] min-[390px]:text-[10.5px] sm:text-[12px] font-bold text-center leading-tight sm:whitespace-nowrap max-w-full ${item.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
               >
                 {item.subLabel}
               </span>

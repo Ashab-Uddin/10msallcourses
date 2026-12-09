@@ -516,7 +516,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
             </h2>
           </div>
 
-          <span className="text-[11px] font-semibold text-[#6B4C4F] bg-rose-50/80 border border-rose-200/70 px-2.5 py-1 rounded-full">
+          <span className="text-[12px] font-semibold text-[#6B4C4F] bg-rose-50/80 border border-rose-200/70 px-2.5 py-1 rounded-full">
             সময় অঞ্চল: {timezoneLabel}
           </span>
         </div>
@@ -616,7 +616,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                                   className="w-full h-full object-cover"
                                 />
                               ) : (
-                                <span className="text-[9px] font-black text-white px-1 text-center leading-tight">
+                                <span className="text-[10px] font-black text-white px-1 text-center leading-tight">
                                   10MS
                                 </span>
                               )}
@@ -629,15 +629,15 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                                   <CheckCircle2 className="w-3.5 h-3.5 text-[#eb1c24] shrink-0" />
                                 )}
                               </div>
-                              <div className="text-[11px] text-[#6B4C4F] flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-0.5">
+                              <div className="text-[12px] text-[#6B4C4F] flex flex-wrap items-center gap-x-2 gap-y-0.5 mt-0.5">
                                 <span className="font-mono font-bold text-emerald-700">
                                   ৳{toBengaliNumber(course.discountPrice)}
                                 </span>
-                                <span className="font-mono text-[10px] truncate">
+                                <span className="font-mono text-[11px] truncate">
                                   /go/{course.slug}
                                 </span>
                                 {hasConflict && (
-                                  <span className="px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[9px] font-bold">
+                                  <span className="px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold">
                                     সক্রিয় টাইমার রয়েছে
                                   </span>
                                 )}
@@ -687,14 +687,14 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                   <button
                     type="button"
                     onClick={() => handleStartPreset(0)}
-                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[10px] font-bold text-[#991b1b] transition cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[11px] font-bold text-[#991b1b] transition cursor-pointer"
                   >
                     এখনই শুরু
                   </button>
                   <button
                     type="button"
                     onClick={() => handleStartPreset(1)}
-                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[10px] font-bold text-[#991b1b] transition cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[11px] font-bold text-[#991b1b] transition cursor-pointer"
                   >
                     +১ ঘণ্টা পর
                   </button>
@@ -720,21 +720,21 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                   <button
                     type="button"
                     onClick={() => handleEndPreset(24)}
-                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[10px] font-bold text-[#991b1b] transition cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[11px] font-bold text-[#991b1b] transition cursor-pointer"
                   >
                     +২৪ ঘণ্টা
                   </button>
                   <button
                     type="button"
                     onClick={() => handleEndPreset(72)}
-                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[10px] font-bold text-[#991b1b] transition cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[11px] font-bold text-[#991b1b] transition cursor-pointer"
                   >
                     +৩ দিন
                   </button>
                   <button
                     type="button"
                     onClick={() => handleEndPreset(168)}
-                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[10px] font-bold text-[#991b1b] transition cursor-pointer"
+                    className="px-2.5 py-1 rounded-lg border border-rose-200/80 bg-rose-50/70 hover:bg-rose-100 text-[11px] font-bold text-[#991b1b] transition cursor-pointer"
                   >
                     +৭ দিন
                   </button>
@@ -781,7 +781,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                 </span>
                 {selectedCourse && (
                   <span
-                    className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full border ${
+                    className={`text-[11px] font-extrabold px-2 py-0.5 rounded-full border ${
                       selectedCourse.status === 'active'
                         ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
                         : selectedCourse.status === 'closed'
@@ -830,19 +830,19 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                           </span>
                         )}
                         {selectedCourse.discountBadgeText && (
-                          <span className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[10px] font-bold">
+                          <span className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[11px] font-bold">
                             {selectedCourse.discountBadgeText}
                           </span>
                         )}
                       </div>
-                      <p className="text-[11px] text-[#6B4C4F] line-clamp-2">
+                      <p className="text-[12px] text-[#6B4C4F] line-clamp-2">
                         {selectedCourse.description}
                       </p>
                     </div>
                   </div>
 
                   <div className="rounded-xl bg-white/85 border border-rose-200/70 p-2.5 space-y-1">
-                    <div className="text-[10px] font-bold text-[#6B4C4F] uppercase tracking-wider flex items-center gap-1">
+                    <div className="text-[11px] font-bold text-[#6B4C4F] uppercase tracking-wider flex items-center gap-1">
                       <Link2 className="w-3 h-3 text-[#eb1c24]" />
                       <span>সংযুক্ত এফিলিয়েট লিংক (টাইমার ক্লিক গন্তব্য)</span>
                     </div>
@@ -850,7 +850,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                       href={selectedCourse.affiliateUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[11px] font-mono font-semibold text-[#b91c1c] hover:underline flex items-center gap-1 break-all"
+                      className="text-[12px] font-mono font-semibold text-[#b91c1c] hover:underline flex items-center gap-1 break-all"
                     >
                       <span className="truncate">{selectedCourse.affiliateUrl}</span>
                       <ExternalLink className="w-3 h-3 shrink-0" />
@@ -938,7 +938,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
             <div className="hidden md:block overflow-x-auto">
               <table className="w-full text-left text-xs">
                 <thead>
-                  <tr className="border-b border-rose-200/50 text-[#6B4C4F] uppercase tracking-wider text-[10px]">
+                  <tr className="border-b border-rose-200/50 text-[#6B4C4F] uppercase tracking-wider text-[11px]">
                     <th className="py-3 px-3">কোর্স ও লিংক</th>
                     <th className="py-3 px-3">শুরুর সময়</th>
                     <th className="py-3 px-3">শেষের সময়</th>
@@ -976,7 +976,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                                   className="w-full h-full object-cover"
                                 />
                               ) : (
-                                <span className="text-[9px] font-black text-white">
+                                <span className="text-[10px] font-black text-white">
                                   10MS
                                 </span>
                               )}
@@ -985,14 +985,14 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                               <div className="font-bold text-[#2A0F12] truncate">
                                 {timer.courseTitle}
                               </div>
-                              <div className="text-[11px] text-[#6B4C4F] truncate">
+                              <div className="text-[12px] text-[#6B4C4F] truncate">
                                 {timer.offerLabel}
                               </div>
                               <a
                                 href={timer.affiliateUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1 text-[10px] font-mono text-[#b91c1c] hover:underline truncate max-w-full"
+                                className="inline-flex items-center gap-1 text-[11px] font-mono text-[#b91c1c] hover:underline truncate max-w-full"
                               >
                                 <span className="truncate">
                                   {timer.affiliateUrl}
@@ -1003,17 +1003,17 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                           </div>
                         </td>
 
-                        <td className="py-3 px-3 whitespace-nowrap text-[11px] font-medium text-[#2A0F12]">
+                        <td className="py-3 px-3 whitespace-nowrap text-[12px] font-medium text-[#2A0F12]">
                           {formatOfferDateTimeDisplay(timer.startAt)}
                         </td>
 
-                        <td className="py-3 px-3 whitespace-nowrap text-[11px] font-medium text-[#2A0F12]">
+                        <td className="py-3 px-3 whitespace-nowrap text-[12px] font-medium text-[#2A0F12]">
                           {formatOfferDateTimeDisplay(timer.endAt)}
                         </td>
 
                         <td className="py-3 px-3 whitespace-nowrap">
                           <span
-                            className={`font-mono font-bold text-[11px] tabular-nums ${
+                            className={`font-mono font-bold text-[12px] tabular-nums ${
                               status === 'active'
                                 ? 'text-[#b91c1c]'
                                 : status === 'scheduled'
@@ -1027,7 +1027,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
 
                         <td className="py-3 px-3 whitespace-nowrap">
                           <span
-                            className={`inline-flex items-center px-2.5 py-0.5 rounded-full border text-[10px] font-extrabold ${meta.className}`}
+                            className={`inline-flex items-center px-2.5 py-0.5 rounded-full border text-[11px] font-extrabold ${meta.className}`}
                           >
                             {meta.label}
                           </span>
@@ -1051,7 +1051,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                                 type="button"
                                 onClick={() => handleTogglePause(timer)}
                                 disabled={isBusy}
-                                className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-[11px] font-bold transition cursor-pointer disabled:opacity-50 ${
+                                className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-[12px] font-bold transition cursor-pointer disabled:opacity-50 ${
                                   timer.isPaused
                                     ? 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
                                     : 'border-amber-200 bg-amber-50 text-amber-800 hover:bg-amber-100'
@@ -1124,7 +1124,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                             className="w-full h-full object-cover"
                           />
                         ) : (
-                          <span className="text-[9px] font-black text-white">
+                          <span className="text-[10px] font-black text-white">
                             10MS
                           </span>
                         )}
@@ -1136,20 +1136,20 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                             {timer.courseTitle}
                           </h3>
                           <span
-                            className={`shrink-0 px-2 py-0.5 rounded-full border text-[10px] font-extrabold ${meta.className}`}
+                            className={`shrink-0 px-2 py-0.5 rounded-full border text-[11px] font-extrabold ${meta.className}`}
                           >
                             {meta.label}
                           </span>
                         </div>
-                        <p className="text-[11px] text-[#6B4C4F] break-words line-clamp-2">
+                        <p className="text-[12px] text-[#6B4C4F] break-words line-clamp-2">
                           {timer.offerLabel}
                         </p>
                       </div>
                     </div>
 
-                    <div className="grid grid-cols-2 gap-2 text-[11px] bg-white/80 rounded-xl p-2.5 border border-rose-100">
+                    <div className="grid grid-cols-2 gap-2 text-[12px] bg-white/80 rounded-xl p-2.5 border border-rose-100">
                       <div>
-                        <span className="text-[10px] text-[#6B4C4F] block">
+                        <span className="text-[11px] text-[#6B4C4F] block">
                           শুরু:
                         </span>
                         <span className="font-semibold text-[#2A0F12]">
@@ -1157,7 +1157,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                         </span>
                       </div>
                       <div>
-                        <span className="text-[10px] text-[#6B4C4F] block">
+                        <span className="text-[11px] text-[#6B4C4F] block">
                           শেষ:
                         </span>
                         <span className="font-semibold text-[#2A0F12]">
@@ -1165,7 +1165,7 @@ export const OfferTimerManager: React.FC<OfferTimerManagerProps> = ({
                         </span>
                       </div>
                       <div className="col-span-2 pt-1 border-t border-rose-100 flex items-center justify-between">
-                        <span className="text-[10px] font-bold text-[#6B4C4F]">
+                        <span className="text-[11px] font-bold text-[#6B4C4F]">
                           বাকি সময়:
                         </span>
                         <span className="font-mono font-bold text-[#b91c1c] tabular-nums">

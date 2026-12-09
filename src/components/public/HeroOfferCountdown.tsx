@@ -187,7 +187,7 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
                 </div>
 
                 <div className="min-w-0 flex-1 space-y-1">
-                  <div className="flex items-start gap-1.5 w-full min-w-0 text-[11px] font-extrabold text-[#B91C1C]">
+                  <div className="flex items-start gap-1.5 w-full min-w-0 text-[12px] font-extrabold text-[#B91C1C]">
                     <AlarmClock
                       className="w-3.5 h-3.5 text-[#E22B2B] animate-pulse shrink-0 mt-0.5"
                       aria-hidden="true"
@@ -203,7 +203,7 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
 
                   {(typeof discountPrice === 'number' ||
                     discountBadge) && (
-                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-[11px] font-bold pt-0.5">
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 text-[12px] font-bold pt-0.5">
                       {typeof discountPrice === 'number' &&
                         discountPrice > 0 && (
                           <span className="text-emerald-700 font-mono">
@@ -212,7 +212,7 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
                           </span>
                         )}
                       {discountBadge && (
-                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-rose-100/90 text-[#b91c1c] border border-rose-200 text-[10px] max-w-full">
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-rose-100/90 text-[#b91c1c] border border-rose-200 text-[11px] max-w-full">
                           <Sparkles className="w-2.5 h-2.5 shrink-0" />
                           <span className="truncate">{discountBadge}</span>
                         </span>
@@ -229,7 +229,7 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
                     <b className="text-sm sm:text-lg text-[#2A0F12] block leading-none font-bold font-mono">
                       {parts.d}
                     </b>
-                    <span className="text-[10px] text-[#6B4C4F]">
+                    <span className="text-[11px] text-[#6B4C4F]">
                       দিন
                     </span>
                   </div>
@@ -238,7 +238,7 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
                     <b className="text-sm sm:text-lg text-[#2A0F12] block leading-none font-bold font-mono">
                       {parts.h}
                     </b>
-                    <span className="text-[10px] text-[#6B4C4F]">
+                    <span className="text-[11px] text-[#6B4C4F]">
                       ঘণ্টা
                     </span>
                   </div>
@@ -247,7 +247,7 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
                     <b className="text-sm sm:text-lg text-[#2A0F12] block leading-none font-bold font-mono">
                       {parts.m}
                     </b>
-                    <span className="text-[10px] text-[#6B4C4F]">
+                    <span className="text-[11px] text-[#6B4C4F]">
                       মিনিট
                     </span>
                   </div>
@@ -256,7 +256,7 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
                     <b className="text-sm sm:text-lg text-[#E22B2B] block leading-none font-bold font-mono">
                       {parts.s}
                     </b>
-                    <span className="text-[10px] text-[#6B4C4F]">
+                    <span className="text-[11px] text-[#6B4C4F]">
                       সেকেন্ড
                     </span>
                   </div>
@@ -317,28 +317,28 @@ export const HeroOfferCountdown: React.FC<HeroOfferCountdownProps> = ({
           <b className="text-base sm:text-lg text-[#2A0F12] block leading-none font-bold font-mono">
             {countdown.d}
           </b>
-          <span className="text-[10px] text-[#6B4C4F]">দিন</span>
+          <span className="text-[11px] text-[#6B4C4F]">দিন</span>
         </div>
         <span className="text-[#E22B2B] font-bold">:</span>
         <div className="glass-inset rounded-xl px-2.5 py-1 text-center min-w-[50px]">
           <b className="text-base sm:text-lg text-[#2A0F12] block leading-none font-bold font-mono">
             {countdown.h}
           </b>
-          <span className="text-[10px] text-[#6B4C4F]">ঘণ্টা</span>
+          <span className="text-[11px] text-[#6B4C4F]">ঘণ্টা</span>
         </div>
         <span className="text-[#E22B2B] font-bold">:</span>
         <div className="glass-inset rounded-xl px-2.5 py-1 text-center min-w-[50px]">
           <b className="text-base sm:text-lg text-[#2A0F12] block leading-none font-bold font-mono">
             {countdown.m}
           </b>
-          <span className="text-[10px] text-[#6B4C4F]">মিনিট</span>
+          <span className="text-[11px] text-[#6B4C4F]">মিনিট</span>
         </div>
         <span className="text-[#E22B2B] font-bold">:</span>
         <div className="glass-inset rounded-xl px-2.5 py-1 text-center min-w-[50px]">
           <b className="text-base sm:text-lg text-[#E22B2B] block leading-none font-bold font-mono">
             {countdown.s}
           </b>
-          <span className="text-[10px] text-[#6B4C4F]">সেকেন্ড</span>
+          <span className="text-[11px] text-[#6B4C4F]">সেকেন্ড</span>
         </div>
       </div>
     </div>

@@ -240,7 +240,7 @@ export const AdminLogin: React.FC<AdminLoginProps> = ({
             </button>
           </form>
 
-          <div className="pt-3 border-t border-rose-200/50 text-[11px] text-[#6B4C4F] flex items-center justify-between gap-2">
+          <div className="pt-3 border-t border-rose-200/50 text-[12px] text-[#6B4C4F] flex items-center justify-between gap-2">
             <span className="inline-flex items-center gap-1 font-medium">
               <Lock className="w-3.5 h-3.5 text-rose-500" />
               <span>HttpOnly Secure Auth</span>

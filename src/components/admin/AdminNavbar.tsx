@@ -232,7 +232,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
 
         {/* CENTER: Admin Primary Navigation */}
         <nav
-          className="hidden lg:flex items-center gap-1.5 xl:gap-2 text-[13px] py-0.5"
+          className="hidden lg:flex items-center gap-1.5 xl:gap-2 text-[14px] py-0.5"
           aria-label="Admin Top Navigation"
         >
           <button
@@ -262,7 +262,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
             />
             <span>Courses</span>
             <span
-              className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
+              className={`text-[11px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
                 isCoursesSection
                   ? 'bg-[#eb1c24]/15 text-[#b91c1c]'
                   : 'bg-rose-100/80 text-[#6B4C4F]'
@@ -302,7 +302,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
             <span>Book Add</span>
             {(stats.totalBooks ?? 0) > 0 && (
               <span
-                className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
+                className={`text-[11px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
                   isBookStoreSection
                     ? 'bg-[#eb1c24]/15 text-[#b91c1c]'
                     : 'bg-rose-100/80 text-[#6B4C4F]'
@@ -373,7 +373,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
             <span>Offer Timer</span>
             {activeOfferTimersCount > 0 && (
               <span
-                className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
+                className={`text-[11px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
                   activeTab === 'offer_timers'
                     ? 'bg-[#eb1c24]/15 text-[#b91c1c]'
                     : 'bg-emerald-100 text-emerald-700'
@@ -463,7 +463,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
               <div className="text-xs font-black text-[#2A0F12] truncate">
                 {displayAdminName}
               </div>
-              <div className="text-[11px] font-medium text-[#6B4C4F] truncate">
+              <div className="text-[12px] font-medium text-[#6B4C4F] truncate">
                 {adminEmail || 'admin@10ms.com'}
               </div>
             </div>
@@ -474,7 +474,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
                 setMobileMenuOpen(false);
                 onNavigateHome();
               }}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-rose-200 text-[11px] font-bold text-[#b91c1c] shrink-0"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-rose-200 text-[12px] font-bold text-[#b91c1c] shrink-0"
             >
               <span>মেইন সাইট</span>
               <ExternalLink className="w-3 h-3" />
@@ -482,7 +482,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
           </div>
 
           <div className="space-y-1">
-            <div className="text-[10px] font-bold text-[#6B4C4F] px-2 py-0.5 uppercase tracking-wider">
+            <div className="text-[11px] font-bold text-[#6B4C4F] px-2 py-0.5 uppercase tracking-wider">
               অ্যাডমিন নেভিগেশন
             </div>
             {mobileLinks.map((item) => {
@@ -507,7 +507,7 @@ export const AdminNavbar: React.FC<AdminNavbarProps> = React.memo(({
                   </span>
                   {typeof item.badge === 'number' && (
                     <span
-                      className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full tabular-nums ${
+                      className={`text-[11px] font-extrabold px-2 py-0.5 rounded-full tabular-nums ${
                         isActive
                           ? 'bg-white/20 text-white'
                           : 'bg-rose-100 text-[#b91c1c]'

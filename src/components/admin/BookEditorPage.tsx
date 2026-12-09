@@ -476,7 +476,7 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                   <button
                     type="button"
                     onClick={onOpenCategories}
-                    className="text-[11px] font-bold text-[#eb1c24] hover:underline cursor-pointer"
+                    className="text-[12px] font-bold text-[#eb1c24] hover:underline cursor-pointer"
                   >
                     + ক্যাটাগরি ম্যানেজ করুন
                   </button>
@@ -494,7 +494,7 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                   </option>
                 ))}
               </select>
-              <p className="text-[11px] text-[#6B4C4F] mt-1">
+              <p className="text-[12px] text-[#6B4C4F] mt-1">
                 নির্বাচিত ক্যাটাগরি অনুযায়ী বইটি মেইন ওয়েবসাইটের Book Store পেজে প্রদর্শিত হবে।
               </p>
             </div>
@@ -659,14 +659,14 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                       মোট ছাড়: ৳{toBengaliNumber(computedFlatSavings)} (
                       {toBengaliNumber(computedDiscountPercent)}%)
                     </span>
-                    <span className="text-[11px] text-emerald-700 font-semibold">
+                    <span className="text-[12px] text-emerald-700 font-semibold">
                       বইয়ের কার্ডে “{toBengaliNumber(computedDiscountPercent)}% ছাড়” ব্যাজ প্রদর্শিত হবে
                     </span>
                   </>
                 ) : (
                   <>
                     <span>নির্ধারিত মূল্য: ৳{toBengaliNumber(price)}</span>
-                    <span className="text-[11px] text-slate-500 font-semibold">
+                    <span className="text-[12px] text-slate-500 font-semibold">
                       কোনো ডিসকাউন্ট না থাকায় সরাসরি বিক্রয় মূল্য দেখাবে
                     </span>
                   </>
@@ -690,7 +690,7 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                   className="w-full px-3.5 py-2.5 rounded-r-xl border border-slate-200/90 text-xs font-mono text-slate-800 bg-white focus:border-[#eb1c24] outline-none shadow-2xs"
                 />
               </div>
-              <p className="text-[11px] text-[#6B4C4F] mt-1">
+              <p className="text-[12px] text-[#6B4C4F] mt-1">
                 বইয়ের কার্ডে &lsquo;বইটি কিনুন&rsquo; বাটনে ক্লিক করলে ক্রেতা সরাসরি এই Affiliate লিংক ব্যবহার করে ১০ মিনিট স্কুলের প্রোডাক্ট পেজে চলে যাবেন। লিংক না দিলে নিরাপদ Fallback দেখানো হবে।
               </p>
             </div>
@@ -709,7 +709,7 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                   <label className="block text-xs font-bold text-slate-700">
                     ১. কভার ইমেজ URL অথবা ২. ডিভাইস থেকে ছবি আপলোড করুন:
                   </label>
-                  <span className="text-[11px] font-medium text-[#6B4C4F]">
+                  <span className="text-[12px] font-medium text-[#6B4C4F]">
                     Recommended: 600 × 800 px (Portrait Book Cover)
                   </span>
                 </div>
@@ -762,7 +762,7 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                         <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                         <span>বুক কভার সংযুক্ত হয়েছে</span>
                       </div>
-                      <div className="text-[11px] text-slate-500 font-mono truncate max-w-xs sm:max-w-md">
+                      <div className="text-[12px] text-slate-500 font-mono truncate max-w-xs sm:max-w-md">
                         {coverImageUrl}
                       </div>
                     </div>
@@ -887,7 +887,7 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                       }`}
                     >
                       <div className="text-xs font-black">{opt.label}</div>
-                      <div className="text-[11px] opacity-80 mt-0.5">{opt.hint}</div>
+                      <div className="text-[12px] opacity-80 mt-0.5">{opt.hint}</div>
                     </button>
                   );
                 })}
@@ -922,11 +922,11 @@ export const BookEditorPage: React.FC<BookEditorPageProps> = ({
                   লাইভ বুক কার্ড প্রিভিউ
                 </span>
               </div>
-              <span className="px-2.5 py-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[10px] font-bold">
+              <span className="px-2.5 py-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[11px] font-bold">
                 রিয়েল-টাইম
               </span>
             </div>
-            <p className="text-[11px] text-[#6B4C4F]">
+            <p className="text-[12px] text-[#6B4C4F]">
               মেইন ওয়েবসাইটের হুবহু অরিজিনাল সাইজ ও ডাইমেনশনে লাইভ প্রিভিউ:
             </p>
 

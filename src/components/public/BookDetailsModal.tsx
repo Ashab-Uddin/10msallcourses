@@ -93,7 +93,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
       >
         {/* Sticky Top Modal Header */}
         <div className="flex items-center justify-between gap-3 px-4 sm:px-7 py-3 sm:py-3.5 border-b border-rose-100 bg-gradient-to-r from-rose-50/85 via-white to-rose-50/60 shrink-0">
-          <div className="min-w-0 flex items-center gap-1.5 text-xs sm:text-[13px] font-bold truncate">
+          <div className="min-w-0 flex items-center gap-1.5 text-xs sm:text-[14px] font-bold truncate">
             {resolvedCategoryName && (
               <span className="text-[#B91C1C] truncate">{resolvedCategoryName}</span>
             )}
@@ -124,7 +124,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
             <div className="md:col-span-5 min-w-0 flex flex-col items-center">
               <div className="w-full aspect-[16/10] sm:aspect-[4/4.1] md:aspect-[4/4.3] rounded-2xl glass-inset bg-gradient-to-br from-white/90 via-white/60 to-rose-50/45 p-3.5 sm:p-6 flex items-center justify-center relative overflow-hidden">
                 {discountPercent > 0 && book.originalPrice > book.price && (
-                  <span className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 z-10 px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white text-[11px] sm:text-xs font-black shadow-sm border border-orange-300/40 tabular-nums">
+                  <span className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 z-10 px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white text-[12px] sm:text-xs font-black shadow-sm border border-orange-300/40 tabular-nums">
                     {toBengaliNumber(discountPercent)}% ছাড়
                   </span>
                 )}
@@ -139,7 +139,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
                 ) : (
                   <div className="w-28 h-36 sm:w-36 sm:h-48 rounded-xl bg-gradient-to-br from-[#ff5252] to-[#7f1d1d] flex flex-col items-center justify-center p-3 sm:p-4 text-center text-white shadow-lg">
                     <BookOpen className="w-8 h-8 sm:w-10 sm:h-10 mb-1.5 opacity-90" />
-                    <span className="text-[11px] sm:text-xs font-bold leading-snug line-clamp-3">
+                    <span className="text-[12px] sm:text-xs font-bold leading-snug line-clamp-3">
                       {book.title}
                     </span>
                   </div>
@@ -159,7 +159,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
 
                 {/* Price Row */}
                 <div className="flex flex-wrap items-baseline gap-2.5 pt-0.5 tabular-nums">
-                  <span className="text-2xl sm:text-[26px] font-black text-[#007a3d]">
+                  <span className="text-2xl sm:text-[27px] font-black text-[#007a3d]">
                     ৳{toBengaliNumber(book.price)}
                   </span>
                   {book.originalPrice > book.price && (
@@ -176,7 +176,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
               </div>
 
               {/* Book Metadata Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-xs sm:text-[13px] glass-inset rounded-2xl p-3.5 sm:p-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-xs sm:text-[14px] glass-inset rounded-2xl p-3.5 sm:p-4">
                 {resolvedAuthor ? (
                   <div className="flex items-start gap-2 text-[#2A0F12] min-w-0">
                     <User className="w-3.5 h-3.5 text-[#E22B2B] shrink-0 mt-0.5" />
@@ -210,13 +210,13 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
               </div>
 
               {loadingDetails && (
-                <p className="text-[11px] text-[#6B4C4F]/75">বিস্তারিত তথ্য আপডেট হচ্ছে...</p>
+                <p className="text-[12px] text-[#6B4C4F]/75">বিস্তারিত তথ্য আপডেট হচ্ছে...</p>
               )}
 
               {/* Feature Highlights */}
               {features.length > 0 && (
                 <div className="space-y-2 pt-0.5">
-                  <div className="text-xs sm:text-[13px] font-extrabold text-[#2A0F12]">
+                  <div className="text-xs sm:text-[14px] font-extrabold text-[#2A0F12]">
                     বইটির মূল বৈশিষ্ট্য:
                   </div>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -242,7 +242,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
                 <MessageCircle className="w-4 h-4 text-[#16a34a] shrink-0" />
                 <span>WhatsApp-এ অর্ডার করুন</span>
               </div>
-              <p className="text-[11px] sm:text-xs text-[#3E2225]">
+              <p className="text-[12px] sm:text-xs text-[#3E2225]">
                 বইটি অর্ডার করতে বা ডেলিভারি সংক্রান্ত যেকোনো তথ্যের জন্য সরাসরি WhatsApp-এ মেসেজ করুন।
               </p>
             </div>
@@ -271,7 +271,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-rose-50 hover:border-rose-200 text-[#4A2C2F] text-xs sm:text-[13px] font-bold transition cursor-pointer"
+            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-rose-50 hover:border-rose-200 text-[#4A2C2F] text-xs sm:text-[14px] font-bold transition cursor-pointer"
           >
             <ChevronUp className="w-4 h-4 shrink-0" />
             <span>See Less · সংক্ষিপ্ত করুন</span>
@@ -282,7 +282,7 @@ export const BookDetailsModal: React.FC<BookDetailsModalProps> = ({
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => onBuyClick?.(book)}
-            className="flex-1 sm:flex-initial min-h-[50px] sm:min-h-[52px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#ff5252] via-[#e22b2b] to-[#b91c1c] hover:from-[#eb2026] hover:to-[#991b1b] text-white text-base sm:text-[17px] font-extrabold shadow-[0_10px_24px_-6px_rgba(226,43,43,0.6)] hover:shadow-[0_14px_28px_-6px_rgba(185,28,28,0.7)] active:scale-[0.99] transition-all cursor-pointer whitespace-nowrap"
+            className="flex-1 sm:flex-initial min-h-[50px] sm:min-h-[52px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#ff5252] via-[#e22b2b] to-[#b91c1c] hover:from-[#eb2026] hover:to-[#991b1b] text-white text-base sm:text-[18px] font-extrabold shadow-[0_10px_24px_-6px_rgba(226,43,43,0.6)] hover:shadow-[0_14px_28px_-6px_rgba(185,28,28,0.7)] active:scale-[0.99] transition-all cursor-pointer whitespace-nowrap"
           >
             <span>বইটি কিনুন</span>
             <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />

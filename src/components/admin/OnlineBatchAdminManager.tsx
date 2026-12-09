@@ -1044,25 +1044,25 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
           <>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
               <div className="glass-card rounded-2xl p-3.5">
-                <div className="text-[11px] font-bold text-[#6B4C4F]">মোট শ্রেণি</div>
+                <div className="text-[12px] font-bold text-[#6B4C4F]">মোট শ্রেণি</div>
                 <div className="text-xl font-black text-[#2A0F12] mt-1 tabular-nums">
                   {toBengaliNumber(sortedClasses.length)}টি
                 </div>
               </div>
               <div className="glass-card rounded-2xl p-3.5">
-                <div className="text-[11px] font-bold text-[#6B4C4F]">সক্রিয় শ্রেণি</div>
+                <div className="text-[12px] font-bold text-[#6B4C4F]">সক্রিয় শ্রেণি</div>
                 <div className="text-xl font-black text-emerald-700 mt-1 tabular-nums">
                   {toBengaliNumber(activeClassesCount)}টি
                 </div>
               </div>
               <div className="glass-card rounded-2xl p-3.5">
-                <div className="text-[11px] font-bold text-[#6B4C4F]">ব্যাচে যুক্ত কোর্স</div>
+                <div className="text-[12px] font-bold text-[#6B4C4F]">ব্যাচে যুক্ত কোর্স</div>
                 <div className="text-xl font-black text-[#2A0F12] mt-1 tabular-nums">
                   {toBengaliNumber(entries.length)}টি
                 </div>
               </div>
               <div className="glass-card rounded-2xl p-3.5">
-                <div className="text-[11px] font-bold text-[#6B4C4F]">লাইভ প্রদর্শিত কোর্স</div>
+                <div className="text-[12px] font-bold text-[#6B4C4F]">লাইভ প্রদর্শিত কোর্স</div>
                 <div className="text-xl font-black text-[#b91c1c] mt-1 tabular-nums">
                   {toBengaliNumber(activeEntriesCount)}টি
                 </div>
@@ -1167,7 +1167,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
               <div className="space-y-1 min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
                   <span
-                    className={`text-[10.5px] font-extrabold px-2.5 py-0.5 rounded-lg border ${themeOption.pillClass}`}
+                    className={`text-[11.5px] font-extrabold px-2.5 py-0.5 rounded-lg border ${themeOption.pillClass}`}
                   >
                     {batchClass.badgeText || batchClass.classKey.toUpperCase()}
                   </span>
@@ -1175,7 +1175,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                     {batchClass.sectionTitle || batchClass.name}
                   </h2>
                   {batchClass.status === 'inactive' && (
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">
+                    <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 border border-slate-200">
                       শ্রেণি বন্ধ
                     </span>
                   )}
@@ -1193,7 +1193,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                   type="button"
                   onClick={() => void handleCopyClassShareLink(batchClass)}
                   title={`${batchClass.name} ব্যাচের শেয়ারযোগ্য লিংক কপি করুন`}
-                  className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-[11px] font-bold transition cursor-pointer ${
+                  className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-[12px] font-bold transition cursor-pointer ${
                     copiedClassId === batchClass.id
                       ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
                       : 'border-rose-200 bg-white hover:bg-rose-50 text-[#b91c1c]'
@@ -1228,7 +1228,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                 <div className="text-xs font-bold text-[#2A0F12]">
                   {batchClass.name} ব্যাচে এখনো কোনো কোর্স পাওয়া যায়নি
                 </div>
-                <p className="text-[11px] text-[#6B4C4F]">
+                <p className="text-[12px] text-[#6B4C4F]">
                   উপরের &ldquo;যোগ করুন&rdquo; বাটনে ক্লিক করে বিদ্যমান কোর্স বা নতুন কোর্স এই শ্রেণিতে যুক্ত করুন।
                 </p>
               </div>
@@ -1258,7 +1258,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                           >
                             <ArrowUp className="w-3.5 h-3.5" />
                           </button>
-                          <span className="text-[10px] font-black text-[#b91c1c] tabular-nums">
+                          <span className="text-[11px] font-black text-[#b91c1c] tabular-nums">
                             #{toBengaliNumber(entry.displayOrder)}
                           </span>
                           <button
@@ -1295,13 +1295,13 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                               {course.title}
                             </span>
                             {(entry.customBadge || course.shortBadge) && (
-                              <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-rose-50 text-[#b91c1c] border border-rose-200/80">
+                              <span className="text-[11px] font-bold px-2 py-0.5 rounded-md bg-rose-50 text-[#b91c1c] border border-rose-200/80">
                                 {entry.customBadge || course.shortBadge}
                               </span>
                             )}
                           </div>
 
-                          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#6B4C4F]">
+                          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] text-[#6B4C4F]">
                             <span className="font-black text-[#b91c1c] tabular-nums">
                               {displayPrice > 0 ? formatBDT(displayPrice) : 'ফ্রি'}
                             </span>
@@ -1311,7 +1311,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                               </span>
                             )}
                             {course.duration && <span>মেয়াদ: {course.duration}</span>}
-                            <span className="font-mono text-[10px] text-slate-400 truncate max-w-[180px]">
+                            <span className="font-mono text-[11px] text-slate-400 truncate max-w-[180px]">
                               /{course.slug}
                             </span>
                           </div>
@@ -1324,7 +1324,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                           type="button"
                           disabled={isBusy}
                           onClick={() => handleToggleEntryStatus(entry)}
-                          className={`px-2.5 py-1.5 rounded-xl text-[11px] font-bold border transition cursor-pointer ${
+                          className={`px-2.5 py-1.5 rounded-xl text-[12px] font-bold border transition cursor-pointer ${
                             entry.status === 'active'
                               ? 'bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-100'
                               : 'bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200'
@@ -1338,7 +1338,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                           onClick={() => void handleCopyCourseShareLink(course)}
                           title="শেয়ারযোগ্য কোর্স লিংক কপি করুন"
                           aria-label={`${course.title} Copy Link`}
-                          className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-[11px] font-bold transition cursor-pointer ${
+                          className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-[12px] font-bold transition cursor-pointer ${
                             copiedCourseId === course.id
                               ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
                               : 'border-rose-200 bg-rose-50/80 hover:bg-[#eb1c24] text-[#b91c1c] hover:text-white hover:border-[#eb1c24]'
@@ -1371,7 +1371,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                           type="button"
                           onClick={() => openEditCourseModal(entry)}
                           title="সম্পাদনা করুন"
-                          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-sky-200 bg-sky-50 hover:bg-sky-100 text-sky-700 text-[11px] font-bold transition cursor-pointer"
+                          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-sky-200 bg-sky-50 hover:bg-sky-100 text-sky-700 text-[12px] font-bold transition cursor-pointer"
                         >
                           <Edit className="w-3.5 h-3.5" />
                           <span>এডিট</span>
@@ -1536,7 +1536,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                             }`}
                           >
                             <span className="truncate font-bold">{c.title}</span>
-                            <span className="shrink-0 text-[11px] font-extrabold text-[#b91c1c] tabular-nums">
+                            <span className="shrink-0 text-[12px] font-extrabold text-[#b91c1c] tabular-nums">
                               {c.discountPrice > 0 ? formatBDT(c.discountPrice) : 'ফ্রি'}
                             </span>
                           </button>
@@ -1833,16 +1833,16 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                           <span className="text-xs font-black text-[#2A0F12] truncate">
                             {cls.name}
                           </span>
-                          <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-white border border-rose-200 text-[#b91c1c]">
+                          <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-white border border-rose-200 text-[#b91c1c]">
                             {cls.badgeText || cls.classKey}
                           </span>
                           {cls.status === 'inactive' && (
-                            <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-200 text-slate-600">
+                            <span className="text-[11px] font-bold px-1.5 py-0.5 rounded bg-slate-200 text-slate-600">
                               বন্ধ
                             </span>
                           )}
                         </div>
-                        <div className="text-[11px] text-[#6B4C4F] truncate">
+                        <div className="text-[12px] text-[#6B4C4F] truncate">
                           {cls.sectionTitle} · {toBengaliNumber(count)}টি কোর্স
                         </div>
                       </div>
@@ -1852,7 +1852,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                       <button
                         type="button"
                         onClick={() => startEditClass(cls)}
-                        className="px-2.5 py-1 rounded-xl border border-sky-200 bg-sky-50 text-sky-700 text-[11px] font-bold cursor-pointer"
+                        className="px-2.5 py-1 rounded-xl border border-sky-200 bg-sky-50 text-sky-700 text-[12px] font-bold cursor-pointer"
                       >
                         এডিট
                       </button>
@@ -1886,7 +1886,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                   <button
                     type="button"
                     onClick={resetClassForm}
-                    className="text-[11px] font-bold text-[#b91c1c] hover:underline cursor-pointer"
+                    className="text-[12px] font-bold text-[#b91c1c] hover:underline cursor-pointer"
                   >
                     নতুন শ্রেণি যোগ করুন
                   </button>
@@ -1895,7 +1895,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                  <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                     শ্রেণির নাম *
                   </label>
                   <input
@@ -1908,7 +1908,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                  <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                     সেকশন শিরোনাম
                   </label>
                   <input
@@ -1924,7 +1924,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                 {!editingClass && (
                   <div>
-                    <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                    <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                       Class Key
                     </label>
                     <input
@@ -1937,7 +1937,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                   </div>
                 )}
                 <div>
-                  <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                  <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                     ব্যাজ টেক্সট
                   </label>
                   <input
@@ -1949,7 +1949,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                   />
                 </div>
                 <div>
-                  <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                  <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                     থিম কালার
                   </label>
                   <select
@@ -1965,7 +1965,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
                   </select>
                 </div>
                 <div>
-                  <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                  <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                     স্ট্যাটাস
                   </label>
                   <select
@@ -1982,7 +1982,7 @@ export const OnlineBatchAdminManager: React.FC<OnlineBatchAdminManagerProps> = (
               </div>
 
               <div>
-                <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                   সংক্ষিপ্ত সাবটাইটেল
                 </label>
                 <input

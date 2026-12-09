@@ -186,12 +186,12 @@ export const NavbarGroupCategoryPage: React.FC<NavbarGroupCategoryPageProps> = (
           <ScienceBackdropAccent variant="science" layout="symmetrical" />
 
           <div className="relative z-10 min-w-0 max-w-3xl mx-auto flex flex-col items-center">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-inset text-[#B91C1C] text-[11px] sm:text-xs font-bold mb-3 shadow-xs">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-inset text-[#B91C1C] text-[12px] sm:text-xs font-bold mb-3 shadow-xs">
               <Sparkles className="w-3.5 h-3.5 text-[#E22B2B] shrink-0" aria-hidden="true" />
               <span>{meta.badge}</span>
             </div>
 
-            <h1 className="text-2xl sm:text-4xl md:text-[42px] font-black text-[#2A0F12] tracking-tight leading-tight text-center mb-2">
+            <h1 className="text-2xl sm:text-4xl md:text-[43px] font-black text-[#2A0F12] tracking-tight leading-tight text-center mb-2">
               {meta.titleLead}{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E22B2B] via-rose-600 to-[#B91C1C]">
                 {meta.titleAccent}
@@ -250,7 +250,7 @@ export const NavbarGroupCategoryPage: React.FC<NavbarGroupCategoryPageProps> = (
             </h2>
           </div>
 
-          <span className="text-[11px] text-[#6B4C4F] hidden sm:inline-block">
+          <span className="text-[12px] text-[#6B4C4F] hidden sm:inline-block">
             যেকোনো ক্যাটাগরি কার্ডে ক্লিক করে সেই ক্যাটাগরির ডেডিকেটেড পেজে যান
           </span>
         </div>
@@ -303,7 +303,7 @@ export const NavbarGroupCategoryPage: React.FC<NavbarGroupCategoryPageProps> = (
                       />
 
                       {/* Compact Tag Badge at top-left */}
-                      <span className="absolute top-2 left-2 sm:top-2.5 sm:left-2.5 text-[8px] min-[390px]:text-[8.5px] sm:text-[9.5px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-16px)] sm:max-w-[calc(100%-12px)] truncate">
+                      <span className="absolute top-2 left-2 sm:top-2.5 sm:left-2.5 text-[9px] min-[390px]:text-[9.5px] sm:text-[10.5px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-16px)] sm:max-w-[calc(100%-12px)] truncate">
                         {theme.tag}
                       </span>
 
@@ -334,7 +334,7 @@ export const NavbarGroupCategoryPage: React.FC<NavbarGroupCategoryPageProps> = (
                         className={`w-full rounded-xl sm:rounded-full border-[1.5px] ${theme.pillBorder} ${theme.pillBg} px-2 py-1 sm:px-2 sm:py-1 min-h-[38px] sm:min-h-[40px] flex items-center justify-center text-center shadow-[inset_0_1px_2px_rgba(255,255,255,0.95),0_2px_6px_-2px_rgba(0,0,0,0.06)] group-hover:scale-[1.03] transition-transform duration-200`}
                       >
                         <span
-                          className={`block w-full font-black text-[11px] min-[390px]:text-[11.5px] sm:text-[12px] tracking-tight leading-[1.25] sm:leading-snug text-center break-words ${theme.pillText}`}
+                          className={`block w-full font-black text-[12px] min-[390px]:text-[12.5px] sm:text-[13px] tracking-tight leading-[1.25] sm:leading-snug text-center break-words ${theme.pillText}`}
                         >
                           {cat.name}
                         </span>
@@ -344,7 +344,7 @@ export const NavbarGroupCategoryPage: React.FC<NavbarGroupCategoryPageProps> = (
 
                   {/* Clean Live Batch Title Caption below card matching Home Page style */}
                   <span
-                    className={`mt-1.5 sm:mt-2 shrink-0 text-[10px] min-[390px]:text-[10.5px] sm:text-[11px] font-bold text-center leading-tight sm:whitespace-nowrap max-w-full truncate ${theme.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
+                    className={`mt-1.5 sm:mt-2 shrink-0 text-[11px] min-[390px]:text-[11.5px] sm:text-[12px] font-bold text-center leading-tight sm:whitespace-nowrap max-w-full truncate ${theme.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
                   >
                     {cardBatchTitle}
                   </span>
@@ -382,7 +382,7 @@ export const NavbarGroupCategoryPage: React.FC<NavbarGroupCategoryPageProps> = (
                           <h2 className="text-base sm:text-xl font-black text-[#2A0F12] tracking-tight">
                             {subCat.name}
                           </h2>
-                          <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E22B2B] text-white tabular-nums bn-digits-fix">
+                          <span className="px-2.5 py-0.5 rounded-full text-[12px] font-bold bg-[#E22B2B] text-white tabular-nums bn-digits-fix">
                             {toBengaliNumber(subCourses.length)}টি কোর্স
                           </span>
                         </div>

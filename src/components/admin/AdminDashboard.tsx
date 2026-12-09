@@ -1468,7 +1468,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   onClick={() => handleTabSwitch(item.id)}
                   onMouseEnter={() => preloadTabChunk(item.id)}
                   onFocus={() => preloadTabChunk(item.id)}
-                  className={`px-3 py-1.5 rounded-xl text-[11px] font-bold whitespace-nowrap shrink-0 transition cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-xl text-[12px] font-bold whitespace-nowrap shrink-0 transition cursor-pointer ${
                     isActive
                       ? 'bg-rose-50 text-[#eb1c24] border border-rose-200/80 shadow-2xs'
                       : 'text-[#6B4C4F] hover:text-[#2A0F12] hover:bg-white/70'
@@ -1498,11 +1498,11 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   <ShieldCheck className="w-4 h-4 text-[#E22B2B] shrink-0" />
                   <span className="truncate">Admin Portal</span>
                 </div>
-                <div className="text-[11px] font-medium text-[#6B4C4F] truncate mt-0.5">
+                <div className="text-[12px] font-medium text-[#6B4C4F] truncate mt-0.5">
                   কোর্স ম্যানেজমেন্ট ড্যাশবোর্ড
                 </div>
               </div>
-              <span className="bg-rose-100/90 text-[#b91c1c] border border-rose-200/70 text-[10px] font-extrabold px-2 py-0.5 rounded-full shrink-0">
+              <span className="bg-rose-100/90 text-[#b91c1c] border border-rose-200/70 text-[11px] font-extrabold px-2 py-0.5 rounded-full shrink-0">
                 v2.5
               </span>
             </div>
@@ -1547,7 +1547,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           />
                         ) : (
                           <span
-                            className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full tabular-nums shrink-0 ${
+                            className={`text-[11px] font-extrabold px-2 py-0.5 rounded-full tabular-nums shrink-0 ${
                               isActive
                                 ? 'bg-white/20 text-white'
                                 : 'bg-rose-100/80 text-[#b91c1c]'
@@ -1564,11 +1564,11 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
             {/* Admin Profile inside Sidebar */}
             <div className="pt-4 border-t border-rose-200/50">
-              <div className="glass-inset px-3.5 py-2.5 rounded-2xl text-[11px]">
+              <div className="glass-inset px-3.5 py-2.5 rounded-2xl text-[12px]">
                 <div className="font-bold text-[#2A0F12] truncate">
                   {savedAdminDisplayName}
                 </div>
-                <div className="text-[#6B4C4F] truncate font-mono text-[10.5px]">
+                <div className="text-[#6B4C4F] truncate font-mono text-[11.5px]">
                   {adminEmail || 'admin@10ms.com'}
                 </div>
               </div>
@@ -1710,7 +1710,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         হোমপেজ অফার কাউন্টডাউন টাইমার
                       </h3>
                       <span
-                        className={`text-[10px] font-extrabold px-2.5 py-0.5 rounded-full border ${
+                        className={`text-[11px] font-extrabold px-2.5 py-0.5 rounded-full border ${
                           showCountdownTimer
                             ? 'bg-emerald-100/90 text-emerald-800 border-emerald-300'
                             : 'bg-slate-100 text-slate-600 border-slate-300'
@@ -1757,7 +1757,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <Sparkles className="w-4 h-4 text-[#eb1c24]" />
                     <span>কোর্স ও ক্যাটাগরি মেট্রিক্স (Live Analytics)</span>
                   </h3>
-                  <span className="text-[11px] text-[#6B4C4F] font-semibold tabular-nums">
+                  <span className="text-[12px] text-[#6B4C4F] font-semibold tabular-nums">
                     মোট ক্লিক: {toBengaliNumber(stats.totalClicks || totalRecentClicks)}
                   </span>
                 </div>
@@ -1776,7 +1776,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <div className="text-2xl font-black text-[#2A0F12] tabular-nums">
                       {toBengaliNumber(stats.totalCourses)}
                     </div>
-                    <div className="text-[11px] text-[#6B4C4F] mt-1 font-semibold flex items-center gap-1">
+                    <div className="text-[12px] text-[#6B4C4F] mt-1 font-semibold flex items-center gap-1">
                       <span>{toBengaliNumber(categories.length)}টি ক্যাটাগরিতে বিভক্ত</span>
                       <ArrowRight className="w-3 h-3 text-[#eb1c24]" />
                     </div>
@@ -1795,7 +1795,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <div className="text-2xl font-black text-emerald-700 tabular-nums">
                       {toBengaliNumber(stats.activeCourses)}
                     </div>
-                    <div className="text-[11px] text-emerald-700 mt-1 font-semibold flex items-center gap-1">
+                    <div className="text-[12px] text-emerald-700 mt-1 font-semibold flex items-center gap-1">
                       <span>পাবলিক ওয়েবসাইটে দৃশ্যমান</span>
                       <ArrowRight className="w-3 h-3 text-emerald-600" />
                     </div>
@@ -1814,7 +1814,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <div className="text-2xl font-black text-amber-700 tabular-nums">
                       {toBengaliNumber(stats.inactiveCourses)}
                     </div>
-                    <div className="text-[11px] text-amber-700 mt-1 font-semibold flex items-center gap-1">
+                    <div className="text-[12px] text-amber-700 mt-1 font-semibold flex items-center gap-1">
                       <span>ভর্তি বন্ধ ব্যাজ প্রদর্শিত</span>
                       <ArrowRight className="w-3 h-3 text-amber-600" />
                     </div>
@@ -1833,7 +1833,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     <div className="text-2xl font-black text-[#1E63D6] tabular-nums">
                       {toBengaliNumber(categories.length)}
                     </div>
-                    <div className="text-[11px] text-[#1E63D6] mt-1 font-semibold flex items-center gap-1">
+                    <div className="text-[12px] text-[#1E63D6] mt-1 font-semibold flex items-center gap-1">
                       <span>ক্যাটাগরি ম্যানেজ করুন</span>
                       <ArrowRight className="w-3 h-3 text-[#1E63D6]" />
                     </div>
@@ -1916,7 +1916,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <div className="w-full overflow-hidden">
                   <table className="w-full table-fixed text-left text-xs">
                     <thead>
-                      <tr className="border-b border-rose-200/50 text-[#6B4C4F] uppercase tracking-wider text-[10px]">
+                      <tr className="border-b border-rose-200/50 text-[#6B4C4F] uppercase tracking-wider text-[11px]">
                         <th className="py-2.5 px-2.5 sm:px-3">কোর্স</th>
                         <th className="w-[100px] sm:w-[130px] py-2.5 px-2 sm:px-3">ক্যাটাগরি</th>
                         <th className="w-[88px] sm:w-[105px] py-2.5 px-2 sm:px-3">মূল্য ও ছাড়</th>
@@ -1941,7 +1941,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   className="w-10 h-7 object-cover rounded-md border border-rose-100 shrink-0 bg-white"
                                 />
                               ) : (
-                                <div className="w-10 h-7 rounded-md bg-rose-100 flex items-center justify-center text-[#b91c1c] text-[10px] font-bold shrink-0">
+                                <div className="w-10 h-7 rounded-md bg-rose-100 flex items-center justify-center text-[#b91c1c] text-[11px] font-bold shrink-0">
                                   10MS
                                 </div>
                               )}
@@ -1949,7 +1949,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                 <div className="font-bold text-[#2A0F12] truncate">
                                   {course.title}
                                 </div>
-                                <div className="text-[10px] text-[#6B4C4F] font-mono truncate">
+                                <div className="text-[11px] text-[#6B4C4F] font-mono truncate">
                                   /go/{course.slug}
                                 </div>
                               </div>
@@ -1960,7 +1960,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                               const catNames = getCourseCategoryNames(course);
                               if (catNames.length <= 1) {
                                 return (
-                                  <span className="line-clamp-2 leading-snug text-[11px]">
+                                  <span className="line-clamp-2 leading-snug text-[12px]">
                                     {catNames[0] || course.categorySlug}
                                   </span>
                                 );
@@ -1970,7 +1970,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   {catNames.slice(0, 2).map((name) => (
                                     <span
                                       key={name}
-                                      className="inline-block px-1.5 py-0.5 rounded-md bg-rose-50 border border-rose-200/70 text-[10px] font-bold text-[#2A0F12] leading-tight truncate max-w-[115px]"
+                                      className="inline-block px-1.5 py-0.5 rounded-md bg-rose-50 border border-rose-200/70 text-[11px] font-bold text-[#2A0F12] leading-tight truncate max-w-[115px]"
                                     >
                                       {name}
                                     </span>
@@ -1978,7 +1978,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   {catNames.length > 2 && (
                                     <span
                                       title={catNames.slice(2).join(', ')}
-                                      className="inline-block px-1.5 py-0.5 rounded-md bg-rose-100 text-[10px] font-extrabold text-[#b91c1c] leading-tight tabular-nums"
+                                      className="inline-block px-1.5 py-0.5 rounded-md bg-rose-100 text-[11px] font-extrabold text-[#b91c1c] leading-tight tabular-nums"
                                     >
                                       +{toBengaliNumber(catNames.length - 2)}
                                     </span>
@@ -1992,14 +1992,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                               ৳{toBengaliNumber(course.discountPrice)}
                             </div>
                             {course.originalPrice > course.discountPrice && (
-                              <div className="text-[10px] text-[#6B4C4F]/70 line-through font-mono tabular-nums">
+                              <div className="text-[11px] text-[#6B4C4F]/70 line-through font-mono tabular-nums">
                                 ৳{toBengaliNumber(course.originalPrice)}
                               </div>
                             )}
                           </td>
                           <td className="py-3 px-2 sm:px-3 text-center whitespace-nowrap">
                             <span
-                              className={`text-[10px] font-extrabold px-2.5 py-0.5 rounded-full border ${
+                              className={`text-[11px] font-extrabold px-2.5 py-0.5 rounded-full border ${
                                 course.status === 'active'
                                   ? 'bg-emerald-100/90 text-emerald-800 border-emerald-200'
                                   : course.status === 'closed'
@@ -2198,11 +2198,11 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                           ? 'বন্ধ কোর্স তালিকা'
                           : 'সকল কোর্স তালিকা'}
                       </h2>
-                      <p className="text-[11px] text-[#6B4C4F] mt-0.5">
+                      <p className="text-[12px] text-[#6B4C4F] mt-0.5">
                         কোর্স প্রিভিউ, এডিট ও স্ট্যাটাস নিয়ন্ত্রণ করুন।
                       </p>
                     </div>
-                    <span className="shrink-0 px-2.5 py-1 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c] text-[11px] font-extrabold tabular-nums">
+                    <span className="shrink-0 px-2.5 py-1 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c] text-[12px] font-extrabold tabular-nums">
                       {toBengaliNumber(displayedCourses.length)}টি
                     </span>
                   </div>
@@ -2241,7 +2241,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                     className="w-full h-full object-cover"
                                   />
                                 ) : (
-                                  <span className="text-[9px] font-black text-white">
+                                  <span className="text-[10px] font-black text-white">
                                     10MS
                                   </span>
                                 )}
@@ -2256,7 +2256,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                     <button
                                       type="button"
                                       onClick={() => void handleCopyCourseShareLink(course)}
-                                      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[10px] font-bold transition cursor-pointer shrink-0 ${
+                                      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full border text-[11px] font-bold transition cursor-pointer shrink-0 ${
                                         copiedCourseId === course.id
                                           ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
                                           : 'border-rose-200 bg-rose-50/90 text-[#b91c1c] hover:bg-[#eb1c24] hover:text-white hover:border-[#eb1c24]'
@@ -2278,7 +2278,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                     </button>
 
                                     <span
-                                      className={`shrink-0 px-2 py-0.5 rounded-full border text-[10px] font-extrabold ${
+                                      className={`shrink-0 px-2 py-0.5 rounded-full border text-[11px] font-extrabold ${
                                         course.status === 'active'
                                           ? 'bg-emerald-100/90 text-emerald-800 border-emerald-300'
                                           : course.status === 'closed'
@@ -2295,8 +2295,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   </div>
                                 </div>
 
-                                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-[#6B4C4F]">
-                                  <span className="font-mono text-[10px] break-all">
+                                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[12px] text-[#6B4C4F]">
+                                  <span className="font-mono text-[11px] break-all">
                                     /go/{course.slug}
                                   </span>
                                   {course.shortBadge && (
@@ -2314,9 +2314,9 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                             </div>
 
                             {/* Inset Info Box (Matches Timer Card Metadata Box) */}
-                            <div className="grid grid-cols-2 gap-2 text-[11px] bg-white/80 rounded-xl p-2.5 border border-rose-100">
+                            <div className="grid grid-cols-2 gap-2 text-[12px] bg-white/80 rounded-xl p-2.5 border border-rose-100">
                               <div className="min-w-0">
-                                <span className="text-[10px] text-[#6B4C4F] block">
+                                <span className="text-[11px] text-[#6B4C4F] block">
                                   ক্যাটাগরি:
                                 </span>
                                 {categoryNames.length <= 1 ? (
@@ -2328,7 +2328,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                     {categoryNames.map((name) => (
                                       <span
                                         key={name}
-                                        className="inline-block px-1.5 py-0.5 rounded bg-rose-50 border border-rose-200/70 text-[9.5px] font-bold text-[#2A0F12] leading-tight"
+                                        className="inline-block px-1.5 py-0.5 rounded bg-rose-50 border border-rose-200/70 text-[10.5px] font-bold text-[#2A0F12] leading-tight"
                                       >
                                         {name}
                                       </span>
@@ -2338,7 +2338,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                               </div>
 
                               <div className="min-w-0">
-                                <span className="text-[10px] text-[#6B4C4F] block">
+                                <span className="text-[11px] text-[#6B4C4F] block">
                                   মূল্য ও ছাড়:
                                 </span>
                                 <div className="flex flex-wrap items-baseline gap-x-1.5">
@@ -2346,7 +2346,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                     ৳{toBengaliNumber(course.discountPrice)}
                                   </span>
                                   {course.originalPrice > course.discountPrice && (
-                                    <span className="text-[10px] text-[#6B4C4F]/75 line-through font-mono tabular-nums">
+                                    <span className="text-[11px] text-[#6B4C4F]/75 line-through font-mono tabular-nums">
                                       ৳{toBengaliNumber(course.originalPrice)}
                                     </span>
                                   )}
@@ -2354,7 +2354,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                               </div>
 
                               <div className="col-span-2 pt-1.5 border-t border-rose-100 flex items-center justify-between gap-2">
-                                <span className="text-[10px] font-bold text-[#6B4C4F]">
+                                <span className="text-[11px] font-bold text-[#6B4C4F]">
                                   ছাড় ও ক্লিক:
                                 </span>
                                 <span className="font-mono font-bold text-[#b91c1c] tabular-nums">
@@ -2408,7 +2408,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   }
                                   disabled={isToggling}
                                   aria-label="কোর্স স্ট্যাটাস পরিবর্তন"
-                                  className={`px-2 py-1 rounded-xl border text-[11px] font-bold transition cursor-pointer outline-none disabled:opacity-50 ${
+                                  className={`px-2 py-1 rounded-xl border text-[12px] font-bold transition cursor-pointer outline-none disabled:opacity-50 ${
                                     course.status === 'active'
                                       ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
                                       : course.status === 'closed'
@@ -2442,7 +2442,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <div className="hidden md:block w-full">
                   <table className="w-full table-fixed text-left text-xs">
                     <thead>
-                      <tr className="bg-rose-50/75 border-b border-rose-200/50 text-[#6B4C4F] font-bold uppercase text-[10px] tracking-wider">
+                      <tr className="bg-rose-50/75 border-b border-rose-200/50 text-[#6B4C4F] font-bold uppercase text-[11px] tracking-wider">
                         <th className="py-3 px-2.5 lg:px-3">কোর্স তথ্য</th>
                         <th className="w-[100px] lg:w-[116px] xl:w-[138px] py-3 px-2 lg:px-2.5">
                           ক্যাটাগরি
@@ -2488,7 +2488,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                       className="w-10 h-7 xl:w-11 xl:h-8 object-cover rounded-lg border border-rose-100 shrink-0 bg-white"
                                     />
                                   ) : (
-                                    <div className="w-10 h-7 xl:w-11 xl:h-8 rounded-lg bg-rose-100 flex items-center justify-center text-[#b91c1c] text-[9.5px] font-black shrink-0">
+                                    <div className="w-10 h-7 xl:w-11 xl:h-8 rounded-lg bg-rose-100 flex items-center justify-center text-[#b91c1c] text-[10.5px] font-black shrink-0">
                                       10MS
                                     </div>
                                   )}
@@ -2500,7 +2500,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                       <button
                                         type="button"
                                         onClick={() => void handleCopyCourseShareLink(course)}
-                                        className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md border text-[10px] font-bold transition cursor-pointer shrink-0 ${
+                                        className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md border text-[11px] font-bold transition cursor-pointer shrink-0 ${
                                           copiedCourseId === course.id
                                             ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
                                             : 'border-rose-200 bg-rose-50/90 text-[#b91c1c] hover:bg-[#eb1c24] hover:text-white hover:border-[#eb1c24]'
@@ -2521,8 +2521,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                         )}
                                       </button>
                                     </div>
-                                    <div className="flex items-center gap-1.5 mt-0.5 text-[10.5px] text-[#6B4C4F] font-medium min-w-0">
-                                      <span className="px-1.5 py-0.5 rounded bg-white/80 border border-rose-100 text-[#6B4C4F] font-mono text-[9.5px] truncate min-w-0 max-w-[165px] xl:max-w-[235px]">
+                                    <div className="flex items-center gap-1.5 mt-0.5 text-[11.5px] text-[#6B4C4F] font-medium min-w-0">
+                                      <span className="px-1.5 py-0.5 rounded bg-white/80 border border-rose-100 text-[#6B4C4F] font-mono text-[10.5px] truncate min-w-0 max-w-[165px] xl:max-w-[235px]">
                                         /go/{course.slug}
                                       </span>
                                       {course.shortBadge && (
@@ -2546,7 +2546,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   const catNames = getCourseCategoryNames(course);
                                   if (catNames.length <= 1) {
                                     return (
-                                      <span className="line-clamp-2 leading-snug text-[11px] xl:text-xs">
+                                      <span className="line-clamp-2 leading-snug text-[12px] xl:text-xs">
                                         {catNames[0] || course.categorySlug}
                                       </span>
                                     );
@@ -2556,13 +2556,13 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                       {catNames.slice(0, 2).map((name) => (
                                         <span
                                           key={name}
-                                          className="inline-block px-1.5 py-0.5 rounded-md bg-rose-50 border border-rose-200/70 text-[10px] font-bold text-[#2A0F12] leading-tight truncate max-w-[120px]"
+                                          className="inline-block px-1.5 py-0.5 rounded-md bg-rose-50 border border-rose-200/70 text-[11px] font-bold text-[#2A0F12] leading-tight truncate max-w-[120px]"
                                         >
                                           {name}
                                         </span>
                                       ))}
                                       {catNames.length > 2 && (
-                                        <span className="inline-block px-1.5 py-0.5 rounded-md bg-rose-100 text-[10px] font-extrabold text-[#b91c1c] leading-tight tabular-nums">
+                                        <span className="inline-block px-1.5 py-0.5 rounded-md bg-rose-100 text-[11px] font-extrabold text-[#b91c1c] leading-tight tabular-nums">
                                           +{toBengaliNumber(catNames.length - 2)}
                                         </span>
                                       )}
@@ -2577,7 +2577,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   ৳{toBengaliNumber(course.discountPrice)}
                                 </div>
                                 {course.originalPrice > course.discountPrice && (
-                                  <div className="text-[9.5px] xl:text-[10px] text-[#6B4C4F]/75 line-through font-mono tabular-nums">
+                                  <div className="text-[10.5px] xl:text-[11px] text-[#6B4C4F]/75 line-through font-mono tabular-nums">
                                     ৳{toBengaliNumber(course.originalPrice)} (
                                     {toBengaliNumber(course.discountPercent)}% ছাড়)
                                   </div>
@@ -2586,7 +2586,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
                               {/* Click Count */}
                               <td className="py-3 px-1.5 lg:px-2 text-center whitespace-nowrap">
-                                <span className="font-mono font-bold text-[#b91c1c] text-[11px] xl:text-xs tabular-nums">
+                                <span className="font-mono font-bold text-[#b91c1c] text-[12px] xl:text-xs tabular-nums">
                                   {toBengaliNumber(course.clickCount || 0)} ক্লিক
                                 </span>
                               </td>
@@ -2609,7 +2609,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                   }
                                   disabled={isToggling}
                                   aria-label={`${course.title} স্ট্যাটাস`}
-                                  className={`w-full max-w-[104px] px-2 py-0.5 rounded-full text-[10.5px] font-bold transition cursor-pointer border outline-none disabled:opacity-50 truncate ${
+                                  className={`w-full max-w-[104px] px-2 py-0.5 rounded-full text-[11.5px] font-bold transition cursor-pointer border outline-none disabled:opacity-50 truncate ${
                                     course.status === 'active'
                                       ? 'bg-emerald-50 text-emerald-800 border-emerald-300 hover:bg-emerald-100'
                                       : course.status === 'closed'
@@ -2787,7 +2787,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                             <div className="flex flex-wrap items-center gap-2">
                               <h3 className="text-base font-black text-[#2A0F12]">{cat.name}</h3>
                               <span
-                                className={`text-[10px] font-bold px-2 py-0.5 rounded-full tabular-nums ${
+                                className={`text-[11px] font-bold px-2 py-0.5 rounded-full tabular-nums ${
                                   hasDuplicateOrder
                                     ? 'bg-amber-100 text-amber-800 border border-amber-300'
                                     : 'bg-rose-100 text-[#b91c1c]'
@@ -2801,7 +2801,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                                     ? 'নাম/স্লাগ থেকে স্বয়ংক্রিয়ভাবে নির্ধারিত'
                                     : 'ম্যানুয়ালি নির্ধারিত Navbar ড্রপডাউন'
                                 }
-                                className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${
+                                className={`text-[11px] font-bold px-2 py-0.5 rounded-full border ${
                                   navDisplay.group === 'none'
                                     ? 'bg-slate-100 text-slate-600 border-slate-200'
                                     : 'bg-emerald-50 text-emerald-700 border-emerald-200'
@@ -2817,7 +2817,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                               <button
                                 type="button"
                                 onClick={() => void handleCopyCategoryLink(cat)}
-                                className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border text-[11px] font-bold transition cursor-pointer shrink-0 ${
+                                className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border text-[12px] font-bold transition cursor-pointer shrink-0 ${
                                   copiedCategoryId === cat.id
                                     ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
                                     : 'border-rose-200 bg-rose-50/90 text-[#b91c1c] hover:bg-[#eb1c24] hover:text-white hover:border-[#eb1c24]'
@@ -2841,7 +2841,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                             {cat.subtitle && (
                               <p className="text-xs text-[#6B4C4F] mt-1 font-medium">{cat.subtitle}</p>
                             )}
-                            <p className="text-[11px] text-[#b91c1c] mt-1 font-bold">
+                            <p className="text-[12px] text-[#b91c1c] mt-1 font-bold">
                               কার্ড ব্যাচ টাইটেল: {resolveCategoryCardBatchTitle(cat, selectorIconLabels)}
                             </p>
                           </div>
@@ -3026,7 +3026,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                         required
                         className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200/90 text-xs sm:text-sm text-[#2A0F12] bg-white/90 focus:bg-white focus:border-[#eb1c24] outline-none shadow-2xs font-medium"
                       />
-                      <p className="text-[11px] text-[#6B4C4F] mt-1">
+                      <p className="text-[12px] text-[#6B4C4F] mt-1">
                         অ্যাডমিন পোর্টালের সাইডবার, হেডার ও ফুটারে এই নামটি প্রদর্শিত হবে।
                       </p>
                     </div>
@@ -3050,7 +3050,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       placeholder="+880 1625171822"
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200/90 text-xs text-[#2A0F12] bg-white/90 focus:bg-white focus:border-[#eb1c24] outline-none shadow-2xs font-mono"
                     />
-                    <p className="text-[11px] text-[#6B4C4F] mt-1">
+                    <p className="text-[12px] text-[#6B4C4F] mt-1">
                       সাপোর্ট বার এবং ফ্লোটিং কল আইকনে ক্লিক করলে শিক্ষার্থী সরাসরি এই নম্বরে কল করতে পারবে।
                     </p>
                   </div>
@@ -3094,7 +3094,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       placeholder="https://m.me/10minuteschool"
                       className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200/90 text-xs text-[#2A0F12] bg-white/90 focus:bg-white focus:border-[#eb1c24] outline-none shadow-2xs font-mono"
                     />
-                    <p className="text-[11px] text-[#6B4C4F] mt-1">
+                    <p className="text-[12px] text-[#6B4C4F] mt-1">
                       ফ্লোটিং মেসেঞ্জার ও সাপোর্ট বারের মেসেঞ্জার আইকনে ক্লিক করলে শিক্ষার্থী সরাসরি আপনার ফেসবুক পেজের ইনবক্সে চলে যাবে।
                     </p>
                   </div>
@@ -3104,7 +3104,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       <h4 className="text-xs font-extrabold text-[#2A0F12]">
                         ফুটার সোশ্যাল মিডিয়া লিংক (Social Media Links)
                       </h4>
-                      <p className="text-[11px] text-[#6B4C4F] mt-0.5">
+                      <p className="text-[12px] text-[#6B4C4F] mt-0.5">
                         ওয়েবসাইটের ফুটারের সোশ্যাল মিডিয়া আইকনগুলোর লিংক এখান থেকে নিয়ন্ত্রণ করুন। ফুটারের WhatsApp আইকন উপরের{' '}
                         <span className="font-semibold text-[#2A0F12]">হোয়াটসঅ্যাপ ডিরেক্ট চ্যাট লিংক</span>{' '}
                         থেকে স্বয়ংক্রিয়ভাবে লিংক নেয়।
@@ -3161,7 +3161,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       <span className="text-xs font-bold text-[#2A0F12] block">
                         হোমপেজ অফার কাউন্টডাউন টাইমার
                       </span>
-                      <span className="text-[11px] text-[#6B4C4F]">
+                      <span className="text-[12px] text-[#6B4C4F]">
                         টাইমার সক্রিয় রাখলে হোমপেজের শীর্ষে লাল ব্যানারে টাইমার দেখাবে।
                       </span>
                     </div>
@@ -3178,7 +3178,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   </div>
 
                   <div>
-                    <label className="block text-[11px] font-bold text-[#2A0F12] mb-1">
+                    <label className="block text-[12px] font-bold text-[#2A0F12] mb-1">
                       কাউন্টডাউন টেক্সট লেবেল
                     </label>
                     <input
@@ -3227,7 +3227,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       <h3 className="text-sm font-black text-[#2A0F12]">
                         মেইন ওয়েবসাইট আইকন পজিশন ও নাম (Icon Sort)
                       </h3>
-                      <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-rose-100/80 text-[#b91c1c] tabular-nums">
+                      <span className="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-rose-100/80 text-[#b91c1c] tabular-nums">
                         {toBengaliNumber(selectorIconOrder.length)}টি আইকন
                       </span>
                     </div>
@@ -3470,7 +3470,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 placeholder="hsc-28-science"
                 className="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs font-mono text-[#2A0F12] bg-white focus:border-[#eb1c24] outline-none shadow-2xs"
               />
-              <p className="mt-1 text-[11px] text-[#6B4C4F]">
+              <p className="mt-1 text-[12px] text-[#6B4C4F]">
                 ক্যাটাগরির নাম পরিবর্তন করলে URL স্লাগ স্বয়ংক্রিয়ভাবে আপডেট হবে। পাবলিক লিংক:{' '}
                 <span className="font-mono text-[#2A0F12] font-semibold">
                   /{catSlug || 'hsc-28-science'}
@@ -3496,7 +3496,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <label className="block text-xs font-bold text-[#2A0F12]">
                   আইকন কার্ড ব্যাচ টাইটেল (Icon Card Title)
                 </label>
-                <span className="text-[10px] font-bold text-[#6B4C4F] tabular-nums">
+                <span className="text-[11px] font-bold text-[#6B4C4F] tabular-nums">
                   {toBengaliNumber(Array.from(catCardTitle.trim()).length)} /{' '}
                   {toBengaliNumber(CATEGORY_CARD_TITLE_MAX_LENGTH)}
                 </span>
@@ -3518,7 +3518,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 )}
                 className="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs text-[#2A0F12] bg-white focus:border-[#eb1c24] outline-none shadow-2xs font-bold"
               />
-              <p className="text-[10px] text-[#6B4C4F] mt-1 leading-relaxed">
+              <p className="text-[11px] text-[#6B4C4F] mt-1 leading-relaxed">
                 ক্লাস ৬–১২ ও বিভাগীয় পেজের আইকন কার্ডের নিচে এই টাইটেলটি প্রদর্শিত হবে (যেমন: বার্ষিক অনলাইন ব্যাচ, SSC ২০২৯ ব্যাচ)। খালি রাখলে হোম পেজ আইকনের সাব-নাম বা স্বয়ংক্রিয় ব্যাচ টাইটেল দেখাবে।
               </p>
             </div>
@@ -3530,7 +3530,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                     প্রদর্শন ক্রম (Order) <span className="text-red-500">*</span>
                   </label>
                   {!editingCategory && !catOrderManuallyEdited && (
-                    <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 rounded-md">
+                    <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 rounded-md">
                       {loadingNextCategoryOrder ? 'যাচাই হচ্ছে...' : 'স্বয়ংক্রিয়'}
                     </span>
                   )}
@@ -3555,23 +3555,23 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   }`}
                 />
                 {liveOrderValidation && !liveOrderValidation.valid ? (
-                  <p className="text-[10px] font-bold text-red-600 mt-1 leading-snug">
+                  <p className="text-[11px] font-bold text-red-600 mt-1 leading-snug">
                     {liveOrderValidation.error}
                   </p>
                 ) : !editingCategory && !catOrderManuallyEdited ? (
-                  <p className="text-[10px] text-[#6B4C4F] mt-1">
+                  <p className="text-[11px] text-[#6B4C4F] mt-1">
                     সর্বশেষ ক্রমের পর স্বয়ংক্রিয়ভাবে নির্ধারিত: {toBengaliNumber(Number(catDisplayOrderInput) || nextAvailableCategoryOrder)}
                   </p>
                 ) : (
                   <div className="flex items-center justify-between gap-2 mt-1">
-                    <p className="text-[10px] text-[#6B4C4F]">
+                    <p className="text-[11px] text-[#6B4C4F]">
                       পরবর্তী খালি ক্রম: {toBengaliNumber(nextAvailableCategoryOrder)}
                     </p>
                     {!editingCategory && (
                       <button
                         type="button"
                         onClick={() => void openCreateCategoryModal()}
-                        className="text-[10px] font-bold text-[#b91c1c] hover:underline cursor-pointer"
+                        className="text-[11px] font-bold text-[#b91c1c] hover:underline cursor-pointer"
                       >
                         স্বয়ংক্রিয় ক্রম দিন
                       </button>
@@ -3618,7 +3618,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   </option>
                 ))}
               </select>
-              <p className="text-[10px] text-[#6B4C4F] mt-1">
+              <p className="text-[11px] text-[#6B4C4F] mt-1">
                 নির্বাচিত Navbar বাটনের ড্রপডাউনে এই ক্যাটাগরিটি প্রদর্শিত হবে।
               </p>
             </div>
@@ -3628,7 +3628,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 <label className="block text-xs font-bold text-[#2A0F12]">
                   ক্যাটাগরি আইকন (Mobile & Navbar Icon)
                 </label>
-                <span className="text-[10px] font-bold text-[#6B4C4F]">
+                <span className="text-[11px] font-bold text-[#6B4C4F]">
                   {CATEGORY_ICON_OPTIONS.find((o) => o.value === catIconKey)?.label || 'স্বয়ংক্রিয়'}
                 </span>
               </div>
@@ -3647,7 +3647,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                       type="button"
                       onClick={() => setCatIconKey(opt.value)}
                       title={opt.label}
-                      className={`flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl border text-[9.5px] font-bold transition cursor-pointer ${
+                      className={`flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl border text-[10.5px] font-bold transition cursor-pointer ${
                         isSelected
                           ? 'bg-gradient-to-br from-[#ff5252] to-[#b91c1c] text-white border-[#b91c1c] shadow-sm scale-[1.03]'
                           : 'bg-white text-[#2A0F12] border-slate-200 hover:border-rose-300 hover:bg-rose-50/60'
@@ -3661,7 +3661,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                   );
                 })}
               </div>
-              <p className="text-[10px] text-[#6B4C4F] mt-1">
+              <p className="text-[11px] text-[#6B4C4F] mt-1">
                 এখান থেকে আইকন পরিবর্তন করলে Mobile ও Desktop Navbar-এ স্বয়ংক্রিয়ভাবে আপডেট হবে।
               </p>
             </div>

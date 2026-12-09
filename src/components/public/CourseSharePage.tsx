@@ -281,7 +281,7 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
                 </div>
               ) : (
                 <div className="relative z-10 text-center space-y-2 px-3">
-                  <span className="inline-block bg-black/90 border border-white/20 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">
+                  <span className="inline-block bg-black/90 border border-white/20 text-white text-[11px] font-black px-2.5 py-0.5 rounded-full uppercase">
                     {course.headerTitle || '10MS'}
                   </span>
                   <div
@@ -294,7 +294,7 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
 
               {computedDiscountPercent > 0 && (
                 <div className="absolute top-2.5 left-2.5 z-20">
-                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white text-[11px] font-black shadow-md tabular-nums">
+                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white text-[12px] font-black shadow-md tabular-nums">
                     {toBengaliNumber(computedDiscountPercent)}% ছাড়
                   </span>
                 </div>
@@ -302,7 +302,7 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
 
               {isClosed && (
                 <div className="absolute top-2.5 right-2.5 z-20">
-                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[11px] font-black shadow-md">
+                  <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[12px] font-black shadow-md">
                     ভর্তি বন্ধ
                   </span>
                 </div>
@@ -310,7 +310,7 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
             </div>
 
             {/* Trust note under banner */}
-            <div className="hidden lg:flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-white/80 border border-rose-100 text-[11px] font-semibold text-[#6B4C4F]">
+            <div className="hidden lg:flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-white/80 border border-rose-100 text-[12px] font-semibold text-[#6B4C4F]">
               <span className="inline-flex items-center gap-1.5 text-emerald-700 font-bold">
                 <ShieldCheck className="w-4 h-4 shrink-0" />
                 <span>অফিশিয়াল ডিসকাউন্টেড এনরোলমেন্ট</span>
@@ -326,18 +326,18 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate(buildReadableCategoryPath(course.categorySlug))}
-                className="inline-flex items-center px-3 py-1 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c] hover:bg-rose-100 text-[11px] font-bold transition cursor-pointer"
+                className="inline-flex items-center px-3 py-1 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c] hover:bg-rose-100 text-[12px] font-bold transition cursor-pointer"
               >
                 {categoryLabel}
               </button>
               {course.shortBadge && (
-                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#2A0F12] text-white text-[11px] font-bold">
+                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#2A0F12] text-white text-[12px] font-bold">
                   <Sparkles className="w-3 h-3 text-amber-400 shrink-0" />
                   <span>{course.shortBadge}</span>
                 </span>
               )}
               {course.isPopular && (
-                <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-extrabold">
+                <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[12px] font-extrabold">
                   ★ জনপ্রিয় কোর্স
                 </span>
               )}
@@ -380,7 +380,7 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
             {/* Pricing Highlight Box */}
             <div className="rounded-2xl bg-gradient-to-br from-emerald-50/95 via-white to-rose-50/70 border border-emerald-200/80 p-4 flex flex-wrap items-center justify-between gap-3 tabular-nums shadow-2xs">
               <div>
-                <div className="text-[11px] font-bold text-[#6B4C4F]">
+                <div className="text-[12px] font-bold text-[#6B4C4F]">
                   কোর্স ফি (ডিসকাউন্টেড অফার মূল্য)
                 </div>
                 <div className="flex items-baseline gap-2.5 mt-0.5">
@@ -460,7 +460,7 @@ export const CourseSharePage: React.FC<CourseSharePageProps> = ({
             {activeFeatures.map((feat, idx) => (
               <li
                 key={`${feat.id}-${idx}`}
-                className="flex items-start gap-2.5 rounded-2xl bg-white/90 border border-rose-100/90 px-3.5 py-2.5 text-xs sm:text-[13px] text-[#2A0F12] font-medium leading-snug shadow-2xs"
+                className="flex items-start gap-2.5 rounded-2xl bg-white/90 border border-rose-100/90 px-3.5 py-2.5 text-xs sm:text-[14px] text-[#2A0F12] font-medium leading-snug shadow-2xs"
               >
                 <span className="mt-0.5 w-5 h-5 rounded-full bg-rose-50 border border-rose-200/80 text-[#d92d2d] flex items-center justify-center shrink-0">
                   <CourseFeatureIcon icon={feat.icon} className="w-3 h-3" />

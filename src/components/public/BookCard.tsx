@@ -112,7 +112,7 @@ export const BookCard: React.FC<BookCardProps> = ({
             }`}
           >
             <BookOpen className="w-5 h-5 sm:w-6 sm:h-6 opacity-90 mb-1.5 shrink-0" />
-            <span className="text-[9.5px] sm:text-[10px] font-extrabold leading-tight line-clamp-3">
+            <span className="text-[10.5px] sm:text-[11px] font-extrabold leading-tight line-clamp-3">
               {book.title}
             </span>
           </div>
@@ -128,8 +128,8 @@ export const BookCard: React.FC<BookCardProps> = ({
             <span
               className={`inline-flex items-center rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white font-black tracking-tight shadow-[0_4px_12px_-2px_rgba(249,115,22,0.55)] border border-orange-300/40 tabular-nums ${
                 compactMobile
-                  ? 'px-2 sm:px-2.5 py-0.5 text-[9.5px] sm:text-[11px]'
-                  : 'px-2.5 py-0.5 text-[10px] sm:text-[11px]'
+                  ? 'px-2 sm:px-2.5 py-0.5 text-[10.5px] sm:text-[12px]'
+                  : 'px-2.5 py-0.5 text-[11px] sm:text-[12px]'
               }`}
             >
               {toBengaliNumber(computedDiscountPercent)}% ছাড়
@@ -144,7 +144,7 @@ export const BookCard: React.FC<BookCardProps> = ({
           }`}
         >
           {showAdminStatusBadge && isInactive ? (
-            <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#2A0F12]/85 backdrop-blur-md text-white text-[10px] sm:text-[11px] font-black tracking-tight shadow-md border border-white/20">
+            <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#2A0F12]/85 backdrop-blur-md text-white text-[11px] sm:text-[12px] font-black tracking-tight shadow-md border border-white/20">
               Inactive
             </span>
           ) : onSelect ? (
@@ -178,8 +178,8 @@ export const BookCard: React.FC<BookCardProps> = ({
             <div
               className={`flex items-center gap-1 sm:gap-1.5 leading-tight truncate ${
                 compactMobile
-                  ? 'text-[10px] sm:text-[11.5px] mb-0.5 sm:mb-1'
-                  : 'text-[11.5px] mb-1'
+                  ? 'text-[11px] sm:text-[12.5px] mb-0.5 sm:mb-1'
+                  : 'text-[12.5px] mb-1'
               }`}
             >
               {resolvedCategoryLabel && (
@@ -201,7 +201,7 @@ export const BookCard: React.FC<BookCardProps> = ({
             <h4
               onClick={onSelect ? handleOpenDetails : undefined}
               className={`font-bold text-[#2A0F12] leading-snug line-clamp-2 hover:text-[#E22B2B] transition-colors ${
-                compactMobile ? 'text-[12.5px] sm:text-[15px]' : 'text-sm sm:text-[15px]'
+                compactMobile ? 'text-[13.5px] sm:text-[16px]' : 'text-sm sm:text-[16px]'
               } ${onSelect ? 'cursor-pointer' : ''}`}
               title={book.title}
             >
@@ -211,7 +211,7 @@ export const BookCard: React.FC<BookCardProps> = ({
             <h3
               onClick={onSelect ? handleOpenDetails : undefined}
               className={`font-bold text-[#2A0F12] leading-snug line-clamp-2 hover:text-[#E22B2B] transition-colors ${
-                compactMobile ? 'text-[12.5px] sm:text-[15px]' : 'text-sm sm:text-[15px]'
+                compactMobile ? 'text-[13.5px] sm:text-[16px]' : 'text-sm sm:text-[16px]'
               } ${onSelect ? 'cursor-pointer' : ''}`}
               title={book.title}
             >
@@ -223,7 +223,7 @@ export const BookCard: React.FC<BookCardProps> = ({
           {resolvedAuthor ? (
             <p
               className={`font-medium text-[#6B4C4F] truncate ${
-                compactMobile ? 'text-[10.5px] sm:text-xs mt-0.5' : 'text-xs mt-1'
+                compactMobile ? 'text-[11.5px] sm:text-xs mt-0.5' : 'text-xs mt-1'
               }`}
               title={resolvedAuthor}
             >
@@ -250,11 +250,11 @@ export const BookCard: React.FC<BookCardProps> = ({
                     className={`font-black text-[#007a3d] tracking-tight whitespace-nowrap ${
                       compactMobile
                         ? hasFiveDigitPrice
-                          ? 'text-[15px] sm:text-[17px] xl:text-[18px]'
-                          : 'text-base sm:text-[19px] xl:text-[20px]'
+                          ? 'text-[16px] sm:text-[18px] xl:text-[19px]'
+                          : 'text-base sm:text-[20px] xl:text-[21px]'
                         : hasFiveDigitPrice
-                          ? 'text-[17px] sm:text-[17px] xl:text-[18px]'
-                          : 'text-lg sm:text-[19px] xl:text-[20px]'
+                          ? 'text-[18px] sm:text-[18px] xl:text-[19px]'
+                          : 'text-lg sm:text-[20px] xl:text-[21px]'
                     }`}
                   >
                     ৳{toBengaliNumber(book.price)}
@@ -264,10 +264,10 @@ export const BookCard: React.FC<BookCardProps> = ({
                       className={`text-[#4A2D30] bn-digits-fix line-through decoration-[#4A2D30]/90 decoration-[1.75px] font-bold whitespace-nowrap ${
                         compactMobile
                           ? hasFiveDigitPrice
-                            ? 'text-xs sm:text-[13px] xl:text-[13.5px]'
+                            ? 'text-xs sm:text-[14px] xl:text-[14.5px]'
                             : 'text-xs sm:text-sm'
                           : hasFiveDigitPrice
-                            ? 'text-[13px] sm:text-[13.5px] xl:text-sm'
+                            ? 'text-[14px] sm:text-[14.5px] xl:text-sm'
                             : 'text-sm'
                       }`}
                     >
@@ -280,8 +280,8 @@ export const BookCard: React.FC<BookCardProps> = ({
                   <span
                     className={`ml-auto border border-emerald-500/80 text-[#007a3d] bg-emerald-50/90 font-bold rounded-full whitespace-nowrap shadow-2xs shrink-0 ${
                       compactMobile
-                        ? 'text-[9.5px] sm:text-[11px] px-1.5 sm:px-2 py-0.5'
-                        : 'text-[10.5px] sm:text-[11px] px-2 py-0.5'
+                        ? 'text-[10.5px] sm:text-[12px] px-1.5 sm:px-2 py-0.5'
+                        : 'text-[11.5px] sm:text-[12px] px-2 py-0.5'
                     }`}
                   >
                     ৳{toBengaliNumber(savingsAmount)} ছাড়
@@ -298,7 +298,7 @@ export const BookCard: React.FC<BookCardProps> = ({
               disabled
               className={`w-full bg-slate-100 text-slate-500 border border-slate-200/90 font-bold flex items-center justify-center gap-1.5 cursor-not-allowed select-none shadow-2xs whitespace-nowrap ${
                 compactMobile
-                  ? 'text-[11px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
+                  ? 'text-[12px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
                   : 'text-xs sm:text-sm py-2.5 px-4 rounded-xl'
               }`}
             >
@@ -316,7 +316,7 @@ export const BookCard: React.FC<BookCardProps> = ({
               }}
               className={`group/btn relative overflow-hidden w-full bg-gradient-to-r from-[#ff5252] via-[#e22b2b] to-[#b91c1c] hover:from-[#eb2026] hover:to-[#991b1b] text-white font-bold flex items-center justify-center gap-1.5 sm:gap-2 shadow-[0_8px_20px_-8px_rgba(226,43,43,0.65),inset_0_1px_0_rgba(255,255,255,0.35)] hover:shadow-[0_12px_24px_-8px_rgba(185,28,28,0.75)] active:scale-[0.98] transition-all duration-300 cursor-pointer whitespace-nowrap ${
                 compactMobile
-                  ? 'text-[11px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
+                  ? 'text-[12px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
                   : 'text-xs sm:text-sm py-2.5 px-4 rounded-xl'
               }`}
             >
@@ -333,7 +333,7 @@ export const BookCard: React.FC<BookCardProps> = ({
               }}
               className={`group/btn w-full bg-white/90 hover:bg-rose-50/90 text-[#B91C1C] border border-rose-200/90 hover:border-[#E22B2B]/55 font-bold flex items-center justify-center gap-1.5 sm:gap-2 transition-all duration-200 cursor-pointer shadow-2xs whitespace-nowrap ${
                 compactMobile
-                  ? 'text-[11px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
+                  ? 'text-[12px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
                   : 'text-xs sm:text-sm py-2.5 px-4 rounded-xl'
               }`}
             >
@@ -346,7 +346,7 @@ export const BookCard: React.FC<BookCardProps> = ({
               disabled
               className={`w-full bg-slate-100 text-slate-500 border border-slate-200/90 font-bold flex items-center justify-center gap-1.5 cursor-not-allowed select-none shadow-2xs whitespace-nowrap ${
                 compactMobile
-                  ? 'text-[11px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
+                  ? 'text-[12px] sm:text-sm py-2 sm:py-2.5 px-2.5 sm:px-4 rounded-lg sm:rounded-xl'
                   : 'text-xs sm:text-sm py-2.5 px-4 rounded-xl'
               }`}
             >

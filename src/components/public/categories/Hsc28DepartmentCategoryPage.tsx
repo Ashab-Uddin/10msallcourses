@@ -123,12 +123,12 @@ export const Hsc28DepartmentCategoryPage: React.FC<Hsc28DepartmentCategoryPagePr
           />
 
           <div className="relative z-10 min-w-0 max-w-3xl mx-auto flex flex-col items-center">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-inset text-[#B91C1C] text-[11px] sm:text-xs font-bold mb-3 shadow-xs">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-inset text-[#B91C1C] text-[12px] sm:text-xs font-bold mb-3 shadow-xs">
               <Sparkles className="w-3.5 h-3.5 text-[#E22B2B] shrink-0" aria-hidden="true" />
               <span>{pageBadge}</span>
             </div>
 
-            <h1 className="text-2xl sm:text-4xl md:text-[42px] font-black text-[#2A0F12] tracking-tight leading-tight text-center mb-2">
+            <h1 className="text-2xl sm:text-4xl md:text-[43px] font-black text-[#2A0F12] tracking-tight leading-tight text-center mb-2">
               {titleLead}
               {titleRest ? (
                 <>

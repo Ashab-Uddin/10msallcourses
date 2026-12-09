@@ -144,7 +144,7 @@ const SortableSectionCard: React.FC<SortableSectionCardProps> = ({
                 {sectionLabel}
               </span>
             </div>
-            <div className="text-[11px] text-[#6B4C4F]">
+            <div className="text-[12px] text-[#6B4C4F]">
               {section.id === 'academic_program'
                 ? 'ক্লাস ও ব্যাচ আইকন নেভিগেশন গ্রিড সেকশন'
                 : 'শ্রেণিভিত্তিক অনলাইন ব্যাচ ও লাইভ কোর্স সেকশন'}
@@ -153,7 +153,7 @@ const SortableSectionCard: React.FC<SortableSectionCardProps> = ({
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5 shrink-0">
-          <label className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#6B4C4F]">
+          <label className="inline-flex items-center gap-1.5 text-[12px] font-bold text-[#6B4C4F]">
             <span>ক্রম:</span>
             <select
               value={index + 1}
@@ -316,7 +316,7 @@ const SortableClassIconRow: React.FC<SortableClassIconRowProps> = ({
         </button>
 
         <div className="flex flex-col items-center justify-center w-11 h-11 rounded-xl bg-rose-50 border border-rose-200/80 text-[#b91c1c] shrink-0 tabular-nums">
-          <span className="text-[9px] font-bold uppercase leading-none">Pos</span>
+          <span className="text-[10px] font-bold uppercase leading-none">Pos</span>
           <span className="text-sm font-black leading-tight">
             {toBengaliNumber(index + 1)}
           </span>
@@ -333,16 +333,16 @@ const SortableClassIconRow: React.FC<SortableClassIconRowProps> = ({
             <span className="text-xs sm:text-sm font-black text-[#2A0F12] truncate">
               {item.title}
             </span>
-            <span className="text-[10.5px] font-extrabold text-[#b91c1c] bg-rose-50 border border-rose-200/80 px-2 py-0.5 rounded-md">
+            <span className="text-[11.5px] font-extrabold text-[#b91c1c] bg-rose-50 border border-rose-200/80 px-2 py-0.5 rounded-md">
               {item.tag}
             </span>
           </div>
-          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[11px] text-[#6B4C4F]">
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[12px] text-[#6B4C4F]">
             <span className="truncate">{item.subLabel}</span>
             <span aria-hidden="true" className="text-rose-300">
               ·
             </span>
-            <span className="font-mono text-[10px] text-slate-500 truncate">
+            <span className="font-mono text-[11px] text-slate-500 truncate">
               Link:{' '}
               {(ONLINE_BATCH_ICON_ROUTE_HINTS as Record<string, string>)[item.id] ||
                 '/online-batch'}
@@ -353,7 +353,7 @@ const SortableClassIconRow: React.FC<SortableClassIconRowProps> = ({
 
       {/* Right: Direct Position Selector + Up/Down + Visibility + Edit Button */}
       <div className="flex flex-wrap items-center justify-end gap-2 shrink-0">
-        <label className="inline-flex items-center gap-1.5 text-[11px] font-bold text-[#6B4C4F]">
+        <label className="inline-flex items-center gap-1.5 text-[12px] font-bold text-[#6B4C4F]">
           <span>পজিশন:</span>
           <select
             value={index + 1}
@@ -716,7 +716,7 @@ export const OnlineBatchPageConfigEditor: React.FC<OnlineBatchPageConfigEditorPr
                 </p>
               </div>
               {isDirty && (
-                <span className="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg">
+                <span className="text-[12px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg">
                   অসংরক্ষিত পরিবর্তন রয়েছে
                 </span>
               )}
@@ -833,7 +833,7 @@ export const OnlineBatchPageConfigEditor: React.FC<OnlineBatchPageConfigEditorPr
               </p>
             </div>
             {isDirty && (
-              <span className="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg self-start sm:self-auto shrink-0">
+              <span className="text-[12px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg self-start sm:self-auto shrink-0">
                 অসংরক্ষিত পরিবর্তন রয়েছে
               </span>
             )}
@@ -1000,7 +1000,7 @@ export const OnlineBatchPageConfigEditor: React.FC<OnlineBatchPageConfigEditorPr
                       }`}
                     >
                       <OptIcon className="w-4 h-4 shrink-0" />
-                      <span className="text-[10px] font-bold leading-tight truncate w-full">
+                      <span className="text-[11px] font-bold leading-tight truncate w-full">
                         {opt.label}
                       </span>
                     </button>

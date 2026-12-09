@@ -684,7 +684,7 @@ export const BookStoreAdminManager: React.FC<BookStoreAdminManagerProps> = ({
                       </div>
 
                       <div className="min-w-0 space-y-1">
-                        <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                        <div className="flex flex-wrap items-center gap-1.5 text-[12px] font-bold">
                           <span className="text-[#B91C1C]">
                             {categoryNameBySlug.get(book.categorySlug) || book.categorySlug}
                           </span>
@@ -710,7 +710,7 @@ export const BookStoreAdminManager: React.FC<BookStoreAdminManagerProps> = ({
                         </div>
 
                         {book.author?.trim() ? (
-                          <div className="text-[11px] font-medium text-[#6B4C4F] truncate">
+                          <div className="text-[12px] font-medium text-[#6B4C4F] truncate">
                             লেখক: {book.author.trim()}
                           </div>
                         ) : null}
@@ -724,7 +724,7 @@ export const BookStoreAdminManager: React.FC<BookStoreAdminManagerProps> = ({
                               ৳{toBengaliNumber(book.originalPrice)}
                             </span>
                           )}
-                          <span className="inline-flex items-center gap-1 text-[11px] font-semibold">
+                          <span className="inline-flex items-center gap-1 text-[12px] font-semibold">
                             <Link2
                               className={`w-3 h-3 shrink-0 ${
                                 book.affiliateUrl ? 'text-emerald-600' : 'text-amber-600'
@@ -744,7 +744,7 @@ export const BookStoreAdminManager: React.FC<BookStoreAdminManagerProps> = ({
                               <span className="text-amber-700">লিংক যুক্ত নেই</span>
                             )}
                           </span>
-                          <span className="inline-flex items-center gap-1 text-[11px] text-[#6B4C4F] font-semibold">
+                          <span className="inline-flex items-center gap-1 text-[12px] text-[#6B4C4F] font-semibold">
                             <MousePointerClick className="w-3 h-3 text-[#B91C1C]" />
                             <span>{toBengaliNumber(book.clickCount || 0)} ক্লিক</span>
                           </span>
@@ -1007,11 +1007,11 @@ export const BookStoreAdminManager: React.FC<BookStoreAdminManagerProps> = ({
                           }`}
                         />
                         <span className="text-sm font-black text-[#2A0F12]">{cat.name}</span>
-                        <span className="text-[10px] font-mono text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">
+                        <span className="text-[11px] font-mono text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">
                           {cat.slug}
                         </span>
                         <span
-                          className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                          className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${
                             cat.status === 'active'
                               ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
                               : 'bg-slate-100 text-slate-600 border border-slate-200'

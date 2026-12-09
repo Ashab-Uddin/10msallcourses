@@ -552,7 +552,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
       <div className="glass-strong rounded-3xl p-5 sm:p-6 space-y-4">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-[#b91c1c] bg-rose-50 border border-rose-200/80 px-2.5 py-0.5 rounded-full">
+            <div className="inline-flex items-center gap-1.5 text-[12px] font-extrabold text-[#b91c1c] bg-rose-50 border border-rose-200/80 px-2.5 py-0.5 rounded-full">
               <ListOrdered className="w-3.5 h-3.5" />
               <span>Icon Sort & Dynamic Labels · মোট {toBengaliNumber(orderedIcons.length)}টি আইকন</span>
             </div>
@@ -622,7 +622,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                 <Sparkles className="w-3.5 h-3.5 text-amber-600" />
                 <span>সেভ করার পর মেইন ওয়েবসাইটে আইকনের নতুন প্রিভিউ:</span>
               </span>
-              <span className="text-[11px] font-bold text-amber-700">
+              <span className="text-[12px] font-bold text-amber-700">
                 কোনো ডুপ্লিকেট পজিশন বা খালি ফিল্ড নেই
               </span>
             </div>
@@ -635,21 +635,21 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                 return (
                   <div
                     key={`preview-${item.id}`}
-                    className={`flex items-start gap-2 px-2.5 py-2 rounded-xl border text-[11px] ${
+                    className={`flex items-start gap-2 px-2.5 py-2 rounded-xl border text-[12px] ${
                       changed
                         ? 'bg-white border-amber-400 text-[#b91c1c] shadow-2xs'
                         : 'bg-white/75 border-amber-200/70 text-[#2A0F12]'
                     }`}
                   >
-                    <span className="w-5 h-5 mt-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[10px] font-black flex items-center justify-center shrink-0 tabular-nums">
+                    <span className="w-5 h-5 mt-0.5 rounded-full bg-rose-100 text-[#b91c1c] text-[11px] font-black flex items-center justify-center shrink-0 tabular-nums">
                       {toBengaliNumber(idx + 1)}
                     </span>
                     <div className="min-w-0 flex-1">
-                      <div className="text-[9px] font-extrabold uppercase tracking-wide text-[#b91c1c]/80 truncate">
+                      <div className="text-[10px] font-extrabold uppercase tracking-wide text-[#b91c1c]/80 truncate">
                         {item.tag}
                       </div>
                       <div className="font-black truncate">{item.title}</div>
-                      <div className="text-[9.5px] font-semibold text-[#6B4C4F] truncate">
+                      <div className="text-[10.5px] font-semibold text-[#6B4C4F] truncate">
                         {item.subLabel}
                       </div>
                     </div>
@@ -670,7 +670,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
 
       {/* Icon Position + Badge, Title & Sub Name Editor Rows */}
       <div className="glass-strong rounded-3xl overflow-hidden">
-        <div className="hidden lg:grid grid-cols-[190px_1fr_210px] items-center gap-4 px-6 py-3.5 border-b border-rose-200/60 bg-rose-50/50 text-[11px] font-black text-[#6B4C4F] uppercase tracking-wider">
+        <div className="hidden lg:grid grid-cols-[190px_1fr_210px] items-center gap-4 px-6 py-3.5 border-b border-rose-200/60 bg-rose-50/50 text-[12px] font-black text-[#6B4C4F] uppercase tracking-wider">
           <div>ক্রম ও লাইভ আইকন প্রিভিউ</div>
           <div>ব্যাজ টেক্সট, মূল নাম ও সাব-নাম এডিট</div>
           <div className="text-right">পজিশন নম্বর ও স্থানান্তর</div>
@@ -735,12 +735,12 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       #{toBengaliNumber(currentPos)}
                     </span>
                     {willMove && (
-                      <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-[10px] font-black text-amber-900 tabular-nums">
+                      <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-[11px] font-black text-amber-900 tabular-nums">
                         → #{toBengaliNumber(previewPos)}
                       </span>
                     )}
                     {textChanged && (
-                      <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-blue-100 border border-blue-200 text-[10px] font-extrabold text-blue-800">
+                      <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-blue-100 border border-blue-200 text-[11px] font-extrabold text-blue-800">
                         টেক্সট এডিটেড
                       </span>
                     )}
@@ -752,7 +752,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       <div
                         className={`relative w-full h-[68px] ${item.topGradient} flex flex-col items-center justify-center pt-3 pb-3 overflow-hidden`}
                       >
-                        <span className="absolute top-1.5 left-1.5 text-[7.5px] font-black tracking-wider text-white/95 bg-black/20 border border-white/25 px-1.5 py-[1px] rounded-full truncate max-w-[92%]">
+                        <span className="absolute top-1.5 left-1.5 text-[8.5px] font-black tracking-wider text-white/95 bg-black/20 border border-white/25 px-1.5 py-[1px] rounded-full truncate max-w-[92%]">
                           {livePreviewTag}
                         </span>
                         <div
@@ -777,7 +777,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                           className={`w-full rounded-full border ${item.pillBorder} ${item.pillBg} px-1.5 py-0.5 text-center`}
                         >
                           <span
-                            className={`block font-black text-[10.5px] leading-tight truncate ${item.pillText}`}
+                            className={`block font-black text-[11.5px] leading-tight truncate ${item.pillText}`}
                           >
                             {livePreviewTitle}
                           </span>
@@ -785,7 +785,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       </div>
                     </div>
                     <span
-                      className={`mt-1 text-[10px] font-bold text-center leading-tight max-w-full truncate ${item.statusColor}`}
+                      className={`mt-1 text-[11px] font-bold text-center leading-tight max-w-full truncate ${item.statusColor}`}
                     >
                       {livePreviewSub}
                     </span>
@@ -797,11 +797,11 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2 min-w-0">
                       <span
-                        className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full border ${item.pillBorder} ${item.pillBg} ${item.pillText}`}
+                        className={`text-[11px] font-extrabold px-2 py-0.5 rounded-full border ${item.pillBorder} ${item.pillBg} ${item.pillText}`}
                       >
                         {livePreviewTag}
                       </span>
-                      <span className="font-mono text-[10.5px] text-slate-500 truncate">
+                      <span className="font-mono text-[11.5px] text-slate-500 truncate">
                         {item.path}
                       </span>
                     </div>
@@ -812,7 +812,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                           type="button"
                           onClick={() => handleRestoreSingleDefaultLabel(item.id)}
                           disabled={saving}
-                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg border border-slate-200 bg-white/90 hover:bg-rose-50 hover:border-rose-200 text-[10.5px] font-bold text-[#6B4C4F] hover:text-[#b91c1c] transition cursor-pointer disabled:opacity-45"
+                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg border border-slate-200 bg-white/90 hover:bg-rose-50 hover:border-rose-200 text-[11.5px] font-bold text-[#6B4C4F] hover:text-[#b91c1c] transition cursor-pointer disabled:opacity-45"
                           title="এই আইকনের ডিফল্ট ব্যাজ, নাম ও সাব-নাম ফিরিয়ে আনুন"
                         >
                           <RotateCcw className="w-3 h-3" />
@@ -826,7 +826,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                             type="button"
                             onClick={() => handleRevertSingleCard(item.id)}
                             disabled={saving}
-                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg border border-rose-200 bg-rose-50/90 hover:bg-rose-100 text-[10.5px] font-bold text-[#991b1b] transition cursor-pointer disabled:opacity-45"
+                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg border border-rose-200 bg-rose-50/90 hover:bg-rose-100 text-[11.5px] font-bold text-[#991b1b] transition cursor-pointer disabled:opacity-45"
                             title="এই কার্ডের পরিবর্তন বাতিল করুন"
                           >
                             <X className="w-3 h-3" />
@@ -837,7 +837,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                             type="button"
                             onClick={() => void handleSaveSingleCard(item.id)}
                             disabled={saving || hasFieldError || (willMove && !batchResolution.ok)}
-                            className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-gradient-to-r from-[#ff5252] to-[#b91c1c] hover:from-[#eb1c24] hover:to-[#991b1b] text-white text-[10.5px] font-bold shadow-2xs transition cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed"
+                            className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-gradient-to-r from-[#ff5252] to-[#b91c1c] hover:from-[#eb1c24] hover:to-[#991b1b] text-white text-[11.5px] font-bold shadow-2xs transition cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed"
                             title="শুধু এই কার্ডের পরিবর্তন সংরক্ষণ ও আপডেট করুন"
                           >
                             <Save className="w-3 h-3" />
@@ -854,13 +854,13 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       <div className="flex items-center justify-between gap-1 mb-1">
                         <label
                           htmlFor={`icon-tag-${item.id}`}
-                          className="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#2A0F12]"
+                          className="inline-flex items-center gap-1 text-[12px] font-extrabold text-[#2A0F12]"
                         >
                           <Tag className="w-3 h-3 text-[#b91c1c]" />
                           <span>ব্যাজ টেক্সট (Badge)</span>
                         </label>
                         <span
-                          className={`text-[10px] font-bold tabular-nums ${
+                          className={`text-[11px] font-bold tabular-nums ${
                             tagCharCount === 0 || tagCharCount > SELECTOR_ICON_TAG_MAX_LENGTH
                               ? 'text-red-600'
                               : 'text-[#6B4C4F]'
@@ -920,7 +920,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                         )}
                       </div>
                       {labelCheck.fieldErrors.tag && (
-                        <p className="mt-1 text-[10.5px] font-bold text-red-600">
+                        <p className="mt-1 text-[11.5px] font-bold text-red-600">
                           {labelCheck.fieldErrors.tag}
                         </p>
                       )}
@@ -931,13 +931,13 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       <div className="flex items-center justify-between gap-1 mb-1">
                         <label
                           htmlFor={`icon-title-${item.id}`}
-                          className="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#2A0F12]"
+                          className="inline-flex items-center gap-1 text-[12px] font-extrabold text-[#2A0F12]"
                         >
                           <Type className="w-3 h-3 text-[#b91c1c]" />
                           <span>আইকন নাম (Title)</span>
                         </label>
                         <span
-                          className={`text-[10px] font-bold tabular-nums ${
+                          className={`text-[11px] font-bold tabular-nums ${
                             titleCharCount === 0 ||
                             titleCharCount > SELECTOR_ICON_TITLE_MAX_LENGTH
                               ? 'text-red-600'
@@ -998,7 +998,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                         )}
                       </div>
                       {labelCheck.fieldErrors.title && (
-                        <p className="mt-1 text-[10.5px] font-bold text-red-600">
+                        <p className="mt-1 text-[11.5px] font-bold text-red-600">
                           {labelCheck.fieldErrors.title}
                         </p>
                       )}
@@ -1009,12 +1009,12 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       <div className="flex items-center justify-between gap-1 mb-1">
                         <label
                           htmlFor={`icon-sub-${item.id}`}
-                          className="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#2A0F12]"
+                          className="inline-flex items-center gap-1 text-[12px] font-extrabold text-[#2A0F12]"
                         >
                           <span>সাব নাম (Sub Name)</span>
                         </label>
                         <span
-                          className={`text-[10px] font-bold tabular-nums ${
+                          className={`text-[11px] font-bold tabular-nums ${
                             subLabelCharCount === 0 ||
                             subLabelCharCount > SELECTOR_ICON_SUBLABEL_MAX_LENGTH
                               ? 'text-red-600'
@@ -1075,7 +1075,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                         )}
                       </div>
                       {labelCheck.fieldErrors.subLabel && (
-                        <p className="mt-1 text-[10.5px] font-bold text-red-600">
+                        <p className="mt-1 text-[11.5px] font-bold text-red-600">
                           {labelCheck.fieldErrors.subLabel}
                         </p>
                       )}
@@ -1084,7 +1084,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
 
                   {/* Before vs After Comparison strip when edited */}
                   {textChanged && labelCheck.valid && (
-                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-amber-200 bg-amber-50/75 px-3 py-1.5 text-[11px]">
+                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-amber-200 bg-amber-50/75 px-3 py-1.5 text-[12px]">
                       <span className="text-[#6B4C4F]">
                         <strong className="text-[#2A0F12]">আগে:</strong> [{item.tag}] {item.title} ({item.subLabel})
                       </span>
@@ -1101,7 +1101,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                   <div className="flex items-center gap-2">
                     <label
                       htmlFor={`icon-pos-${item.id}`}
-                      className="text-[11px] font-bold text-[#6B4C4F] whitespace-nowrap"
+                      className="text-[12px] font-bold text-[#6B4C4F] whitespace-nowrap"
                     >
                       পজিশন:
                     </label>
@@ -1126,7 +1126,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       type="button"
                       onClick={() => handleStepMove(item.id, 'up')}
                       disabled={saving || previewPos <= 1}
-                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white/90 hover:border-rose-300 hover:bg-rose-50 text-[#2A0F12] hover:text-[#b91c1c] text-[11px] font-bold transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed"
+                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white/90 hover:border-rose-300 hover:bg-rose-50 text-[#2A0F12] hover:text-[#b91c1c] text-[12px] font-bold transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed"
                       title={`${livePreviewTitle} এক ধাপ আগে নিন`}
                     >
                       <ArrowUp className="w-3.5 h-3.5" />
@@ -1137,7 +1137,7 @@ export const IconSortManager: React.FC<IconSortManagerProps> = ({
                       type="button"
                       onClick={() => handleStepMove(item.id, 'down')}
                       disabled={saving || previewPos >= orderedIcons.length}
-                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white/90 hover:border-rose-300 hover:bg-rose-50 text-[#2A0F12] hover:text-[#b91c1c] text-[11px] font-bold transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed"
+                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 bg-white/90 hover:border-rose-300 hover:bg-rose-50 text-[#2A0F12] hover:text-[#b91c1c] text-[12px] font-bold transition cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed"
                       title={`${livePreviewTitle} এক ধাপ পরে নিন`}
                     >
                       <ArrowDown className="w-3.5 h-3.5" />

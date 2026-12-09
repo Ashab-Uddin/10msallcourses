@@ -79,7 +79,7 @@ export const JuniorClassFilterBar: React.FC<JuniorClassFilterBarProps> = ({
                 onClick={() => onSelectFilter(filter.id)}
                 aria-pressed={isActive}
                 title={filter.shortHint}
-                className={`h-[28px] sm:h-[30px] px-2 sm:px-2.5 py-0.5 rounded-full text-[10.5px] sm:text-[11px] font-bold leading-none transition-all duration-150 cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-1 border active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E22B2B]/40 ${
+                className={`h-[28px] sm:h-[30px] px-2 sm:px-2.5 py-0.5 rounded-full text-[11.5px] sm:text-[12px] font-bold leading-none transition-all duration-150 cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-1 border active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E22B2B]/40 ${
                   isActive
                     ? 'border-[#b91c1c] bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-[0_4px_12px_-3px_rgba(185,28,28,0.42)]'
                     : hasCourses
@@ -98,7 +98,7 @@ export const JuniorClassFilterBar: React.FC<JuniorClassFilterBarProps> = ({
                 />
                 <span className="leading-none">{filter.label}</span>
                 <span
-                  className={`inline-flex items-center justify-center min-w-[15px] h-[15px] px-1 rounded-full text-[9px] font-extrabold leading-none tabular-nums bn-digits-fix shrink-0 ${
+                  className={`inline-flex items-center justify-center min-w-[15px] h-[15px] px-1 rounded-full text-[10px] font-extrabold leading-none tabular-nums bn-digits-fix shrink-0 ${
                     isActive
                       ? 'bg-black/20 text-white'
                       : hasCourses

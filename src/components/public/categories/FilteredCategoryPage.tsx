@@ -102,17 +102,17 @@ export const FilteredCategoryPage: React.FC<FilteredCategoryPageProps> = ({
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-inset text-[#B91C1C] text-[11px] sm:text-xs font-bold">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-inset text-[#B91C1C] text-[12px] sm:text-xs font-bold">
                 <Sparkles className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                 <span>ক্যাটাগরি পেজ</span>
               </span>
-              <span className="inline-flex items-center px-3 py-1 rounded-full text-[11px] sm:text-xs font-bold bg-[#E22B2B] text-white tabular-nums bn-digits-fix shadow-2xs">
+              <span className="inline-flex items-center px-3 py-1 rounded-full text-[12px] sm:text-xs font-bold bg-[#E22B2B] text-white tabular-nums bn-digits-fix shadow-2xs">
                 {isFiltered
                   ? `${toBengaliNumber(filteredCourses.length)} / ${toBengaliNumber(scopedCourses.length)}টি কোর্স পাওয়া গেছে`
                   : `${toBengaliNumber(filteredCourses.length)}টি কোর্স পাওয়া গেছে`}
               </span>
               {activeFilterLabel && (
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-[#B91C1C] border border-rose-200/90">
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[12px] font-bold bg-rose-50 text-[#B91C1C] border border-rose-200/90">
                   {activeFilterLabel}
                 </span>
               )}

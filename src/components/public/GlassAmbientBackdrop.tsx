@@ -116,14 +116,14 @@ export const GlassAmbientBackdrop: React.FC = React.memo(() => {
             <Atom className="w-6 h-6 stroke-[1.6]" />
           </div>
         </div>
-        <span className="hidden md:inline-block text-[11px] font-extrabold tracking-wide text-[#B91C1C]/26 bg-white/30 border border-white/55 px-2.5 py-0.5 rounded-full -mt-5">
+        <span className="hidden md:inline-block text-[12px] font-extrabold tracking-wide text-[#B91C1C]/26 bg-white/30 border border-white/55 px-2.5 py-0.5 rounded-full -mt-5">
           F = ma
         </span>
       </div>
 
       {/* Top-Right Flank: Chemistry Flask + Molecular H2O Pill */}
       <div className="absolute top-[12%] right-[3%] sm:right-[5%] rotate-6 flex items-center gap-2">
-        <span className="hidden md:inline-block text-[11px] font-extrabold tracking-wide text-[#B91C1C]/26 bg-white/30 border border-white/55 px-2.5 py-0.5 rounded-full -mb-5">
+        <span className="hidden md:inline-block text-[12px] font-extrabold tracking-wide text-[#B91C1C]/26 bg-white/30 border border-white/55 px-2.5 py-0.5 rounded-full -mb-5">
           H₂O · O₂
         </span>
         <div className="w-12 h-12 sm:w-13 sm:h-13 rounded-2xl bg-white/34 border border-white/60 shadow-[0_8px_24px_-10px_rgba(185,28,28,0.16)] flex items-center justify-center text-[#B91C1C]/32">
@@ -137,7 +137,7 @@ export const GlassAmbientBackdrop: React.FC = React.memo(() => {
           <Magnet className="w-5 h-5 stroke-[1.6]" />
         </div>
         <Waves className="w-5 h-5 text-[#E22B2B]/22" />
-        <span className="hidden xl:inline-block text-[10.5px] font-bold tracking-wider text-[#B91C1C]/24 bg-white/25 border border-white/45 px-2 py-0.5 rounded-full">
+        <span className="hidden xl:inline-block text-[11.5px] font-bold tracking-wider text-[#B91C1C]/24 bg-white/25 border border-white/45 px-2 py-0.5 rounded-full">
           v = fλ
         </span>
       </div>
@@ -173,7 +173,7 @@ export const GlassAmbientBackdrop: React.FC = React.memo(() => {
           </div>
           <Zap className="w-4 h-4 text-[#E22B2B]/22" />
         </div>
-        <span className="hidden md:inline-block text-[11px] font-extrabold tracking-wider text-[#B91C1C]/24 bg-white/28 border border-white/45 px-2.5 py-0.5 rounded-full">
+        <span className="hidden md:inline-block text-[12px] font-extrabold tracking-wider text-[#B91C1C]/24 bg-white/28 border border-white/45 px-2.5 py-0.5 rounded-full">
           E = mc² · λ = h/p
         </span>
       </div>
@@ -187,7 +187,7 @@ export const GlassAmbientBackdrop: React.FC = React.memo(() => {
           </div>
         </div>
         <div className="hidden md:flex items-center gap-1.5">
-          <span className="text-[11px] font-extrabold tracking-wider text-[#B91C1C]/24 bg-white/28 border border-white/45 px-2.5 py-0.5 rounded-full">
+          <span className="text-[12px] font-extrabold tracking-wider text-[#B91C1C]/24 bg-white/28 border border-white/45 px-2.5 py-0.5 rounded-full">
             C₆H₆ · PV = nRT
           </span>
         </div>
@@ -219,13 +219,13 @@ export const GlassAmbientBackdrop: React.FC = React.memo(() => {
         <div className="w-11 h-11 rounded-2xl bg-white/30 border border-white/52 flex items-center justify-center text-[#B91C1C]/26">
           <GraduationCap className="w-6 h-6 stroke-[1.6]" />
         </div>
-        <span className="hidden md:inline-block text-[10.5px] font-extrabold tracking-wider text-[#B91C1C]/22 bg-white/25 border border-white/45 px-2.5 py-0.5 rounded-full">
+        <span className="hidden md:inline-block text-[11.5px] font-extrabold tracking-wider text-[#B91C1C]/22 bg-white/25 border border-white/45 px-2.5 py-0.5 rounded-full">
           ΔG = ΔH - TΔS
         </span>
       </div>
 
       <div className="absolute bottom-[11%] right-[4%] sm:right-[6%] -rotate-6 flex items-center gap-2">
-        <span className="hidden md:inline-block text-[10.5px] font-extrabold tracking-wider text-[#B91C1C]/22 bg-white/25 border border-white/45 px-2.5 py-0.5 rounded-full">
+        <span className="hidden md:inline-block text-[11.5px] font-extrabold tracking-wider text-[#B91C1C]/22 bg-white/25 border border-white/45 px-2.5 py-0.5 rounded-full">
           v = u + at
         </span>
         <div className="w-11 h-11 rounded-2xl bg-white/30 border border-white/52 flex items-center justify-center text-[#B91C1C]/26">

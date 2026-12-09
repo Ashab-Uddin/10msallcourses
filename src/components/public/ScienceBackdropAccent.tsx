@@ -73,10 +73,10 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
 
             <div className="hidden lg:flex flex-col items-start gap-1.5 relative">
               <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
                   ২৩.৫° N
                 </span>
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/28 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/28 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                   GDP · CPI
                 </span>
               </div>
@@ -87,7 +87,7 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
                 <div className="w-7 h-7 rounded-xl bg-white/55 border border-white/80 flex items-center justify-center text-[#E22B2B]/30">
                   <ScrollText className="w-3.5 h-3.5 stroke-[1.6]" />
                 </div>
-                <span className="text-[9.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[10.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                   ভূগোল
                 </span>
               </div>
@@ -106,15 +106,15 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
 
             <div className="hidden lg:flex flex-col items-end gap-1.5 relative">
               <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
                   পৌরনীতি
                 </span>
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
                   অর্থনীতি
                 </span>
               </div>
               <div className="flex items-center gap-1.5">
-                <span className="text-[9.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[10.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                   ইতিহাস
                 </span>
                 <div className="w-7 h-7 rounded-xl bg-white/50 border border-white/80 flex items-center justify-center text-[#E22B2B]/30 -rotate-6">
@@ -184,10 +184,10 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
 
             <div className="hidden lg:flex flex-col items-start gap-1.5 relative">
               <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
                   A = L + OE
                 </span>
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/28 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/28 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                   ROI
                 </span>
               </div>
@@ -198,7 +198,7 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
                 <div className="w-7 h-7 rounded-xl bg-white/55 border border-white/80 flex items-center justify-center text-[#E22B2B]/30">
                   <BarChart3 className="w-3.5 h-3.5 stroke-[1.6]" />
                 </div>
-                <span className="text-[9.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[10.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                   Dr · Cr
                 </span>
               </div>
@@ -217,15 +217,15 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
 
             <div className="hidden lg:flex flex-col items-end gap-1.5 relative">
               <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
                   NPV · IRR
                 </span>
-                <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
                   ৪P
                 </span>
               </div>
               <div className="flex items-center gap-1.5">
-                <span className="text-[9.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+                <span className="text-[10.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                   B/S
                 </span>
                 <div className="w-7 h-7 rounded-xl bg-white/50 border border-white/80 flex items-center justify-center text-[#E22B2B]/30 -rotate-6">
@@ -294,10 +294,10 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
 
           <div className="hidden lg:flex flex-col items-start gap-1.5 relative">
             <div className="flex items-center gap-1.5">
-              <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
                 E = mc²
               </span>
-              <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/28 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/28 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                 F = ma
               </span>
             </div>
@@ -308,7 +308,7 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
               <div className="w-7 h-7 rounded-xl bg-white/55 border border-white/80 flex items-center justify-center text-[#E22B2B]/30">
                 <Waves className="w-3.5 h-3.5 stroke-[1.6]" />
               </div>
-              <span className="text-[9.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+              <span className="text-[10.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                 λ = h/p
               </span>
             </div>
@@ -327,15 +327,15 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
 
           <div className="hidden lg:flex flex-col items-end gap-1.5 relative">
             <div className="flex items-center gap-1.5">
-              <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/34 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
                 H₂O
               </span>
-              <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
                 C₆H₆
               </span>
             </div>
             <div className="flex items-center gap-1.5">
-              <span className="text-[9.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+              <span className="text-[10.5px] font-bold tracking-wide text-[#6B4C4F]/42 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
                 {variant === 'physics-chemistry' ? 'PV = nRT' : 'ΔH = qₚ'}
               </span>
               <div className="w-7 h-7 rounded-xl bg-white/50 border border-white/80 flex items-center justify-center text-[#E22B2B]/30 -rotate-6">
@@ -392,10 +392,10 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
         />
 
         <div className="relative flex flex-col items-end gap-1.5">
-          <span className="text-[10px] font-extrabold tracking-wider text-[#B91C1C]/35 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+          <span className="text-[11px] font-extrabold tracking-wider text-[#B91C1C]/35 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
             E = mc²
           </span>
-          <span className="text-[10px] font-extrabold tracking-wider text-[#B91C1C]/30 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+          <span className="text-[11px] font-extrabold tracking-wider text-[#B91C1C]/30 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
             {variant === 'physics-chemistry' ? 'PV = nRT' : 'F = ma'}
           </span>
         </div>
@@ -433,10 +433,10 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
 
         <div className="relative flex flex-col items-end gap-2">
           <div className="flex items-center gap-1.5">
-            <span className="text-[10.5px] font-extrabold tracking-wide text-[#B91C1C]/35 bg-white/60 border border-white/85 px-2.5 py-0.5 rounded-full shadow-2xs">
+            <span className="text-[11.5px] font-extrabold tracking-wide text-[#B91C1C]/35 bg-white/60 border border-white/85 px-2.5 py-0.5 rounded-full shadow-2xs">
               E = mc²
             </span>
-            <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/80 px-2 py-0.5 rounded-full">
+            <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/30 bg-white/50 border border-white/80 px-2 py-0.5 rounded-full">
               F = ma
             </span>
           </div>
@@ -448,7 +448,7 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
             <div className="w-8 h-8 rounded-xl bg-white/55 border border-white/80 flex items-center justify-center text-[#E22B2B]/32">
               <Waves className="w-4 h-4 stroke-[1.6]" />
             </div>
-            <span className="text-[10px] font-bold tracking-wide text-[#6B4C4F]/45 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
+            <span className="text-[11px] font-bold tracking-wide text-[#6B4C4F]/45 bg-white/45 border border-white/75 px-2 py-0.5 rounded-full">
               λ = h/p
             </span>
           </div>
@@ -486,10 +486,10 @@ export const ScienceBackdropAccent: React.FC<ScienceBackdropAccentProps> = ({
             </div>
 
             <div className="flex items-center gap-1.5">
-              <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/35 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/35 bg-white/55 border border-white/80 px-2 py-0.5 rounded-full">
                 H₂O
               </span>
-              <span className="text-[10px] font-extrabold tracking-wide text-[#B91C1C]/32 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-extrabold tracking-wide text-[#B91C1C]/32 bg-white/50 border border-white/75 px-2 py-0.5 rounded-full">
                 C₆H₆
               </span>
             </div>

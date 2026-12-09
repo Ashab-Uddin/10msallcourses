@@ -124,7 +124,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
               </div>
 
               <span
-                className={`text-[8.5px] sm:text-[10px] leading-tight tracking-tight mt-1 truncate max-w-full text-center transition-colors ${
+                className={`text-[9.5px] sm:text-[11px] leading-tight tracking-tight mt-1 truncate max-w-full text-center transition-colors ${
                   isActive
                     ? 'text-[#eb1c24] font-extrabold'
                     : 'text-slate-600 group-hover:text-slate-900 font-bold'

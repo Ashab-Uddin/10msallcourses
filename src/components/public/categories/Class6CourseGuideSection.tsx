@@ -211,7 +211,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
           href={safeUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1 text-[11px] font-bold text-[#B91C1C] hover:text-[#E22B2B] hover:underline mt-1.5"
+          className="inline-flex items-center gap-1 text-[12px] font-bold text-[#B91C1C] hover:text-[#E22B2B] hover:underline mt-1.5"
         >
           <span>{label}</span>
           <ArrowUpRight className="w-3 h-3 shrink-0" />
@@ -226,7 +226,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
           e.preventDefault();
           handleClassNavigate(safeUrl);
         }}
-        className="inline-flex items-center gap-1 text-[11px] font-bold text-[#B91C1C] hover:text-[#E22B2B] hover:underline mt-1.5"
+        className="inline-flex items-center gap-1 text-[12px] font-bold text-[#B91C1C] hover:text-[#E22B2B] hover:underline mt-1.5"
       >
         <span>{label}</span>
         <ArrowUpRight className="w-3 h-3 shrink-0" />
@@ -262,7 +262,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
             </div>
             <h2
               id={`${classKey}-course-guide-heading`}
-              className="text-xl sm:text-2xl lg:text-[30px] font-black text-[#2A0F12] tracking-tight leading-snug"
+              className="text-xl sm:text-2xl lg:text-[31px] font-black text-[#2A0F12] tracking-tight leading-snug"
             >
               {resolvedConfig.headerTitlePrefix}{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E22B2B] to-[#B91C1C]">
@@ -329,7 +329,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                     )}
                     <div className="min-w-0 space-y-1">
                       <div className="flex items-center gap-2">
-                        <span className="text-[11px] font-extrabold text-[#B91C1C]/75 tabular-nums bn-digits-fix">
+                        <span className="text-[12px] font-extrabold text-[#B91C1C]/75 tabular-nums bn-digits-fix">
                           {idx + 1 < 10 ? `০${toBengaliNumber(idx + 1)}` : toBengaliNumber(idx + 1)}
                         </span>
                         <h4 className="text-sm font-extrabold text-[#2A0F12] leading-snug">
@@ -393,11 +393,11 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                       </div>
                     </div>
                     <div className="min-w-0 space-y-1.5">
-                      <h4 className="text-sm sm:text-[15px] font-black text-[#2A0F12] leading-snug">
+                      <h4 className="text-sm sm:text-[16px] font-black text-[#2A0F12] leading-snug">
                         {item.title}
                       </h4>
                       {item.description && (
-                        <p className="text-[11px] text-[#6B4C4F] leading-relaxed">
+                        <p className="text-[12px] text-[#6B4C4F] leading-relaxed">
                           {item.description}
                         </p>
                       )}
@@ -458,11 +458,11 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                         />
                       </span>
                       <div className="min-w-0">
-                        <h4 className="text-sm sm:text-[15px] font-black text-[#2A0F12] leading-snug">
+                        <h4 className="text-sm sm:text-[16px] font-black text-[#2A0F12] leading-snug">
                           {col.heading}
                         </h4>
                         {col.description && (
-                          <p className="text-[11px] text-[#6B4C4F] truncate">
+                          <p className="text-[12px] text-[#6B4C4F] truncate">
                             {col.description}
                           </p>
                         )}
@@ -482,7 +482,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                       {col.points.map((pt) => (
                         <li
                           key={pt}
-                          className="flex items-start gap-2 text-xs sm:text-[13px] text-[#4A2528] leading-relaxed"
+                          className="flex items-start gap-2 text-xs sm:text-[14px] text-[#4A2528] leading-relaxed"
                         >
                           <CheckCircle2 className="w-4 h-4 text-[#E22B2B] shrink-0 mt-0.5" />
                           <span>{pt}</span>
@@ -527,7 +527,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#B91C1C] text-[11px] font-bold">
+                        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#B91C1C] text-[12px] font-bold">
                           {feat.badge || 'ফিচার'}
                         </span>
                         <span className="w-9 h-9 rounded-xl bg-rose-50 text-[#E22B2B] flex items-center justify-center shrink-0">
@@ -639,7 +639,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                           </span>
                           {bundle.timeframe && (
                             <span
-                              className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full shrink-0 ${
+                              className={`text-[12px] font-bold px-2.5 py-0.5 rounded-full shrink-0 ${
                                 isSelected
                                   ? 'bg-black/20 text-white'
                                   : 'bg-rose-50 text-[#B91C1C] border border-rose-200/75'
@@ -674,7 +674,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                 {activeBundle && (
                   <div className="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-rose-100">
                     <div>
-                      <p className="text-[11px] font-bold text-[#B91C1C]">
+                      <p className="text-[12px] font-bold text-[#B91C1C]">
                         নির্বাচিত বান্ডেলের সুবিধাসমূহ
                       </p>
                       <h4 className="text-base sm:text-lg font-black text-[#2A0F12]">
@@ -797,7 +797,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                             />
                           </div>
                         )}
-                        <p className="text-xs sm:text-[13px] text-[#6B4C4F] leading-relaxed">
+                        <p className="text-xs sm:text-[14px] text-[#6B4C4F] leading-relaxed">
                           {item.answer}
                         </p>
                         {renderItemLinkCue(item.linkUrl, 'লিংকে যান')}
@@ -860,7 +860,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                           }}
                         />
 
-                        <span className="absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 text-[7.5px] min-[390px]:text-[8px] sm:text-[10px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-12px)] sm:max-w-none truncate">
+                        <span className="absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 text-[8.5px] min-[390px]:text-[9px] sm:text-[11px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-12px)] sm:max-w-none truncate">
                           {item.tag}
                         </span>
 
@@ -888,7 +888,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                           className={`w-full rounded-full border-[1.5px] ${item.pillBorder} ${item.pillBg} px-1.5 py-[3px] sm:px-2 sm:py-1 text-center shadow-[inset_0_1px_2px_rgba(255,255,255,0.95),0_2px_6px_-2px_rgba(0,0,0,0.06)] group-hover:scale-[1.03] transition-transform duration-200`}
                         >
                           <span
-                            className={`block font-black text-[10px] min-[390px]:text-[10.5px] sm:text-[13px] tracking-tight leading-tight whitespace-nowrap truncate ${item.pillText}`}
+                            className={`block font-black text-[11px] min-[390px]:text-[11.5px] sm:text-[14px] tracking-tight leading-tight whitespace-nowrap truncate ${item.pillText}`}
                           >
                             {item.title}
                           </span>
@@ -897,7 +897,7 @@ export const Class6CourseGuideSection: React.FC<Class6CourseGuideSectionProps> =
                     </div>
 
                     <span
-                      className={`mt-1.5 sm:mt-2 text-[9px] min-[390px]:text-[9.5px] sm:text-[11px] font-bold text-center leading-tight sm:whitespace-nowrap max-w-full ${item.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
+                      className={`mt-1.5 sm:mt-2 text-[10px] min-[390px]:text-[10.5px] sm:text-[12px] font-bold text-center leading-tight sm:whitespace-nowrap max-w-full ${item.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
                     >
                       {item.subLabel}
                     </span>

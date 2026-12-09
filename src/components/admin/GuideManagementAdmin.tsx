@@ -384,7 +384,7 @@ const SortableGuideItemRow: React.FC<SortableGuideItemRowProps> = ({
           <GripVertical className="w-4 h-4" />
         </button>
 
-        <span className="text-[11px] font-black text-[#b91c1c]/80 tabular-nums shrink-0 w-6 text-center">
+        <span className="text-[12px] font-black text-[#b91c1c]/80 tabular-nums shrink-0 w-6 text-center">
           #{toBengaliNumber(index + 1)}
         </span>
 
@@ -414,24 +414,24 @@ const SortableGuideItemRow: React.FC<SortableGuideItemRowProps> = ({
               {row.title}
             </h4>
             {row.badge && (
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c]">
+              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c]">
                 {row.badge}
               </span>
             )}
             {typeof row.bulletsCount === 'number' && row.bulletsCount > 0 && (
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
+              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
                 {toBengaliNumber(row.bulletsCount)} পয়েন্ট
               </span>
             )}
             {row.linkUrl && (
-              <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 max-w-[180px] truncate">
+              <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 max-w-[180px] truncate">
                 <Link2 className="w-2.5 h-2.5 shrink-0" />
                 <span className="truncate">{row.linkUrl}</span>
               </span>
             )}
           </div>
           {row.subtitle && (
-            <p className="text-[11px] text-[#6B4C4F] line-clamp-2 leading-relaxed">
+            <p className="text-[12px] text-[#6B4C4F] line-clamp-2 leading-relaxed">
               {row.subtitle}
             </p>
           )}
@@ -463,7 +463,7 @@ const SortableGuideItemRow: React.FC<SortableGuideItemRowProps> = ({
           type="button"
           onClick={() => onToggleActive(row.id)}
           title={row.isActive ? 'হাইড করুন' : 'দৃশ্যমান করুন'}
-          className={`px-2.5 h-9 rounded-lg border text-[11px] font-bold inline-flex items-center gap-1 cursor-pointer transition ${
+          className={`px-2.5 h-9 rounded-lg border text-[12px] font-bold inline-flex items-center gap-1 cursor-pointer transition ${
             row.isActive
               ? 'bg-emerald-50 border-emerald-200 text-emerald-700 hover:bg-emerald-100'
               : 'bg-slate-100 border-slate-200 text-slate-600 hover:bg-slate-200'
@@ -475,7 +475,7 @@ const SortableGuideItemRow: React.FC<SortableGuideItemRowProps> = ({
         <button
           type="button"
           onClick={() => onEdit(row.id)}
-          className="px-2.5 h-9 rounded-lg border border-rose-200 bg-rose-50/70 hover:bg-[#eb1c24] hover:border-[#eb1c24] hover:text-white text-[#b91c1c] text-[11px] font-bold inline-flex items-center gap-1 cursor-pointer transition"
+          className="px-2.5 h-9 rounded-lg border border-rose-200 bg-rose-50/70 hover:bg-[#eb1c24] hover:border-[#eb1c24] hover:text-white text-[#b91c1c] text-[12px] font-bold inline-flex items-center gap-1 cursor-pointer transition"
         >
           <Edit className="w-3.5 h-3.5" />
           <span>এডিট</span>
@@ -1170,7 +1170,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
             <h3 className="text-sm sm:text-base font-black text-[#2A0F12]">
               {heading || meta.plural} ({toBengaliNumber(rows.length)}টি)
             </h3>
-            <p className="text-[11px] text-[#6B4C4F]">
+            <p className="text-[12px] text-[#6B4C4F]">
               বাম পাশের গ্রিপ আইকন টেনে (Drag & Drop) আইটেমগুলোর অর্ডার সাজান, এডিট করুন বা নতুন যোগ করুন।
             </p>
           </div>
@@ -1276,7 +1276,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                 <h2 className="text-lg sm:text-xl font-black text-[#2A0F12] tracking-tight">
                   Guide Management
                 </h2>
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c] text-[11px] font-bold">
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-rose-50 border border-rose-200/80 text-[#b91c1c] text-[12px] font-bold">
                   <ClassGuideIcon
                     iconKey={currentGuide.guideIconKey}
                     fallback="book-open"
@@ -1285,7 +1285,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                   <span>{currentGuide.guideName}</span>
                 </span>
                 {isCurrentDirty && (
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-[11px] font-bold">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-[12px] font-bold">
                     <Sparkles className="w-3 h-3" />
                     <span>আনসেভড পরিবর্তন রয়েছে</span>
                   </span>
@@ -1347,7 +1347,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
               <Compass className="w-4 h-4 text-[#E22B2B]" />
               <span>ধাপ ১: শ্রেণি পেজ নির্বাচন করুন (Class Page Selector)</span>
             </span>
-            <span className="text-[11px] font-bold text-[#6B4C4F]">
+            <span className="text-[12px] font-bold text-[#6B4C4F]">
               প্রতিটি ক্লাসের ডেটা সম্পূর্ণ স্বাধীন
             </span>
           </div>
@@ -1389,7 +1389,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                           {meta.englishLabel} ({meta.label})
                         </div>
                         <div
-                          className={`text-[11px] truncate ${
+                          className={`text-[12px] truncate ${
                             isSelected ? 'text-rose-50/95' : 'text-[#6B4C4F]'
                           }`}
                         >
@@ -1399,12 +1399,12 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                     </div>
 
                     {isDirty ? (
-                      <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-300 text-amber-950 shrink-0">
+                      <span className="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-amber-300 text-amber-950 shrink-0">
                         আনসেভড
                       </span>
                     ) : (
                       <span
-                        className={`text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0 ${
+                        className={`text-[11px] font-bold px-2 py-0.5 rounded-full shrink-0 ${
                           isSelected
                             ? 'bg-black/20 text-white'
                             : guide.isEnabled
@@ -1418,7 +1418,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                   </div>
 
                   <div
-                    className={`mt-3 pt-2.5 border-t flex items-center justify-between text-[11px] font-bold ${
+                    className={`mt-3 pt-2.5 border-t flex items-center justify-between text-[12px] font-bold ${
                       isSelected
                         ? 'border-white/20 text-rose-50'
                         : 'border-rose-100 text-[#6B4C4F]'
@@ -1453,7 +1453,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                 <span>{tab.label}</span>
                 {typeof tab.count === 'number' && (
                   <span
-                    className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
+                    className={`text-[11px] font-extrabold px-1.5 py-0.5 rounded-full tabular-nums ${
                       active
                         ? 'bg-white/20 text-white'
                         : 'bg-rose-100 text-[#b91c1c]'
@@ -1994,7 +1994,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                         ? `নতুন ${COLLECTION_LABELS[itemModal.collection].singular} যোগ করুন`
                         : `${COLLECTION_LABELS[itemModal.collection].singular} এডিট করুন`}
                     </h3>
-                    <p className="text-[11px] text-[#6B4C4F]">
+                    <p className="text-[12px] text-[#6B4C4F]">
                       {CLASS_GUIDE_META[selectedClass].label} — {currentGuide.guideName}
                     </p>
                   </div>
@@ -2174,7 +2174,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                         type="button"
                         disabled={uploadingImage}
                         onClick={() => fileInputRef.current?.click()}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-rose-200 bg-white hover:bg-rose-50 text-[#b91c1c] text-[11px] font-bold cursor-pointer disabled:opacity-50"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-rose-200 bg-white hover:bg-rose-50 text-[#b91c1c] text-[12px] font-bold cursor-pointer disabled:opacity-50"
                       >
                         {uploadingImage ? (
                           <Loader2 className="w-3.5 h-3.5 animate-spin" />
@@ -2208,7 +2208,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                             prev ? { ...prev, imageUrl: preset.url } : prev
                           )
                         }
-                        className={`px-2 py-1 rounded-lg text-[10px] font-bold border cursor-pointer transition ${
+                        className={`px-2 py-1 rounded-lg text-[11px] font-bold border cursor-pointer transition ${
                           itemModal.imageUrl === preset.url
                             ? 'bg-[#b91c1c] text-white border-[#b91c1c]'
                             : 'bg-white border-rose-200/80 text-[#6B4C4F] hover:text-[#b91c1c]'
@@ -2237,7 +2237,7 @@ export const GuideManagementAdmin: React.FC<GuideManagementAdminProps> = ({
                             prev ? { ...prev, imageUrl: '' } : prev
                           )
                         }
-                        className="text-[11px] font-bold text-rose-700 hover:underline cursor-pointer"
+                        className="text-[12px] font-bold text-rose-700 hover:underline cursor-pointer"
                       >
                         ছবি সরান
                       </button>

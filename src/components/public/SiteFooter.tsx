@@ -257,7 +257,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                         className="h-8 sm:h-9 w-auto object-contain block"
                       />
                     </div>
-                    <div className="text-[10px] text-rose-200/90 font-semibold tracking-wider mt-1.5 pl-0.5">
+                    <div className="text-[11px] text-rose-200/90 font-semibold tracking-wider mt-1.5 pl-0.5">
                       10 Minute School All Courses · অ্যাফিলিয়েট হাব
                     </div>
                   </div>
@@ -269,7 +269,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
 
                 {/* আমাদের সেবা ও পরিবার (Clean, colorful cards) */}
                 <div className="pt-2">
-                  <span className="text-[11px] font-bold text-rose-200 block mb-2.5">
+                  <span className="text-[12px] font-bold text-rose-200 block mb-2.5">
                     আমাদের সেবা ও পরিবার
                   </span>
                   <div className="grid grid-cols-2 gap-2">
@@ -277,25 +277,25 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       <div className="w-6 h-6 rounded-lg bg-red-500/25 flex items-center justify-center text-red-300">
                         <Smartphone className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[11px] font-semibold text-rose-50">১০এমএস অ্যাপ</span>
+                      <span className="text-[12px] font-semibold text-rose-50">১০এমএস অ্যাপ</span>
                     </div>
                     <div className="flex items-center gap-2 bg-white/10 hover:bg-white/15 p-2 rounded-xl border border-white/15 transition backdrop-blur-xs">
                       <div className="w-6 h-6 rounded-lg bg-amber-500/25 flex items-center justify-center text-amber-300">
                         <Zap className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[11px] font-semibold text-rose-50">অনলাইন ব্যাচ</span>
+                      <span className="text-[12px] font-semibold text-rose-50">অনলাইন ব্যাচ</span>
                     </div>
                     <div className="flex items-center gap-2 bg-white/10 hover:bg-white/15 p-2 rounded-xl border border-white/15 transition backdrop-blur-xs">
                       <div className="w-6 h-6 rounded-lg bg-emerald-500/25 flex items-center justify-center text-emerald-300">
                         <GraduationCap className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[11px] font-semibold text-rose-50">লাইভ এক্সাম</span>
+                      <span className="text-[12px] font-semibold text-rose-50">লাইভ এক্সাম</span>
                     </div>
                     <div className="flex items-center gap-2 bg-white/10 hover:bg-white/15 p-2 rounded-xl border border-white/15 transition backdrop-blur-xs">
                       <div className="w-6 h-6 rounded-lg bg-blue-500/25 flex items-center justify-center text-blue-300">
                         <Users className="w-3.5 h-3.5" />
                       </div>
-                      <span className="text-[11px] font-semibold text-rose-50">কমিউনিটি</span>
+                      <span className="text-[12px] font-semibold text-rose-50">কমিউনিটি</span>
                     </div>
                   </div>
                 </div>
@@ -499,7 +499,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       >
                         {whatsappNumber} (WhatsApp)
                       </a>
-                      <div className="text-[10.5px] text-rose-200/80">সকাল ৮টা থেকে রাত ১১টা</div>
+                      <div className="text-[11.5px] text-rose-200/80">সকাল ৮টা থেকে রাত ১১টা</div>
                     </div>
                   </div>
 
@@ -512,7 +512,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       >
                         10msallcoursess@gmail.com
                       </a>
-                      <div className="text-[10.5px] text-rose-200/80">যেকোনো জিজ্ঞাসা ও সহায়তায়</div>
+                      <div className="text-[11.5px] text-rose-200/80">যেকোনো জিজ্ঞাসা ও সহায়তায়</div>
                     </div>
                   </div>
 
@@ -522,17 +522,17 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       <div className="font-bold text-white text-xs leading-relaxed">
                         মহাখালী: লিফট-৭, ব্লক-১০৮, রোড-৮, মহাখালী ডিওএইচএস, ঢাকা
                       </div>
-                      <div className="text-[10.5px] text-rose-200/80">বাংলাদেশ</div>
+                      <div className="text-[11.5px] text-rose-200/80">বাংলাদেশ</div>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-2.5 pt-1">
                     <ShieldCheck className="w-4 h-4 text-emerald-300 shrink-0 mt-0.5" />
                     <div>
-                      <div className="text-[11px] font-semibold text-emerald-300">
+                      <div className="text-[12px] font-semibold text-emerald-300">
                         অনুমোদিত ১০ মিনিট স্কুল অ্যাফিলিয়েট পার্টনার
                       </div>
-                      <div className="text-[10px] text-rose-200/70">
+                      <div className="text-[11px] text-rose-200/70">
                         রেজিস্টার্ড পার্টনার কোড সহ ইনস্ট্যান্ট ছাড়
                       </div>
                     </div>
@@ -569,7 +569,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <h4 className="text-base sm:text-lg font-bold">
                   {modalContents[activeModal].title}
                 </h4>
-                <p className="text-[11px] text-rose-200 mt-0.5">
+                <p className="text-[12px] text-rose-200 mt-0.5">
                   {modalContents[activeModal].subtitle}
                 </p>
               </div>

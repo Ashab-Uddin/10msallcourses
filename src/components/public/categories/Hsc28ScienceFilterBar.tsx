@@ -70,7 +70,7 @@ export const Hsc28ScienceFilterBar: React.FC<Hsc28ScienceFilterBarProps> = ({
         onClick={() => onSelectFilter(option.id)}
         aria-pressed={active}
         title={option.shortHint}
-        className={`h-[31px] sm:h-[33px] px-2.5 sm:px-2.5 rounded-full text-[11px] sm:text-[11.5px] font-bold leading-none transition-all duration-150 cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-1 border active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E22B2B]/40 ${
+        className={`h-[31px] sm:h-[33px] px-2.5 sm:px-2.5 rounded-full text-[12px] sm:text-[12.5px] font-bold leading-none transition-all duration-150 cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-1 border active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E22B2B]/40 ${
           active
             ? 'border-[#b91c1c] bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-[0_5px_12px_-3px_rgba(185,28,28,0.42)]'
             : hasMatches
@@ -90,7 +90,7 @@ export const Hsc28ScienceFilterBar: React.FC<Hsc28ScienceFilterBarProps> = ({
         />
         <span className="leading-none">{option.label}</span>
         <span
-          className={`inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[9.5px] font-extrabold leading-none tabular-nums bn-digits-fix shrink-0 ${
+          className={`inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[10.5px] font-extrabold leading-none tabular-nums bn-digits-fix shrink-0 ${
             active
               ? 'bg-black/20 text-white'
               : hasMatches
@@ -120,7 +120,7 @@ export const Hsc28ScienceFilterBar: React.FC<Hsc28ScienceFilterBarProps> = ({
           type="button"
           onClick={() => onSelectFilter('all')}
           aria-pressed={isAllActive}
-          className={`h-[31px] sm:h-[33px] px-2.5 sm:px-3 rounded-full text-[11px] sm:text-[11.5px] font-bold leading-none transition-all duration-150 cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-1 border active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E22B2B]/40 ${
+          className={`h-[31px] sm:h-[33px] px-2.5 sm:px-3 rounded-full text-[12px] sm:text-[12.5px] font-bold leading-none transition-all duration-150 cursor-pointer whitespace-nowrap shrink-0 inline-flex items-center justify-center gap-1 border active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E22B2B]/40 ${
             isAllActive
               ? 'border-[#b91c1c] bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-[0_5px_12px_-3px_rgba(185,28,28,0.42)]'
               : 'border-rose-200/90 bg-white text-[#2A0F12] hover:border-[#E22B2B]/65 hover:bg-rose-50/75 hover:text-[#B91C1C] shadow-2xs'
@@ -132,7 +132,7 @@ export const Hsc28ScienceFilterBar: React.FC<Hsc28ScienceFilterBarProps> = ({
           />
           <span className="leading-none">সব কোর্স</span>
           <span
-            className={`inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[9.5px] font-extrabold leading-none tabular-nums bn-digits-fix shrink-0 ${
+            className={`inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[10.5px] font-extrabold leading-none tabular-nums bn-digits-fix shrink-0 ${
               isAllActive
                 ? 'bg-black/20 text-white'
                 : 'bg-rose-50 text-[#B91C1C] border border-rose-200/75'

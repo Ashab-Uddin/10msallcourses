@@ -209,17 +209,17 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full glass-inset text-[#B91C1C] text-[11px] font-bold">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full glass-inset text-[#B91C1C] text-[12px] font-bold">
                 <Sparkles className="w-3 h-3 shrink-0" />
                 <span>এইচএসসি (HSC) স্পেশাল</span>
               </span>
-              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#E22B2B] text-white tabular-nums bn-digits-fix shadow-2xs">
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[12px] font-bold bg-[#E22B2B] text-white tabular-nums bn-digits-fix shadow-2xs">
                 {isFiltered
                   ? `${toBengaliNumber(filteredCourses.length)} / ${toBengaliNumber(hscCourses.length)}টি কোর্স`
                   : `${toBengaliNumber(filteredCourses.length)}টি কোর্স`}
               </span>
             </div>
-            <h1 className="text-xl sm:text-2xl lg:text-[28px] font-black text-[#2A0F12] tracking-tight leading-snug">
+            <h1 className="text-xl sm:text-2xl lg:text-[29px] font-black text-[#2A0F12] tracking-tight leading-snug">
               {pageTitle}
             </h1>
             <p className="text-xs sm:text-sm text-[#6B4C4F] font-normal leading-relaxed mt-1 max-w-2xl">
@@ -273,7 +273,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
               role="group"
               ariaLabel="HSC ব্যাচ ফিল্টার"
             >
-              <span className="text-[11px] font-bold text-[#6B4C4F] mr-1 shrink-0 whitespace-nowrap">ব্যাচ:</span>
+              <span className="text-[12px] font-bold text-[#6B4C4F] mr-1 shrink-0 whitespace-nowrap">ব্যাচ:</span>
               {visibleBatches.map(({ id, label, count }) => {
                 const active = batchFilter === id;
                 return (
@@ -282,7 +282,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
                     type="button"
                     onClick={() => setBatchFilter(id)}
                     aria-pressed={active}
-                    className={`min-h-[34px] px-3 py-1.5 rounded-xl sm:rounded-full text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1.5 border active:scale-[0.97] ${
+                    className={`min-h-[34px] px-3 py-1.5 rounded-xl sm:rounded-full text-[12px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1.5 border active:scale-[0.97] ${
                       active
                         ? 'border-[#b91c1c] bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-[0_6px_14px_-4px_rgba(185,28,28,0.4)]'
                         : 'border-rose-200/90 bg-white text-[#2A0F12] hover:border-[#E22B2B]/65 hover:bg-rose-50/70 hover:text-[#B91C1C] shadow-2xs'
@@ -290,7 +290,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
                   >
                     <span>{label}</span>
                     <span
-                      className={`inline-flex items-center justify-center min-w-[18px] h-[18px] px-1.5 rounded-full text-[10px] font-extrabold tabular-nums bn-digits-fix ${
+                      className={`inline-flex items-center justify-center min-w-[18px] h-[18px] px-1.5 rounded-full text-[11px] font-extrabold tabular-nums bn-digits-fix ${
                         active ? 'bg-black/20 text-white' : 'bg-rose-50 text-[#B91C1C] border border-rose-200/75'
                       }`}
                     >
@@ -309,7 +309,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
               role="group"
               ariaLabel="HSC বিভাগ ফিল্টার"
             >
-              <span className="text-[11px] font-bold text-[#6B4C4F] mr-1 shrink-0 whitespace-nowrap">বিভাগ:</span>
+              <span className="text-[12px] font-bold text-[#6B4C4F] mr-1 shrink-0 whitespace-nowrap">বিভাগ:</span>
               {visibleDepartments.map(({ id, label, Icon, count }) => {
                 const active = deptFilter === id;
                 return (
@@ -318,7 +318,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
                     type="button"
                     onClick={() => setDeptFilter(id)}
                     aria-pressed={active}
-                    className={`min-h-[34px] px-3 py-1.5 rounded-xl sm:rounded-full text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1.5 border active:scale-[0.97] ${
+                    className={`min-h-[34px] px-3 py-1.5 rounded-xl sm:rounded-full text-[12px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1.5 border active:scale-[0.97] ${
                       active
                         ? 'border-[#2A0F12] bg-[#2A0F12] text-white shadow-sm'
                         : 'border-rose-200/90 bg-white text-[#2A0F12] hover:border-[#E22B2B]/65 hover:bg-rose-50/70 hover:text-[#B91C1C] shadow-2xs'
@@ -327,7 +327,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
                     <Icon className={`w-3.5 h-3.5 shrink-0 ${active ? 'text-white' : 'text-[#E22B2B]'}`} />
                     <span>{label}</span>
                     <span
-                      className={`inline-flex items-center justify-center min-w-[18px] h-[18px] px-1.5 rounded-full text-[10px] font-extrabold tabular-nums bn-digits-fix ${
+                      className={`inline-flex items-center justify-center min-w-[18px] h-[18px] px-1.5 rounded-full text-[11px] font-extrabold tabular-nums bn-digits-fix ${
                         active ? 'bg-white/20 text-white' : 'bg-rose-50 text-[#B91C1C] border border-rose-200/75'
                       }`}
                     >
@@ -346,7 +346,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
               role="group"
               ariaLabel="HSC কোর্সের ধরন ফিল্টার"
             >
-              <span className="text-[11px] font-bold text-[#6B4C4F] mr-1 shrink-0 whitespace-nowrap">ধরন:</span>
+              <span className="text-[12px] font-bold text-[#6B4C4F] mr-1 shrink-0 whitespace-nowrap">ধরন:</span>
               {visibleTypes.map(({ id, label, Icon, count }) => {
                 const active = typeFilter === id;
                 return (
@@ -355,7 +355,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
                     type="button"
                     onClick={() => setTypeFilter(id)}
                     aria-pressed={active}
-                    className={`min-h-[34px] px-3 py-1.5 rounded-xl sm:rounded-full text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1.5 border active:scale-[0.97] ${
+                    className={`min-h-[34px] px-3 py-1.5 rounded-xl sm:rounded-full text-[12px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap shrink-0 flex items-center gap-1.5 border active:scale-[0.97] ${
                       active
                         ? 'border-[#b91c1c] bg-rose-100 text-[#B91C1C] shadow-xs'
                         : 'border-rose-200/80 bg-white/90 text-[#4A2528] hover:border-[#E22B2B]/65 hover:bg-rose-50/70 shadow-2xs'
@@ -363,7 +363,7 @@ export const HscCategoryPage: React.FC<HscCategoryPageProps> = ({
                   >
                     <Icon className="w-3.5 h-3.5 shrink-0 text-[#E22B2B]" />
                     <span>{label}</span>
-                    <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1.5 rounded-full text-[10px] font-extrabold tabular-nums bn-digits-fix bg-rose-50 text-[#B91C1C] border border-rose-200/75">
+                    <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1.5 rounded-full text-[11px] font-extrabold tabular-nums bn-digits-fix bg-rose-50 text-[#B91C1C] border border-rose-200/75">
                       {toBengaliNumber(count)}
                     </span>
                   </button>

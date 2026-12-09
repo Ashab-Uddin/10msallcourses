@@ -1533,7 +1533,7 @@ export default function App({
                     <button
                       type="button"
                       onClick={() => setSelectedCategory('all')}
-                      className={`px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-3.5 lg:py-2 rounded-full text-[10.5px] sm:text-[11px] lg:text-xs leading-tight lg:leading-normal font-bold transition cursor-pointer whitespace-nowrap shrink-0 border ${
+                      className={`px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-3.5 lg:py-2 rounded-full text-[11.5px] sm:text-[12px] lg:text-xs leading-tight lg:leading-normal font-bold transition cursor-pointer whitespace-nowrap shrink-0 border ${
                         selectedCategory === 'all'
                           ? 'border-[#b91c1c] bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-sm lg:shadow-md shadow-red-500/25'
                           : 'border-rose-200/90 bg-white/90 text-[#2A0F12] hover:border-[#b91c1c] hover:bg-white hover:text-[#B91C1C] shadow-2xs'
@@ -1546,7 +1546,7 @@ export default function App({
                         key={cat.slug}
                         type="button"
                         onClick={() => navigate(buildReadableCategoryPath(cat.slug))}
-                        className="px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-3.5 lg:py-2 rounded-full text-[10.5px] sm:text-[11px] lg:text-xs leading-tight lg:leading-normal font-bold transition cursor-pointer whitespace-nowrap shrink-0 border border-rose-200/90 bg-white/90 text-[#2A0F12] hover:border-[#b91c1c] hover:bg-white hover:text-[#B91C1C] shadow-2xs"
+                        className="px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-3.5 lg:py-2 rounded-full text-[11.5px] sm:text-[12px] lg:text-xs leading-tight lg:leading-normal font-bold transition cursor-pointer whitespace-nowrap shrink-0 border border-rose-200/90 bg-white/90 text-[#2A0F12] hover:border-[#b91c1c] hover:bg-white hover:text-[#B91C1C] shadow-2xs"
                       >
                         {cat.name}
                       </button>
@@ -1564,7 +1564,7 @@ export default function App({
                     <button
                       type="button"
                       onClick={() => setOnlyPopular(!onlyPopular)}
-                      className={`px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-3.5 lg:py-2 rounded-full text-[10.5px] sm:text-[11px] lg:text-xs leading-tight lg:leading-normal font-bold border transition cursor-pointer whitespace-nowrap shrink-0 ${
+                      className={`px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-3.5 lg:py-2 rounded-full text-[11.5px] sm:text-[12px] lg:text-xs leading-tight lg:leading-normal font-bold border transition cursor-pointer whitespace-nowrap shrink-0 ${
                         onlyPopular
                           ? 'border-amber-400 bg-amber-100/90 text-amber-900 shadow-xs'
                           : 'border-slate-200/90 bg-white/90 text-[#2A0F12] hover:border-amber-400 hover:bg-white shadow-2xs'
@@ -1582,7 +1582,7 @@ export default function App({
                           setPriceFilter('all');
                           setOnlyPopular(false);
                         }}
-                        className="text-[10.5px] sm:text-[11px] lg:text-xs leading-tight lg:leading-normal font-bold text-[#B91C1C] hover:underline px-2.5 py-1 sm:px-2.5 sm:py-1.5 lg:px-3 lg:py-1.5 rounded-full border border-rose-200 bg-rose-50 hover:bg-rose-100 cursor-pointer whitespace-nowrap shrink-0 transition shadow-2xs"
+                        className="text-[11.5px] sm:text-[12px] lg:text-xs leading-tight lg:leading-normal font-bold text-[#B91C1C] hover:underline px-2.5 py-1 sm:px-2.5 sm:py-1.5 lg:px-3 lg:py-1.5 rounded-full border border-rose-200 bg-rose-50 hover:bg-rose-100 cursor-pointer whitespace-nowrap shrink-0 transition shadow-2xs"
                       >
                         ফিল্টার রিসেট ✕
                       </button>
@@ -1686,7 +1686,7 @@ export default function App({
                             {cat.name}
                           </h3>
                           {cat.subtitle && (
-                            <span className="text-[11px] sm:text-xs text-[#6B4C4F] font-medium block mt-0.5 line-clamp-1 sm:line-clamp-none">
+                            <span className="text-[12px] sm:text-xs text-[#6B4C4F] font-medium block mt-0.5 line-clamp-1 sm:line-clamp-none">
                               {cat.subtitle}
                             </span>
                           )}
@@ -1696,11 +1696,11 @@ export default function App({
                           <button
                             type="button"
                             onClick={() => navigate(buildReadableCategoryPath(cat.slug))}
-                            className="group/va glass-inset hover:bg-gradient-to-r hover:from-[#ff5252] hover:to-[#b91c1c] hover:border-[#dc2626] text-[#B91C1C] hover:text-white font-bold text-[11px] sm:text-sm px-3 sm:px-4 py-1.5 sm:py-2 rounded-full transition-all duration-200 cursor-pointer flex items-center gap-1 sm:gap-1.5 shadow-xs hover:shadow-md active:scale-95"
+                            className="group/va glass-inset hover:bg-gradient-to-r hover:from-[#ff5252] hover:to-[#b91c1c] hover:border-[#dc2626] text-[#B91C1C] hover:text-white font-bold text-[12px] sm:text-sm px-3 sm:px-4 py-1.5 sm:py-2 rounded-full transition-all duration-200 cursor-pointer flex items-center gap-1 sm:gap-1.5 shadow-xs hover:shadow-md active:scale-95"
                             title={`${cat.name} এর সকল কোর্স দেখুন`}
                           >
                             <span>View All</span>
-                            <span className="text-[10px] sm:text-[11px] opacity-85 font-semibold">
+                            <span className="text-[11px] sm:text-[12px] opacity-85 font-semibold">
                               ({toBengaliNumber(catCourses.length)})
                             </span>
                             <ChevronRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform group-hover/va:translate-x-0.5" />
@@ -1786,7 +1786,7 @@ export default function App({
                     <div className="pt-3 border-t border-white/75">
                       <div className="font-bold text-sm text-[#2A0F12]">{rev.name}</div>
                       <div className="text-xs text-[#6B4C4F]">{rev.role}</div>
-                      <div className="text-[11px] font-semibold text-[#B91C1C] mt-1">
+                      <div className="text-[12px] font-semibold text-[#B91C1C] mt-1">
                         কোর্স: {rev.course}
                       </div>
                     </div>
@@ -1859,8 +1859,8 @@ export default function App({
             </div>
           </section>
 
-          {/* SEO COURSE DIRECTORY & FAQ OVERVIEW */}
-          <HomeSeoOverviewSection onNavigate={navigate} />
+          {/* FAQ SECTION */}
+          <HomeSeoOverviewSection />
         </main>
 
       {appToast && (

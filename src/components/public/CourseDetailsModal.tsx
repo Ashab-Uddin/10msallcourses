@@ -114,18 +114,18 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
           <div className="min-w-0 space-y-1">
             <div className="flex flex-wrap items-center gap-1.5">
               {course.shortBadge && (
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#2A0F12] text-white text-[10px] font-bold">
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#2A0F12] text-white text-[11px] font-bold">
                   <Sparkles className="w-3 h-3 text-amber-400" />
                   <span>{course.shortBadge}</span>
                 </span>
               )}
               {computedDiscountPercent > 0 && (
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white text-[10px] font-extrabold tabular-nums">
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-gradient-to-r from-[#ff7a00] to-[#f97316] text-white text-[11px] font-extrabold tabular-nums">
                   {toBengaliNumber(computedDiscountPercent)}% ছাড়
                 </span>
               )}
               {isClosed && (
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-[10px] font-extrabold">
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-extrabold">
                   ভর্তি বন্ধ রয়েছে
                 </span>
               )}
@@ -169,7 +169,7 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
               {/* Pricing Summary Box */}
               <div className="rounded-2xl bg-gradient-to-br from-emerald-50/90 via-white to-rose-50/60 border border-emerald-200/70 p-3 flex flex-wrap items-center justify-between gap-2 tabular-nums">
                 <div>
-                  <div className="text-[11px] font-bold text-[#6B4C4F]">
+                  <div className="text-[12px] font-bold text-[#6B4C4F]">
                     কোর্স ফি (অফার মূল্য)
                   </div>
                   <div className="flex items-baseline gap-2 mt-0.5">
@@ -195,7 +195,7 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
 
               {/* Dynamic Meta Pills — Only render populated fields, zero fake placeholders */}
               {hasAnyCourseMeta && (
-                <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-[#4A2C2F] tabular-nums">
+                <div className="flex flex-wrap items-center gap-1.5 text-[12px] font-bold text-[#4A2C2F] tabular-nums">
                   {formattedDuration && (
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-50/85 border border-rose-200/70">
                       <Clock className="w-3.5 h-3.5 text-[#b91c1c] shrink-0" />
@@ -226,7 +226,7 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
                 <MessageCircle className="w-4 h-4 text-[#16a34a] shrink-0" />
                 <span>ডিসকাউন্ট পেতে মেসেজ করো</span>
               </div>
-              <p className="text-[11px] sm:text-xs text-[#3E2225]">
+              <p className="text-[12px] sm:text-xs text-[#3E2225]">
                 কোর্স ফি বা স্পেশাল প্রোমো/ডিসকাউন্ট সংক্রান্ত যেকোনো তথ্যের জন্য সরাসরি WhatsApp-এ মেসেজ করুন।
               </p>
             </div>
@@ -252,10 +252,10 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
           {features.length > 0 && (
             <div className="rounded-2xl border border-rose-200/70 bg-rose-50/35 p-3 sm:p-3.5 space-y-2">
               <div className="flex items-center justify-between gap-2">
-                <h4 className="inline-flex items-center rounded-full bg-gradient-to-r from-[#e22b2b] to-[#b91c1c] text-white text-[11px] font-bold tracking-tight leading-[1.2] px-2.5 py-[3.5px] shadow-[0_2px_8px_-2px_rgba(185,28,28,0.45)]">
+                <h4 className="inline-flex items-center rounded-full bg-gradient-to-r from-[#e22b2b] to-[#b91c1c] text-white text-[12px] font-bold tracking-tight leading-[1.2] px-2.5 py-[3.5px] shadow-[0_2px_8px_-2px_rgba(185,28,28,0.45)]">
                   এই কোর্সে যা যা থাকছে
                 </h4>
-                <span className="text-[11px] font-bold text-[#6B4C4F] tabular-nums">
+                <span className="text-[12px] font-bold text-[#6B4C4F] tabular-nums">
                   মোট {toBengaliNumber(features.length)}টি সুবিধা
                 </span>
               </div>
@@ -264,7 +264,7 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
                 {features.map((feat, idx) => (
                   <li
                     key={`${feat.id}-${idx}`}
-                    className="flex items-start gap-2 rounded-lg bg-white/90 border border-rose-100/80 px-2.5 py-1.5 text-[11.5px] sm:text-xs text-[#2A0F12] font-medium leading-[1.35] shadow-2xs"
+                    className="flex items-start gap-2 rounded-lg bg-white/90 border border-rose-100/80 px-2.5 py-1.5 text-[12.5px] sm:text-xs text-[#2A0F12] font-medium leading-[1.35] shadow-2xs"
                   >
                     <span className="mt-[1px] w-4 h-4 rounded-full bg-rose-50 border border-rose-200/70 text-[#d92d2d] flex items-center justify-center shrink-0">
                       <CourseFeatureIcon icon={feat.icon} className="w-2.5 h-2.5" />
@@ -279,10 +279,10 @@ export const CourseDetailsModal: React.FC<CourseDetailsModalProps> = ({
           {/* Full Course Overview / Details */}
           {overviewText && (
             <div className="rounded-2xl border border-slate-200/80 bg-white p-3.5 space-y-1">
-              <h4 className="text-[11px] font-extrabold uppercase tracking-wide text-[#6B4C4F]">
+              <h4 className="text-[12px] font-extrabold uppercase tracking-wide text-[#6B4C4F]">
                 কোর্স সম্পর্কে বিস্তারিত
               </h4>
-              <p className="text-xs sm:text-[13px] text-[#3E2225] leading-relaxed whitespace-pre-line">
+              <p className="text-xs sm:text-[14px] text-[#3E2225] leading-relaxed whitespace-pre-line">
                 {overviewText}
               </p>
             </div>

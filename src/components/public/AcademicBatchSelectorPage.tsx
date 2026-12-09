@@ -284,13 +284,13 @@ export const AcademicBatchSelectorPage: React.FC<AcademicBatchSelectorPageProps>
           <ScienceBackdropAccent variant="science" layout="symmetrical" />
 
           <div className="relative z-10 min-w-0 max-w-3xl mx-auto flex flex-col items-center">
-            <div className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-bold text-[#B91C1C] mb-2">
+            <div className="inline-flex items-center gap-1.5 text-xs sm:text-[14px] font-bold text-[#B91C1C] mb-2">
               <GraduationCap className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span>{resolvedConfig.header.subtitle}</span>
             </div>
 
             <h1
-              className="text-2xl sm:text-4xl md:text-[42px] font-black text-[#2A0F12] tracking-tight leading-tight text-center mb-2.5"
+              className="text-2xl sm:text-4xl md:text-[43px] font-black text-[#2A0F12] tracking-tight leading-tight text-center mb-2.5"
               style={{ textWrap: 'balance' }}
             >
               {titleLead ? `${titleLead} ` : ''}
@@ -394,7 +394,7 @@ export const AcademicBatchSelectorPage: React.FC<AcademicBatchSelectorPageProps>
                               }}
                             />
 
-                            <span className="absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 text-[7px] min-[390px]:text-[8px] sm:text-[10px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-12px)] sm:max-w-[calc(100%-16px)] truncate">
+                            <span className="absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 text-[8px] min-[390px]:text-[9px] sm:text-[11px] font-black tracking-wider text-white/95 bg-black/20 backdrop-blur-md border border-white/25 px-1.5 sm:px-2 py-[1px] sm:py-0.5 rounded-full max-w-[calc(100%-12px)] sm:max-w-[calc(100%-16px)] truncate">
                               {item.tag}
                             </span>
 
@@ -423,7 +423,7 @@ export const AcademicBatchSelectorPage: React.FC<AcademicBatchSelectorPageProps>
                               className={`w-full rounded-full border-[1.5px] ${item.pillBorder} ${item.pillBg} px-1.5 py-[3px] min-h-[28px] sm:min-h-[44px] sm:px-2.5 sm:py-1.5 flex items-center justify-center gap-0.5 sm:gap-1.5 text-center shadow-[inset_0_1px_2px_rgba(255,255,255,0.95),0_2px_6px_-2px_rgba(0,0,0,0.06)] group-hover:scale-[1.02] transition-transform duration-200`}
                             >
                               <span
-                                className={`font-black text-[9.5px] min-[390px]:text-[10.5px] sm:text-[13.5px] tracking-tight leading-tight whitespace-nowrap truncate ${item.pillText}`}
+                                className={`font-black text-[10.5px] min-[390px]:text-[11.5px] sm:text-[14.5px] tracking-tight leading-tight whitespace-nowrap truncate ${item.pillText}`}
                               >
                                 {item.title}
                               </span>
@@ -437,7 +437,7 @@ export const AcademicBatchSelectorPage: React.FC<AcademicBatchSelectorPageProps>
 
                         {/* Clean Batch Caption below card */}
                         <span
-                          className={`mt-1.5 sm:mt-2 shrink-0 text-[9px] min-[390px]:text-[9.5px] sm:text-xs font-bold text-center leading-tight sm:whitespace-nowrap max-w-full ${item.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
+                          className={`mt-1.5 sm:mt-2 shrink-0 text-[10px] min-[390px]:text-[10.5px] sm:text-xs font-bold text-center leading-tight sm:whitespace-nowrap max-w-full ${item.statusColor} opacity-90 group-hover:opacity-100 transition-opacity`}
                         >
                           {item.subLabel}
                         </span>
@@ -567,7 +567,7 @@ export const AcademicBatchSelectorPage: React.FC<AcademicBatchSelectorPageProps>
                             <div className="space-y-1 min-w-0">
                               <div className="flex flex-wrap items-center gap-2">
                                 {sec.batchClass.badgeText && (
-                                  <span className="text-[11px] font-black tracking-wide text-[#B91C1C]">
+                                  <span className="text-[12px] font-black tracking-wide text-[#B91C1C]">
                                     {sec.batchClass.badgeText}
                                   </span>
                                 )}

@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+@theme {
+  --text-xs: calc(0.75rem + 1px);
+  --text-sm: calc(0.875rem + 1px);
+  --text-base: calc(1rem + 1px);
+  --text-lg: calc(1.125rem + 1px);
+  --text-xl: calc(1.25rem + 1px);
+  --text-2xl: calc(1.5rem + 1px);
+  --text-3xl: calc(1.875rem + 1px);
+  --text-4xl: calc(2.25rem + 1px);
+  --text-5xl: calc(3rem + 1px);
+  --text-6xl: calc(3.75rem + 1px);
+  --text-7xl: calc(4.5rem + 1px);
+  --text-8xl: calc(6rem + 1px);
+  --text-9xl: calc(8rem + 1px);
+}
+
 @layer base {
   :root {
     --font-hind-siliguri: 'Hind Siliguri';
@@ -24,6 +40,7 @@
   }
 
   body {
+    font-size: calc(1rem + 1px);
     font-family: var(--font-hind-siliguri), var(--font-jakarta), 'Hind Siliguri', system-ui, -apple-system, sans-serif;
     background: linear-gradient(135deg, #fff6f6 0%, #ffe6e8 48%, #ffd8dc 100%) fixed;
     color: var(--ink);

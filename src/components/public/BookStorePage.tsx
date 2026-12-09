@@ -89,7 +89,7 @@ const CategoryBookSection: React.FC<CategoryBookSectionProps> = ({
       <div className="flex items-center justify-between gap-3 px-0.5">
         <div className="min-w-0">
           {!headingIncludesCategoryName && (
-            <span className="block text-[11px] font-extrabold text-[#B91C1C] tracking-wide mb-0.5">
+            <span className="block text-[12px] font-extrabold text-[#B91C1C] tracking-wide mb-0.5">
               {category.name}
             </span>
           )}
@@ -97,7 +97,7 @@ const CategoryBookSection: React.FC<CategoryBookSectionProps> = ({
             {sectionHeading}
           </h2>
           {category.subtitle && (
-            <p className="text-xs sm:text-[13px] text-[#6B4C4F] mt-0.5 line-clamp-1">
+            <p className="text-xs sm:text-[14px] text-[#6B4C4F] mt-0.5 line-clamp-1">
               {category.subtitle}
             </p>
           )}
@@ -107,7 +107,7 @@ const CategoryBookSection: React.FC<CategoryBookSectionProps> = ({
           type="button"
           onClick={() => onViewAll(category.slug)}
           title={`${category.name}-এর সব বই দেখুন`}
-          className="inline-flex items-center gap-1 px-3 sm:px-3.5 py-1.5 rounded-full glass-inset hover:bg-white/90 text-xs sm:text-[13px] font-bold text-[#2A0F12] hover:text-[#E22B2B] transition-all shrink-0 cursor-pointer shadow-2xs whitespace-nowrap"
+          className="inline-flex items-center gap-1 px-3 sm:px-3.5 py-1.5 rounded-full glass-inset hover:bg-white/90 text-xs sm:text-[14px] font-bold text-[#2A0F12] hover:text-[#E22B2B] transition-all shrink-0 cursor-pointer shadow-2xs whitespace-nowrap"
         >
           <span>View All</span>
           <ChevronRight className="w-4 h-4" />
@@ -332,13 +332,13 @@ export const BookStorePage: React.FC<BookStorePageProps> = ({
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Copy */}
             <div className="lg:col-span-7 space-y-3 text-left">
-              <div className="inline-flex items-center gap-2 text-[#B91C1C] text-xs sm:text-[13px] font-extrabold tracking-wide">
+              <div className="inline-flex items-center gap-2 text-[#B91C1C] text-xs sm:text-[14px] font-extrabold tracking-wide">
                 <Sparkles className="w-3.5 h-3.5 text-[#E22B2B]" />
                 <span>10MS স্টোর · প্রিন্টেড বুক কালেকশন</span>
               </div>
 
               <h1
-                className="text-3xl sm:text-4xl lg:text-[44px] font-black text-[#2A0F12] leading-[1.18] tracking-tight"
+                className="text-3xl sm:text-4xl lg:text-[45px] font-black text-[#2A0F12] leading-[1.18] tracking-tight"
                 style={{ textWrap: 'balance' }}
               >
                 সেরা শিক্ষার্থীদের{' '}
@@ -420,7 +420,7 @@ export const BookStorePage: React.FC<BookStorePageProps> = ({
           <button
             type="button"
             onClick={() => navigateToBookCategory('all')}
-            className={`px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-[13px] font-bold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+            className={`px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-[14px] font-bold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
               selectedCategory === 'all'
                 ? 'bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-[0_8px_18px_-6px_rgba(226,43,43,0.48)]'
                 : 'bg-white/90 text-[#2A0F12] border border-rose-200/70 hover:border-[#eb1c24]/50 hover:text-[#eb1c24]'
@@ -438,7 +438,7 @@ export const BookStorePage: React.FC<BookStorePageProps> = ({
                 key={cat.id}
                 type="button"
                 onClick={() => navigateToBookCategory(cat.slug)}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-[13px] font-bold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
+                className={`px-4 py-2 rounded-xl text-xs sm:text-[14px] font-bold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                   isSelected
                     ? 'bg-gradient-to-r from-[#ff5252] to-[#b91c1c] text-white shadow-[0_8px_18px_-6px_rgba(226,43,43,0.48)]'
                     : 'bg-white/90 text-[#2A0F12] border border-rose-200/70 hover:border-[#eb1c24]/50 hover:text-[#eb1c24]'
